@@ -3,11 +3,11 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7835,
+    "followers": 7836,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 132767,
+    "ownedStars": 132766,
     "commits": 7201,
     "pullRequests": 1911,
     "issues": 298,
@@ -19,7 +19,7 @@
   "ranking": {
     "followerWorld": {
       "position": 533,
-      "measuredValue": 7835,
+      "measuredValue": 7836,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
@@ -88,7 +88,7 @@
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 81070,
-      "forks": 14541,
+      "forks": 14542,
       "updatedAt": "2026-11-27T14:19:38Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30665,
+      "stars": 30664,
       "forks": 2734,
       "updatedAt": "2026-11-28T20:16:19Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -261,7 +261,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2877,
-      "forks": 1147,
+      "forks": 1148,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -299,12 +299,12 @@
       "url": "https://github.com/microsoft",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 17756,
+      "ecosystemStars": 17759,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "microsoft/mcp-for-beginners",
-          "stars": 17756,
+          "stars": 17759,
           "url": "https://github.com/microsoft/mcp-for-beginners"
         }
       ],
@@ -475,7 +475,7 @@
       "nameWithOwner": "modelcontextprotocol/rust-sdk",
       "url": "https://github.com/modelcontextprotocol/rust-sdk",
       "stars": 4159,
-      "forks": 734,
+      "forks": 735,
       "language": {
         "name": "Rust",
         "color": "#dea584"
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 591,
-      "forks": 3626,
+      "forks": 3629,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "af5b207f142d6893ad13b3134a042fc9d70e5903968b6ea4d2d82fcafd65e66f",
-  "generatedAt": "2026-11-29T05:48:01.857Z"
+  "fingerprint": "9c3a828efabb7ca4bd7e24592550c043548133d492ac37663b7b06e118029f60",
+  "generatedAt": "2026-11-29T06:25:57.398Z"
 }
