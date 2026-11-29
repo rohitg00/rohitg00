@@ -7,9 +7,9 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 132812,
+    "ownedStars": 132817,
     "commits": 7215,
-    "pullRequests": 1917,
+    "pullRequests": 1918,
     "issues": 298,
     "reviews": 86,
     "windowDays": 365,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 228,
-      "measuredValue": 81110,
+      "measuredValue": 81114,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,9 +87,9 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81110,
-      "forks": 14560,
-      "updatedAt": "2026-11-29T12:52:11Z",
+      "stars": 81114,
+      "forks": 14561,
+      "updatedAt": "2026-11-29T13:36:04Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
@@ -100,12 +100,12 @@
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "percentage": 27
+          "percentage": 27.1
         },
         {
           "name": "TypeScript",
           "color": "#3178c6",
-          "percentage": 16.7
+          "percentage": 16.6
         },
         {
           "name": "HTML",
@@ -188,9 +188,9 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30669,
-      "forks": 2734,
-      "updatedAt": "2026-11-29T13:08:46Z",
+      "stars": 30670,
+      "forks": 2735,
+      "updatedAt": "2026-11-29T13:36:17Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
         {
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 592,
-      "forks": 3639,
+      "forks": 3640,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "41d7d3a36e4d2cc192ffb32ea6ee1cfe48451738df5f03c6ffa4dbde6cfee770",
-  "generatedAt": "2026-11-29T13:18:10.750Z"
+  "fingerprint": "8657c7e518cb7af7d96920bfd621bc2f64e03842999dcaadd2b8fe383cfc41e0",
+  "generatedAt": "2026-11-29T13:47:55.236Z"
 }
