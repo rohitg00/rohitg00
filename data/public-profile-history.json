@@ -1341,7 +1341,7 @@
     "date": "2026-11-29",
     "builderIndex": 97.8,
     "followerRank": 533,
-    "topProjectRank": 227,
+    "topProjectRank": 228,
     "gitRanksCreatorRank": 64,
     "creatorBenchmarkRanks": {
       "world": 63,
@@ -1350,10 +1350,10 @@
       "uk": 2,
       "china": 9
     },
-    "followers": 7839,
-    "ownedStars": 132808,
-    "commits": 7201,
-    "pullRequests": 1913,
+    "followers": 7840,
+    "ownedStars": 132812,
+    "commits": 7215,
+    "pullRequests": 1917,
     "issues": 298,
     "reviews": 86
   }
