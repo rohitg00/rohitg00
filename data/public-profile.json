@@ -3,13 +3,13 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7840,
+    "followers": 7841,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 132818,
+    "ownedStars": 132821,
     "commits": 7215,
-    "pullRequests": 1918,
+    "pullRequests": 1920,
     "issues": 298,
     "reviews": 86,
     "windowDays": 365,
@@ -18,14 +18,14 @@
   },
   "ranking": {
     "followerWorld": {
-      "position": 533,
-      "measuredValue": 7840,
+      "position": 532,
+      "measuredValue": 7841,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 228,
-      "measuredValue": 81115,
+      "measuredValue": 81118,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,9 +87,9 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81115,
-      "forks": 14561,
-      "updatedAt": "2026-11-29T13:36:04Z",
+      "stars": 81118,
+      "forks": 14563,
+      "updatedAt": "2026-11-29T14:31:30Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
@@ -190,7 +190,7 @@
       "url": "https://github.com/rohitg00/agentmemory",
       "stars": 30670,
       "forks": 2735,
-      "updatedAt": "2026-11-29T13:55:25Z",
+      "updatedAt": "2026-11-29T14:46:26Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
         {
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 592,
-      "forks": 3642,
+      "forks": 3644,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "af664c1002e023a233fcca474a204c8593fde657de77f8ad11a878fb47895c2c",
-  "generatedAt": "2026-11-29T14:18:04.142Z"
+  "fingerprint": "4a1c8b75219ebc3d3b77067aecfbdcf52b5e54ce04fa134d6646e9f3c3889830",
+  "generatedAt": "2026-11-29T14:48:07.848Z"
 }
