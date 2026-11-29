@@ -3,11 +3,11 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7843,
+    "followers": 7842,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 132860,
+    "ownedStars": 132862,
     "commits": 7215,
     "pullRequests": 1921,
     "issues": 298,
@@ -19,13 +19,13 @@
   "ranking": {
     "followerWorld": {
       "position": 532,
-      "measuredValue": 7843,
+      "measuredValue": 7842,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 227,
-      "measuredValue": 81151,
+      "measuredValue": 81153,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81151,
-      "forks": 14571,
+      "stars": 81153,
+      "forks": 14572,
       "updatedAt": "2026-11-29T20:05:03Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 592,
-      "forks": 3650,
+      "forks": 3651,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "05876ef2768763914862459f0313f25ffc62c0a717fa8e8cd61801597d41d888",
-  "generatedAt": "2026-11-29T20:18:17.961Z"
+  "fingerprint": "707ce1da2a4780aea9c40264abfa59cc608bc95030e522b4c333fc20a72a18c2",
+  "generatedAt": "2026-11-29T20:48:11.649Z"
 }
