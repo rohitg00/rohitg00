@@ -3,11 +3,11 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7841,
+    "followers": 7842,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 132829,
+    "ownedStars": 132835,
     "commits": 7215,
     "pullRequests": 1920,
     "issues": 298,
@@ -19,13 +19,13 @@
   "ranking": {
     "followerWorld": {
       "position": 532,
-      "measuredValue": 7841,
+      "measuredValue": 7842,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 227,
-      "measuredValue": 81124,
+      "measuredValue": 81129,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81124,
-      "forks": 14566,
+      "stars": 81129,
+      "forks": 14567,
       "updatedAt": "2026-11-29T14:31:30Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30670,
+      "stars": 30671,
       "forks": 2735,
       "updatedAt": "2026-11-29T15:23:04Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -475,7 +475,7 @@
       "nameWithOwner": "modelcontextprotocol/rust-sdk",
       "url": "https://github.com/modelcontextprotocol/rust-sdk",
       "stars": 4159,
-      "forks": 736,
+      "forks": 737,
       "language": {
         "name": "Rust",
         "color": "#dea584"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "ce22bccb0fc79bf0d63ce927bd5778943367cf69ddba3b872c4a4f5465371d15",
-  "generatedAt": "2026-11-29T15:48:10.477Z"
+  "fingerprint": "8e156d5334c141ae8fe463841cd096fb4f97eb248b53b8a1186ca3a661b7bb11",
+  "generatedAt": "2026-11-29T16:18:21.153Z"
 }
