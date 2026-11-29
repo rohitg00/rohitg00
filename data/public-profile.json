@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 132838,
+    "ownedStars": 132842,
     "commits": 7215,
     "pullRequests": 1921,
     "issues": 298,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 227,
-      "measuredValue": 81132,
+      "measuredValue": 81136,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,9 +87,9 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81132,
-      "forks": 14568,
-      "updatedAt": "2026-11-29T16:42:42Z",
+      "stars": 81136,
+      "forks": 14567,
+      "updatedAt": "2026-11-29T17:04:12Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
@@ -299,12 +299,12 @@
       "url": "https://github.com/microsoft",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 17763,
+      "ecosystemStars": 17764,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "microsoft/mcp-for-beginners",
-          "stars": 17763,
+          "stars": 17764,
           "url": "https://github.com/microsoft/mcp-for-beginners"
         }
       ],
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "7e025e98aa05c258981afd0679389eff33be3df87c0febf5659a529d92cf4885",
-  "generatedAt": "2026-11-29T16:48:22.742Z"
+  "fingerprint": "55395e0e7aa640846f669e59498fbfec9c0aa4353cb52be066694bdb97df5954",
+  "generatedAt": "2026-11-29T17:18:03.832Z"
 }
