@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 132842,
+    "ownedStars": 132846,
     "commits": 7215,
     "pullRequests": 1921,
     "issues": 298,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 227,
-      "measuredValue": 81136,
+      "measuredValue": 81139,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,7 +87,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81136,
+      "stars": 81139,
       "forks": 14567,
       "updatedAt": "2026-11-29T17:04:12Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -286,7 +286,7 @@
       "name": "DevOps_Books",
       "nameWithOwner": "rohitg00/DevOps_Books",
       "url": "https://github.com/rohitg00/DevOps_Books",
-      "stars": 2163,
+      "stars": 2164,
       "forks": 1245,
       "updatedAt": "2025-05-29T16:02:36Z",
       "createdAt": "2022-05-24T10:22:56Z",
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "55395e0e7aa640846f669e59498fbfec9c0aa4353cb52be066694bdb97df5954",
-  "generatedAt": "2026-11-29T17:18:03.832Z"
+  "fingerprint": "1719912cdc1c1fb1a1d44023d787551796846b8a390ab9b8ffcaac6302fa8b69",
+  "generatedAt": "2026-11-29T17:48:05.289Z"
 }
