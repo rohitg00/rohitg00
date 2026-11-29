@@ -3,11 +3,11 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7836,
+    "followers": 7837,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 132766,
+    "ownedStars": 132771,
     "commits": 7201,
     "pullRequests": 1911,
     "issues": 298,
@@ -19,13 +19,13 @@
   "ranking": {
     "followerWorld": {
       "position": 533,
-      "measuredValue": 7836,
+      "measuredValue": 7837,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 227,
-      "measuredValue": 81070,
+      "measuredValue": 81075,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,7 +87,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81070,
+      "stars": 81075,
       "forks": 14542,
       "updatedAt": "2026-11-27T14:19:38Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -360,12 +360,12 @@
       "url": "https://github.com/kubernetes",
       "avatarUrl": "https://avatars.githubusercontent.com/u/13629408?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 5447,
+      "ecosystemStars": 5448,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "kubernetes/website",
-          "stars": 5447,
+          "stars": 5448,
           "url": "https://github.com/kubernetes/website"
         }
       ],
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "9c3a828efabb7ca4bd7e24592550c043548133d492ac37663b7b06e118029f60",
-  "generatedAt": "2026-11-29T06:25:57.398Z"
+  "fingerprint": "25c0f9bd45d50b844e59ceaad74048cc709979ce6817985b3194321406364948",
+  "generatedAt": "2026-11-29T06:49:05.472Z"
 }
