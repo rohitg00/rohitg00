@@ -3,13 +3,13 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7838,
+    "followers": 7839,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 132801,
+    "ownedStars": 132808,
     "commits": 7201,
-    "pullRequests": 1911,
+    "pullRequests": 1913,
     "issues": 298,
     "reviews": 86,
     "windowDays": 365,
@@ -19,13 +19,13 @@
   "ranking": {
     "followerWorld": {
       "position": 533,
-      "measuredValue": 7838,
+      "measuredValue": 7839,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 227,
-      "measuredValue": 81103,
+      "measuredValue": 81108,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,9 +87,9 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81103,
-      "forks": 14557,
-      "updatedAt": "2026-11-27T14:19:38Z",
+      "stars": 81108,
+      "forks": 14558,
+      "updatedAt": "2026-11-29T12:16:33Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
@@ -188,9 +188,9 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30665,
+      "stars": 30667,
       "forks": 2733,
-      "updatedAt": "2026-11-28T20:16:19Z",
+      "updatedAt": "2026-11-29T12:07:03Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
         {
@@ -299,12 +299,12 @@
       "url": "https://github.com/microsoft",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 17762,
+      "ecosystemStars": 17761,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "microsoft/mcp-for-beginners",
-          "stars": 17762,
+          "stars": 17761,
           "url": "https://github.com/microsoft/mcp-for-beginners"
         }
       ],
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "f4ed70aeac0bd4c76dfdb2bb3c81705189cb485e250baf49d9a8a928cfd71d86",
-  "generatedAt": "2026-11-29T11:47:47.788Z"
+  "fingerprint": "a3fbc028f9ebf3cba779a4c1be6699028dc9ed5d6a3ef44eceae8575d50e2fcc",
+  "generatedAt": "2026-11-29T12:22:45.297Z"
 }
