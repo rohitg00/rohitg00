@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 132790,
+    "ownedStars": 132794,
     "commits": 7201,
     "pullRequests": 1911,
     "issues": 298,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 227,
-      "measuredValue": 81092,
+      "measuredValue": 81095,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81092,
-      "forks": 14551,
+      "stars": 81095,
+      "forks": 14552,
       "updatedAt": "2026-11-27T14:19:38Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -343,12 +343,12 @@
       "url": "https://github.com/docker",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5429470?v=4",
       "mergedPullRequests": 2,
-      "ecosystemStars": 591,
+      "ecosystemStars": 592,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "docker/mcp-registry",
-          "stars": 591,
+          "stars": 592,
           "url": "https://github.com/docker/mcp-registry"
         }
       ],
@@ -489,8 +489,8 @@
     {
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
-      "stars": 591,
-      "forks": 3633,
+      "stars": 592,
+      "forks": 3634,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "180c8a65114a833ebd2cfd93a644751fc4b965fb42aa51fdc7a28907c702a863",
-  "generatedAt": "2026-11-29T09:48:13.187Z"
+  "fingerprint": "edb6e77ce75b5e5f10faa73aad153b8cb09ba1e1d1b8ba1b1ca5cad0af24a12e",
+  "generatedAt": "2026-11-29T10:18:11.783Z"
 }
