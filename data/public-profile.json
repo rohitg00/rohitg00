@@ -3,11 +3,11 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7844,
+    "followers": 7845,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 132906,
+    "ownedStars": 132908,
     "commits": 7229,
     "pullRequests": 1923,
     "issues": 298,
@@ -19,13 +19,13 @@
   "ranking": {
     "followerWorld": {
       "position": 532,
-      "measuredValue": 7844,
+      "measuredValue": 7845,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
-      "position": 227,
-      "measuredValue": 81188,
+      "position": 228,
+      "measuredValue": 81190,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,7 +87,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81188,
+      "stars": 81190,
       "forks": 14586,
       "updatedAt": "2026-11-30T00:32:36Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "27b45a5046b0a615cb31193cd0304177ebb839e9306f8078608d0b3720dba00a",
-  "generatedAt": "2026-11-30T06:37:12.657Z"
+  "fingerprint": "2700087f95d3ca6bb06678554fd24595f808cd666c7980a3e5749fabe384ced2",
+  "generatedAt": "2026-11-30T07:00:39.595Z"
 }
