@@ -3,29 +3,29 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7848,
+    "followers": 7850,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 133002,
+    "ownedStars": 133018,
     "commits": 7232,
     "pullRequests": 1925,
     "issues": 298,
     "reviews": 86,
     "windowDays": 365,
-    "windowStart": "2025-11-30",
-    "windowEnd": "2026-11-30"
+    "windowStart": "2025-12-01",
+    "windowEnd": "2026-12-01"
   },
   "ranking": {
     "followerWorld": {
       "position": 531,
-      "measuredValue": 7848,
+      "measuredValue": 7850,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 227,
-      "measuredValue": 81265,
+      "measuredValue": 81277,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81265,
-      "forks": 14611,
+      "stars": 81277,
+      "forks": 14614,
       "updatedAt": "2026-11-30T17:45:15Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -188,8 +188,8 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30695,
-      "forks": 2739,
+      "stars": 30698,
+      "forks": 2740,
       "updatedAt": "2026-11-30T06:23:29Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
@@ -260,8 +260,8 @@
       "name": "awesome-claude-code-toolkit",
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
-      "stars": 2877,
-      "forks": 1158,
+      "stars": 2878,
+      "forks": 1159,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 593,
-      "forks": 3690,
+      "forks": 3698,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "8678765485a929e4428ba2b76ecfd83f44c0c7706ec646ac53a8619845e978b7",
-  "generatedAt": "2026-11-30T22:19:58.789Z"
+  "fingerprint": "153fecff8cf605fb3c5671f7f2f704ec5b67e753118401dfd5f9a2097a479764",
+  "generatedAt": "2026-12-01T01:31:38.306Z"
 }
