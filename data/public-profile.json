@@ -3,11 +3,11 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7852,
+    "followers": 7853,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 133064,
+    "ownedStars": 133066,
     "commits": 7242,
     "pullRequests": 1925,
     "issues": 298,
@@ -19,13 +19,13 @@
   "ranking": {
     "followerWorld": {
       "position": 531,
-      "measuredValue": 7852,
+      "measuredValue": 7853,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 226,
-      "measuredValue": 81309,
+      "measuredValue": 81310,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81309,
-      "forks": 14622,
+      "stars": 81310,
+      "forks": 14623,
       "updatedAt": "2026-11-30T17:45:15Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30704,
+      "stars": 30705,
       "forks": 2741,
       "updatedAt": "2026-11-30T06:23:29Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -316,12 +316,12 @@
       "url": "https://github.com/cncf",
       "avatarUrl": "https://avatars.githubusercontent.com/u/13455738?v=4",
       "mergedPullRequests": 5,
-      "ecosystemStars": 10504,
+      "ecosystemStars": 10505,
       "repositoryCount": 3,
       "repositories": [
         {
           "nameWithOwner": "cncf/landscape",
-          "stars": 10045,
+          "stars": 10046,
           "url": "https://github.com/cncf/landscape"
         },
         {
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "fc6024071808dbb090a03693fc791d02edde4c986445a131bd631ecd4da57ffc",
-  "generatedAt": "2026-12-01T08:30:05.845Z"
+  "fingerprint": "5d16e7be0532565ca56db05c1c3295d944a4830275dcd9b537bbc8755c505a5a",
+  "generatedAt": "2026-12-01T08:53:07.202Z"
 }
