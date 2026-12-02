@@ -88,7 +88,7 @@
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 81375,
-      "forks": 14631,
+      "forks": 14632,
       "updatedAt": "2026-11-30T17:45:15Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -261,7 +261,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2882,
-      "forks": 1162,
+      "forks": 1163,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 593,
-      "forks": 3740,
+      "forks": 3741,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "b7fb7e2b6c48d066e927b4d9310725ade9d00ac204f0993b26777f548b6e2d24",
-  "generatedAt": "2026-12-02T02:31:29.582Z"
+  "fingerprint": "e0a52b6a02caca7ede2e22de6dbcd087dbc52127d0077130c3669670463eac19",
+  "generatedAt": "2026-12-02T03:28:06.997Z"
 }
