@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 133267,
+    "ownedStars": 133268,
     "commits": 7235,
     "pullRequests": 1925,
     "issues": 297,
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30741,
+      "stars": 30742,
       "forks": 2750,
       "updatedAt": "2026-11-30T06:23:29Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -360,12 +360,12 @@
       "url": "https://github.com/kubernetes",
       "avatarUrl": "https://avatars.githubusercontent.com/u/13629408?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 5449,
+      "ecosystemStars": 5450,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "kubernetes/website",
-          "stars": 5449,
+          "stars": 5450,
           "url": "https://github.com/kubernetes/website"
         }
       ],
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 593,
-      "forks": 3779,
+      "forks": 3783,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "06974976fbc3001447a0afd6294b5224e941261aaa3becf979952ff27ad3db0a",
-  "generatedAt": "2026-12-02T22:22:53.946Z"
+  "fingerprint": "62f7b671e76dd256cce1e4a3db58800b0b6214bafe6cdd3647e9cd95ad68d085",
+  "generatedAt": "2026-12-02T23:22:53.870Z"
 }
