@@ -88,7 +88,7 @@
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 81467,
-      "forks": 14662,
+      "forks": 14663,
       "updatedAt": "2026-12-02T21:31:21Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "8940192ed3ff5a1e3ce4dacadd67175ad72f0733db903dcbf6db1c1bffae246b",
-  "generatedAt": "2026-12-03T03:53:34.839Z"
+  "fingerprint": "a8263b87e6c76baedcd8eb67436c6652b9ab30f39374319f226485baa6087073",
+  "generatedAt": "2026-12-03T04:27:25.920Z"
 }
