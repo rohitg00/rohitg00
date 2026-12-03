@@ -3,11 +3,11 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7866,
+    "followers": 7865,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 133327,
+    "ownedStars": 133328,
     "commits": 7226,
     "pullRequests": 1922,
     "issues": 297,
@@ -19,13 +19,13 @@
   "ranking": {
     "followerWorld": {
       "position": 532,
-      "measuredValue": 7866,
+      "measuredValue": 7865,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 228,
-      "measuredValue": 81501,
+      "measuredValue": 81502,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,7 +87,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81501,
+      "stars": 81502,
       "forks": 14670,
       "updatedAt": "2026-12-02T21:31:21Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -394,12 +394,12 @@
       "url": "https://github.com/iii-hq",
       "avatarUrl": "https://avatars.githubusercontent.com/u/258310054?v=4",
       "mergedPullRequests": 413,
-      "ecosystemStars": 19131,
+      "ecosystemStars": 19130,
       "repositoryCount": 5,
       "repositories": [
         {
           "nameWithOwner": "iii-hq/iii",
-          "stars": 18978,
+          "stars": 18977,
           "url": "https://github.com/iii-hq/iii"
         },
         {
@@ -444,7 +444,7 @@
     {
       "nameWithOwner": "iii-hq/iii",
       "url": "https://github.com/iii-hq/iii",
-      "stars": 18978,
+      "stars": 18977,
       "forks": 1275,
       "language": {
         "name": "Rust",
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "eb792048874eae9cfba08d6ca1cd8d40e6cd9b2fdddd74d2736ae0f82cf95308",
-  "generatedAt": "2026-12-03T13:25:41.461Z"
+  "fingerprint": "c7038bf3e1212983c5b1eaa703a8b503593db015b52315c925f571cd470fcaa2",
+  "generatedAt": "2026-12-03T13:51:37.231Z"
 }
