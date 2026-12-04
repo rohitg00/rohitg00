@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 133461,
+    "ownedStars": 133462,
     "commits": 7218,
     "pullRequests": 1923,
     "issues": 297,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 227,
-      "measuredValue": 81617,
+      "measuredValue": 81618,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,30 +87,30 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81617,
-      "forks": 14706,
+      "stars": 81618,
+      "forks": 14708,
       "updatedAt": "2026-12-04T20:14:37Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
           "name": "Python",
           "color": "#3572A5",
-          "percentage": 37.3
+          "percentage": 37
         },
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "percentage": 27.9
+          "percentage": 28.5
         },
         {
           "name": "TypeScript",
           "color": "#3178c6",
-          "percentage": 16.4
+          "percentage": 16.2
         },
         {
           "name": "HTML",
           "color": "#e34c26",
-          "percentage": 8.6
+          "percentage": 8.5
         },
         {
           "name": "Rust",
@@ -299,12 +299,12 @@
       "url": "https://github.com/microsoft",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 17802,
+      "ecosystemStars": 17801,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "microsoft/mcp-for-beginners",
-          "stars": 17802,
+          "stars": 17801,
           "url": "https://github.com/microsoft/mcp-for-beginners"
         }
       ],
@@ -377,12 +377,12 @@
       "url": "https://github.com/modelcontextprotocol",
       "avatarUrl": "https://avatars.githubusercontent.com/u/182288589?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 4192,
+      "ecosystemStars": 4193,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "modelcontextprotocol/rust-sdk",
-          "stars": 4192,
+          "stars": 4193,
           "url": "https://github.com/modelcontextprotocol/rust-sdk"
         }
       ],
@@ -474,7 +474,7 @@
     {
       "nameWithOwner": "modelcontextprotocol/rust-sdk",
       "url": "https://github.com/modelcontextprotocol/rust-sdk",
-      "stars": 4192,
+      "stars": 4193,
       "forks": 747,
       "language": {
         "name": "Rust",
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 596,
-      "forks": 3893,
+      "forks": 3894,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "7a3a6932ed3caf9e486512e9d505276390ff56a849c40a2b99cd2fd9f1e2d624",
-  "generatedAt": "2026-12-04T20:19:13.204Z"
+  "fingerprint": "a4e8c1a3c56e5589726baea816720ce082a86f93603fd8b87644beb9a0b4aa28",
+  "generatedAt": "2026-12-04T20:47:59.035Z"
 }
