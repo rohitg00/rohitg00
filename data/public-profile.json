@@ -189,7 +189,7 @@
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
       "stars": 30756,
-      "forks": 2752,
+      "forks": 2753,
       "updatedAt": "2026-12-03T05:23:22Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 596,
-      "forks": 3843,
+      "forks": 3845,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "26cf9db9619748b440f74fa86d1f3608195305a65ee34e5d239890ec03b4e3ce",
-  "generatedAt": "2026-12-04T03:48:37.865Z"
+  "fingerprint": "0ba0ed35bc25c9438cfac93ffa08adcdbf8cb7638b39698222de8aba2a10f32c",
+  "generatedAt": "2026-12-04T04:20:31.910Z"
 }
