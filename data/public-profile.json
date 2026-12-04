@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 133381,
+    "ownedStars": 133388,
     "commits": 7216,
     "pullRequests": 1921,
     "issues": 297,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 228,
-      "measuredValue": 81545,
+      "measuredValue": 81550,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81545,
-      "forks": 14682,
+      "stars": 81550,
+      "forks": 14684,
       "updatedAt": "2026-12-02T21:31:21Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30758,
+      "stars": 30759,
       "forks": 2752,
       "updatedAt": "2026-12-03T05:23:22Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -260,7 +260,7 @@
       "name": "awesome-claude-code-toolkit",
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
-      "stars": 2889,
+      "stars": 2890,
       "forks": 1176,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 596,
-      "forks": 3861,
+      "forks": 3864,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "773bb9c6e8041d79727d413698c8d9d5189a99dfafd829d300ca8243b45cc64f",
-  "generatedAt": "2026-12-04T09:21:24.596Z"
+  "fingerprint": "834fd745800e21286f65d19f3076248880310604c4cab2907f781a9401fb1f3a",
+  "generatedAt": "2026-12-04T09:47:55.116Z"
 }
