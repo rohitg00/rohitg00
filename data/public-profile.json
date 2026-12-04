@@ -7,14 +7,14 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 133350,
-    "commits": 7226,
-    "pullRequests": 1922,
+    "ownedStars": 133357,
+    "commits": 7216,
+    "pullRequests": 1921,
     "issues": 297,
-    "reviews": 85,
+    "reviews": 83,
     "windowDays": 365,
-    "windowStart": "2025-12-03",
-    "windowEnd": "2026-12-03"
+    "windowStart": "2025-12-04",
+    "windowEnd": "2026-12-04"
   },
   "ranking": {
     "followerWorld": {
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 228,
-      "measuredValue": 81519,
+      "measuredValue": 81525,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81519,
-      "forks": 14680,
+      "stars": 81525,
+      "forks": 14681,
       "updatedAt": "2026-12-02T21:31:21Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -260,8 +260,8 @@
       "name": "awesome-claude-code-toolkit",
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
-      "stars": 2888,
-      "forks": 1173,
+      "stars": 2889,
+      "forks": 1174,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -299,12 +299,12 @@
       "url": "https://github.com/microsoft",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 17797,
+      "ecosystemStars": 17798,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "microsoft/mcp-for-beginners",
-          "stars": 17797,
+          "stars": 17798,
           "url": "https://github.com/microsoft/mcp-for-beginners"
         }
       ],
@@ -377,12 +377,12 @@
       "url": "https://github.com/modelcontextprotocol",
       "avatarUrl": "https://avatars.githubusercontent.com/u/182288589?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 4189,
+      "ecosystemStars": 4190,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "modelcontextprotocol/rust-sdk",
-          "stars": 4189,
+          "stars": 4190,
           "url": "https://github.com/modelcontextprotocol/rust-sdk"
         }
       ],
@@ -445,7 +445,7 @@
       "nameWithOwner": "iii-hq/iii",
       "url": "https://github.com/iii-hq/iii",
       "stars": 18977,
-      "forks": 1275,
+      "forks": 1276,
       "language": {
         "name": "Rust",
         "color": "#dea584"
@@ -474,7 +474,7 @@
     {
       "nameWithOwner": "modelcontextprotocol/rust-sdk",
       "url": "https://github.com/modelcontextprotocol/rust-sdk",
-      "stars": 4189,
+      "stars": 4190,
       "forks": 745,
       "language": {
         "name": "Rust",
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 596,
-      "forks": 3835,
+      "forks": 3839,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -510,12 +510,12 @@
     "MCP"
   ],
   "builderIndex": {
-    "score": 97.8,
+    "score": 97.7,
     "scale": 100,
     "values": {
       "creation": 100,
       "shipping": 100,
-      "collaboration": 90.1,
+      "collaboration": 89.9,
       "maintenance": 100,
       "community": 97.4
     },
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "9ace80f35e31c94a3d160f23b817c036155f37f961b0411e61f80f53a78f4285",
-  "generatedAt": "2026-12-03T22:48:37.413Z"
+  "fingerprint": "4443cdfdf6dca021bd38052090b560f093b7999cb331ae318788795a85aec684",
+  "generatedAt": "2026-12-04T01:04:06.437Z"
 }
