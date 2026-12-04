@@ -7,9 +7,9 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 133422,
+    "ownedStars": 133427,
     "commits": 7216,
-    "pullRequests": 1921,
+    "pullRequests": 1922,
     "issues": 297,
     "reviews": 83,
     "windowDays": 365,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 227,
-      "measuredValue": 81580,
+      "measuredValue": 81585,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,9 +87,9 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81580,
-      "forks": 14690,
-      "updatedAt": "2026-12-02T21:31:21Z",
+      "stars": 81585,
+      "forks": 14695,
+      "updatedAt": "2026-12-04T16:23:49Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
@@ -316,12 +316,12 @@
       "url": "https://github.com/cncf",
       "avatarUrl": "https://avatars.githubusercontent.com/u/13455738?v=4",
       "mergedPullRequests": 5,
-      "ecosystemStars": 10505,
+      "ecosystemStars": 10506,
       "repositoryCount": 3,
       "repositories": [
         {
           "nameWithOwner": "cncf/landscape",
-          "stars": 10046,
+          "stars": 10047,
           "url": "https://github.com/cncf/landscape"
         },
         {
@@ -475,7 +475,7 @@
       "nameWithOwner": "modelcontextprotocol/rust-sdk",
       "url": "https://github.com/modelcontextprotocol/rust-sdk",
       "stars": 4192,
-      "forks": 746,
+      "forks": 747,
       "language": {
         "name": "Rust",
         "color": "#dea584"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "72069c7ada0c5ba425bc72d68075d6cdef751d0741de93dd0f7493012bedb294",
-  "generatedAt": "2026-12-04T15:48:04.781Z"
+  "fingerprint": "b3b22c3b43773c5395fab8c4b3bd3bad570d60f5221526745687e1c32f81570e",
+  "generatedAt": "2026-12-04T16:48:20.607Z"
 }
