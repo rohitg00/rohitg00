@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 133529,
+    "ownedStars": 133535,
     "commits": 7211,
     "pullRequests": 1922,
     "issues": 297,
@@ -24,8 +24,8 @@
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
-      "position": 227,
-      "measuredValue": 81683,
+      "position": 228,
+      "measuredValue": 81688,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81683,
-      "forks": 14727,
+      "stars": 81688,
+      "forks": 14729,
       "updatedAt": "2026-12-04T20:14:37Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -394,12 +394,12 @@
       "url": "https://github.com/iii-hq",
       "avatarUrl": "https://avatars.githubusercontent.com/u/258310054?v=4",
       "mergedPullRequests": 413,
-      "ecosystemStars": 19130,
+      "ecosystemStars": 19131,
       "repositoryCount": 5,
       "repositories": [
         {
           "nameWithOwner": "iii-hq/iii",
-          "stars": 18977,
+          "stars": 18978,
           "url": "https://github.com/iii-hq/iii"
         },
         {
@@ -444,7 +444,7 @@
     {
       "nameWithOwner": "iii-hq/iii",
       "url": "https://github.com/iii-hq/iii",
-      "stars": 18977,
+      "stars": 18978,
       "forks": 1276,
       "language": {
         "name": "Rust",
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "6fa0addb018b8f5819ab82c9958af1d1b8bd4bb34acd08b5671f69bd9e210671",
-  "generatedAt": "2026-12-05T05:48:07.196Z"
+  "fingerprint": "eb4e746a6dff0da8d495b1adf80b1dcb2728da6250ae3a39c9f3989eee6c59a9",
+  "generatedAt": "2026-12-05T06:25:29.380Z"
 }
