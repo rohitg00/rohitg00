@@ -7,9 +7,9 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 133579,
+    "ownedStars": 133580,
     "commits": 7211,
-    "pullRequests": 1922,
+    "pullRequests": 1923,
     "issues": 297,
     "reviews": 83,
     "windowDays": 365,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 227,
-      "measuredValue": 81728,
+      "measuredValue": 81729,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,9 +87,9 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81728,
+      "stars": 81729,
       "forks": 14732,
-      "updatedAt": "2026-12-04T20:14:37Z",
+      "updatedAt": "2026-12-05T13:36:03Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "99d06a5c4cadb1bdaa18fb16731d207784a5e274ece8b2992610326c18d70dac",
-  "generatedAt": "2026-12-05T13:17:56.956Z"
+  "fingerprint": "28edfb7a8eb650ab2085daea39d622af10b9298a9ab943d77c268a435fdbc165",
+  "generatedAt": "2026-12-05T13:48:01.923Z"
 }
