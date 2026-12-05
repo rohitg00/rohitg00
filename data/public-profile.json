@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 133559,
+    "ownedStars": 133566,
     "commits": 7211,
     "pullRequests": 1922,
     "issues": 297,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 227,
-      "measuredValue": 81707,
+      "measuredValue": 81713,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,7 +87,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81707,
+      "stars": 81713,
       "forks": 14731,
       "updatedAt": "2026-12-04T20:14:37Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30772,
+      "stars": 30773,
       "forks": 2754,
       "updatedAt": "2026-12-03T05:23:22Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 595,
-      "forks": 3915,
+      "forks": 3916,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "44bf62e008d58a6862f3ddadb56e224bf19d875a5423a489c5adc30d564ca6f6",
-  "generatedAt": "2026-12-05T09:47:59.119Z"
+  "fingerprint": "d48832baa5069bfe194b691d4d553a6705f2b2a8aab482366e2adedb9ec6cf7f",
+  "generatedAt": "2026-12-05T10:18:06.754Z"
 }
