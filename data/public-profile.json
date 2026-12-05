@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 133578,
+    "ownedStars": 133577,
     "commits": 7211,
     "pullRequests": 1922,
     "issues": 297,
@@ -234,7 +234,7 @@
       "name": "pro-workflow",
       "nameWithOwner": "rohitg00/pro-workflow",
       "url": "https://github.com/rohitg00/pro-workflow",
-      "stars": 2976,
+      "stars": 2975,
       "forks": 299,
       "updatedAt": "2026-09-29T10:12:13Z",
       "createdAt": "2026-02-01T19:47:29Z",
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 595,
-      "forks": 3916,
+      "forks": 3917,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "eeb361ae8901b4bb878ea7b3406d97b96429dba61fc1aee9d0a01153c0227058",
-  "generatedAt": "2026-12-05T11:48:25.478Z"
+  "fingerprint": "96fd15ff13f4fa9edb3e2d1b6d6185a7f180cbf8e9f599af1f919ae7ecba3fe6",
+  "generatedAt": "2026-12-05T12:22:22.928Z"
 }
