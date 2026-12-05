@@ -88,7 +88,7 @@
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 81735,
-      "forks": 14730,
+      "forks": 14731,
       "updatedAt": "2026-12-05T14:57:17Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -377,12 +377,12 @@
       "url": "https://github.com/modelcontextprotocol",
       "avatarUrl": "https://avatars.githubusercontent.com/u/182288589?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 4196,
+      "ecosystemStars": 4197,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "modelcontextprotocol/rust-sdk",
-          "stars": 4196,
+          "stars": 4197,
           "url": "https://github.com/modelcontextprotocol/rust-sdk"
         }
       ],
@@ -474,7 +474,7 @@
     {
       "nameWithOwner": "modelcontextprotocol/rust-sdk",
       "url": "https://github.com/modelcontextprotocol/rust-sdk",
-      "stars": 4196,
+      "stars": 4197,
       "forks": 750,
       "language": {
         "name": "Rust",
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 595,
-      "forks": 3923,
+      "forks": 3927,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "04b8124986be13402071a334681ffbf741cda6d0f3de69f90ebbeac8c759cbcf",
-  "generatedAt": "2026-12-05T17:47:58.951Z"
+  "fingerprint": "8c5c66dfd7a94544a22fca78ce36e986f5c542c7b8cbf0b0d6ed32ce5a7ec75f",
+  "generatedAt": "2026-12-05T18:18:54.848Z"
 }
