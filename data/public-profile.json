@@ -261,7 +261,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2892,
-      "forks": 1179,
+      "forks": 1180,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 595,
-      "forks": 3922,
+      "forks": 3923,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "b29a78e8154d38f749a01b87f78cc6b65a262aa11512701f8dbd41b8f1c32cd5",
-  "generatedAt": "2026-12-05T17:18:03.208Z"
+  "fingerprint": "04b8124986be13402071a334681ffbf741cda6d0f3de69f90ebbeac8c759cbcf",
+  "generatedAt": "2026-12-05T17:47:58.951Z"
 }
