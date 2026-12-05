@@ -9,7 +9,7 @@
   "metrics": {
     "ownedStars": 133585,
     "commits": 7215,
-    "pullRequests": 1924,
+    "pullRequests": 1925,
     "issues": 297,
     "reviews": 83,
     "windowDays": 365,
@@ -89,7 +89,7 @@
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 81733,
       "forks": 14732,
-      "updatedAt": "2026-12-05T14:47:09Z",
+      "updatedAt": "2026-12-05T14:57:17Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "d2dd22a25e0fbd7cdc65018bc952eed1fd74b290500583213a43ea06a3fed3b3",
-  "generatedAt": "2026-12-05T14:48:02.120Z"
+  "fingerprint": "e4fa58abb5e8843b3ce2cc6713605b244de74d7c1f59fa1c6056c3c8c409bb27",
+  "generatedAt": "2026-12-05T15:17:43.126Z"
 }
