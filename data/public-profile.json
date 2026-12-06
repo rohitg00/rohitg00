@@ -3,11 +3,11 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7878,
+    "followers": 7879,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 133616,
+    "ownedStars": 133619,
     "commits": 7217,
     "pullRequests": 1934,
     "issues": 297,
@@ -19,13 +19,13 @@
   "ranking": {
     "followerWorld": {
       "position": 531,
-      "measuredValue": 7878,
+      "measuredValue": 7879,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 227,
-      "measuredValue": 81754,
+      "measuredValue": 81757,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,7 +87,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81754,
+      "stars": 81757,
       "forks": 14734,
       "updatedAt": "2026-12-06T00:16:32Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -261,7 +261,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2893,
-      "forks": 1183,
+      "forks": 1184,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "b1619924064e428e4982e2896b168d5c6896187b75d13573be20caa4c577c50c",
-  "generatedAt": "2026-12-06T03:48:07.820Z"
+  "fingerprint": "55a5a7b9b82058c2c31423b84bb4e7c8945e43e6289b7e9819c6ccda155feb3f",
+  "generatedAt": "2026-12-06T04:19:49.368Z"
 }
