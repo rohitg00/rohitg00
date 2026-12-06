@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 133631,
+    "ownedStars": 133634,
     "commits": 7217,
     "pullRequests": 1934,
     "issues": 297,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 227,
-      "measuredValue": 81765,
+      "measuredValue": 81767,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,7 +87,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81765,
+      "stars": 81767,
       "forks": 14736,
       "updatedAt": "2026-12-06T00:16:32Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30780,
+      "stars": 30781,
       "forks": 2755,
       "updatedAt": "2026-12-06T00:15:11Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -299,12 +299,12 @@
       "url": "https://github.com/microsoft",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 17805,
+      "ecosystemStars": 17806,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "microsoft/mcp-for-beginners",
-          "stars": 17805,
+          "stars": 17806,
           "url": "https://github.com/microsoft/mcp-for-beginners"
         }
       ],
@@ -343,12 +343,12 @@
       "url": "https://github.com/docker",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5429470?v=4",
       "mergedPullRequests": 2,
-      "ecosystemStars": 595,
+      "ecosystemStars": 596,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "docker/mcp-registry",
-          "stars": 595,
+          "stars": 596,
           "url": "https://github.com/docker/mcp-registry"
         }
       ],
@@ -489,8 +489,8 @@
     {
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
-      "stars": 595,
-      "forks": 3955,
+      "stars": 596,
+      "forks": 3957,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "d05044c35e8194987af309d22955405ae28434ed1b730f49959997a0a7ca4d3d",
-  "generatedAt": "2026-12-06T07:47:58.458Z"
+  "fingerprint": "31df411f8410cc7e73517d70b8968470ae6b0deef95a407a6069bf2a4382c75d",
+  "generatedAt": "2026-12-06T08:20:38.502Z"
 }
