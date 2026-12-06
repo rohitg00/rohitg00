@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 133634,
+    "ownedStars": 133635,
     "commits": 7217,
     "pullRequests": 1934,
     "issues": 297,
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30780,
+      "stars": 30781,
       "forks": 2755,
       "updatedAt": "2026-12-06T00:15:11Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 596,
-      "forks": 3957,
+      "forks": 3958,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "26c43f291886a2d944ed8fe2c8a3606267f1814f54e11524674341d9a29d1331",
-  "generatedAt": "2026-12-06T08:47:54.009Z"
+  "fingerprint": "b044205f66754ccb391e4e248e98401c81a549793a2f5e46702ca2d35cd092fe",
+  "generatedAt": "2026-12-06T09:18:22.368Z"
 }
