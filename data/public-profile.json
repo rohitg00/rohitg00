@@ -7,9 +7,9 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 133668,
+    "ownedStars": 133671,
     "commits": 7290,
-    "pullRequests": 1943,
+    "pullRequests": 1944,
     "issues": 297,
     "reviews": 83,
     "windowDays": 365,
@@ -24,8 +24,8 @@
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
-      "position": 227,
-      "measuredValue": 81793,
+      "position": 226,
+      "measuredValue": 81796,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81793,
-      "forks": 14746,
+      "stars": 81796,
+      "forks": 14749,
       "updatedAt": "2026-12-06T13:59:32Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -190,7 +190,7 @@
       "url": "https://github.com/rohitg00/agentmemory",
       "stars": 30785,
       "forks": 2755,
-      "updatedAt": "2026-12-06T14:47:42Z",
+      "updatedAt": "2026-12-06T14:57:40Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
         {
@@ -377,12 +377,12 @@
       "url": "https://github.com/modelcontextprotocol",
       "avatarUrl": "https://avatars.githubusercontent.com/u/182288589?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 4202,
+      "ecosystemStars": 4203,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "modelcontextprotocol/rust-sdk",
-          "stars": 4202,
+          "stars": 4203,
           "url": "https://github.com/modelcontextprotocol/rust-sdk"
         }
       ],
@@ -474,7 +474,7 @@
     {
       "nameWithOwner": "modelcontextprotocol/rust-sdk",
       "url": "https://github.com/modelcontextprotocol/rust-sdk",
-      "stars": 4202,
+      "stars": 4203,
       "forks": 751,
       "language": {
         "name": "Rust",
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 596,
-      "forks": 3963,
+      "forks": 3964,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "2f997cc67c1b86803be641012ac04027225c95987accbe934f76cf091650bca1",
-  "generatedAt": "2026-12-06T14:48:16.214Z"
+  "fingerprint": "81ca6905d9c30ba0d91fdd5e9bce933f7bbb1cddf58aac8c7533c192e2e89c04",
+  "generatedAt": "2026-12-06T15:17:49.557Z"
 }
