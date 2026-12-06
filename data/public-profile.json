@@ -95,12 +95,12 @@
         {
           "name": "Python",
           "color": "#3572A5",
-          "percentage": 36.9
+          "percentage": 37
         },
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "percentage": 28.7
+          "percentage": 28.6
         },
         {
           "name": "TypeScript",
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "0a459851d2ffc707868f8b07a250490f46fa53d5dcf6a3d4caf828e4e472b6cf",
-  "generatedAt": "2026-12-06T00:40:11.644Z"
+  "fingerprint": "2b523c3c396a62a744fce7ecab9de57f7e26bbc3316b852953a02c68fee8d69f",
+  "generatedAt": "2026-12-06T00:55:32.092Z"
 }
