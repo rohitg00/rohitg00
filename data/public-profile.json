@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 133671,
+    "ownedStars": 133675,
     "commits": 7290,
     "pullRequests": 1944,
     "issues": 297,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 226,
-      "measuredValue": 81796,
+      "measuredValue": 81798,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81796,
-      "forks": 14749,
+      "stars": 81798,
+      "forks": 14750,
       "updatedAt": "2026-12-06T13:59:32Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30785,
+      "stars": 30786,
       "forks": 2755,
       "updatedAt": "2026-12-06T14:57:40Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -201,17 +201,17 @@
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "percentage": 7.9
+          "percentage": 8
         },
         {
           "name": "HTML",
           "color": "#e34c26",
-          "percentage": 6.2
+          "percentage": 6.1
         },
         {
           "name": "Python",
           "color": "#3572A5",
-          "percentage": 1.4
+          "percentage": 1.3
         },
         {
           "name": "CSS",
@@ -260,8 +260,8 @@
       "name": "awesome-claude-code-toolkit",
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
-      "stars": 2896,
-      "forks": 1187,
+      "stars": 2897,
+      "forks": 1188,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -394,12 +394,12 @@
       "url": "https://github.com/iii-hq",
       "avatarUrl": "https://avatars.githubusercontent.com/u/258310054?v=4",
       "mergedPullRequests": 413,
-      "ecosystemStars": 19132,
+      "ecosystemStars": 19133,
       "repositoryCount": 5,
       "repositories": [
         {
           "nameWithOwner": "iii-hq/iii",
-          "stars": 18979,
+          "stars": 18980,
           "url": "https://github.com/iii-hq/iii"
         },
         {
@@ -444,7 +444,7 @@
     {
       "nameWithOwner": "iii-hq/iii",
       "url": "https://github.com/iii-hq/iii",
-      "stars": 18979,
+      "stars": 18980,
       "forks": 1277,
       "language": {
         "name": "Rust",
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 596,
-      "forks": 3964,
+      "forks": 3965,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "81ca6905d9c30ba0d91fdd5e9bce933f7bbb1cddf58aac8c7533c192e2e89c04",
-  "generatedAt": "2026-12-06T15:17:49.557Z"
+  "fingerprint": "70503a042390d0e6e8ae74e74c1afcac468ca0eb18f7d459d6d04341b3e67ed1",
+  "generatedAt": "2026-12-06T15:48:01.549Z"
 }
