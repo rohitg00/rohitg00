@@ -360,12 +360,12 @@
       "url": "https://github.com/kubernetes",
       "avatarUrl": "https://avatars.githubusercontent.com/u/13629408?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 5451,
+      "ecosystemStars": 5452,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "kubernetes/website",
-          "stars": 5451,
+          "stars": 5452,
           "url": "https://github.com/kubernetes/website"
         }
       ],
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "b044205f66754ccb391e4e248e98401c81a549793a2f5e46702ca2d35cd092fe",
-  "generatedAt": "2026-12-06T09:18:22.368Z"
+  "fingerprint": "003343c7450352eed6a401fe8dde7e946b106de50d4c5aaa58a0f53a470e75fa",
+  "generatedAt": "2026-12-06T09:47:56.778Z"
 }
