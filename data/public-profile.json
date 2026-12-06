@@ -7,9 +7,9 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 133699,
-    "commits": 7351,
-    "pullRequests": 1953,
+    "ownedStars": 133700,
+    "commits": 7358,
+    "pullRequests": 1955,
     "issues": 297,
     "reviews": 83,
     "windowDays": 365,
@@ -24,7 +24,7 @@
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
-      "position": 226,
+      "position": 227,
       "measuredValue": 81812,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
@@ -89,7 +89,7 @@
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 81812,
       "forks": 14756,
-      "updatedAt": "2026-12-06T20:13:35Z",
+      "updatedAt": "2026-12-06T20:35:04Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
@@ -190,33 +190,33 @@
       "url": "https://github.com/rohitg00/agentmemory",
       "stars": 30794,
       "forks": 2754,
-      "updatedAt": "2026-12-06T20:18:08Z",
+      "updatedAt": "2026-12-06T20:45:38Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
         {
           "name": "TypeScript",
           "color": "#3178c6",
-          "percentage": 83
+          "percentage": 82.7
         },
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "percentage": 8
+          "percentage": 7.8
         },
         {
           "name": "HTML",
           "color": "#e34c26",
-          "percentage": 6.1
+          "percentage": 5.9
         },
         {
           "name": "Python",
           "color": "#3572A5",
-          "percentage": 1.3
+          "percentage": 2.1
         },
         {
           "name": "CSS",
           "color": "#663399",
-          "percentage": 1.3
+          "percentage": 1.2
         },
         {
           "name": "Shell",
@@ -394,12 +394,12 @@
       "url": "https://github.com/iii-hq",
       "avatarUrl": "https://avatars.githubusercontent.com/u/258310054?v=4",
       "mergedPullRequests": 413,
-      "ecosystemStars": 19135,
+      "ecosystemStars": 19136,
       "repositoryCount": 5,
       "repositories": [
         {
           "nameWithOwner": "iii-hq/iii",
-          "stars": 18982,
+          "stars": 18983,
           "url": "https://github.com/iii-hq/iii"
         },
         {
@@ -444,7 +444,7 @@
     {
       "nameWithOwner": "iii-hq/iii",
       "url": "https://github.com/iii-hq/iii",
-      "stars": 18982,
+      "stars": 18983,
       "forks": 1277,
       "language": {
         "name": "Rust",
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "22ac992d522ca4efa2d886a37ada6ce4379f55e0c04ccb536687fd5fc1eaa4af",
-  "generatedAt": "2026-12-06T20:18:20.575Z"
+  "fingerprint": "38553380feaf708ec33a233c2c3f7160eee824e05a9ad667c678c6d703202786",
+  "generatedAt": "2026-12-06T20:48:07.011Z"
 }
