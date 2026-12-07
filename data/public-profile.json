@@ -3,11 +3,11 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7883,
+    "followers": 7884,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 133739,
+    "ownedStars": 133758,
     "commits": 7388,
     "pullRequests": 1969,
     "issues": 297,
@@ -19,13 +19,13 @@
   "ranking": {
     "followerWorld": {
       "position": 531,
-      "measuredValue": 7883,
+      "measuredValue": 7884,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 225,
-      "measuredValue": 81845,
+      "measuredValue": 81862,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81845,
-      "forks": 14766,
+      "stars": 81862,
+      "forks": 14769,
       "updatedAt": "2026-12-06T20:35:04Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -188,9 +188,9 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30797,
+      "stars": 30799,
       "forks": 2753,
-      "updatedAt": "2026-12-07T00:58:18Z",
+      "updatedAt": "2026-12-07T06:24:54Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
         {
@@ -261,7 +261,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2897,
-      "forks": 1193,
+      "forks": 1194,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -299,12 +299,12 @@
       "url": "https://github.com/microsoft",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 17809,
+      "ecosystemStars": 17810,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "microsoft/mcp-for-beginners",
-          "stars": 17809,
+          "stars": 17810,
           "url": "https://github.com/microsoft/mcp-for-beginners"
         }
       ],
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 596,
-      "forks": 3995,
+      "forks": 3996,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "24cf31da112458460c53f3fb65c2bf3b980295e90e6ced11f25d7eada8e943cd",
-  "generatedAt": "2026-12-07T05:47:56.905Z"
+  "fingerprint": "0eb5d5a4cb317749d4b1a33fef1c385aaab14a89cecf3a77caa44e42e3a5e1bd",
+  "generatedAt": "2026-12-07T07:23:23.216Z"
 }
