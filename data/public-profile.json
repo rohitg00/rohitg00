@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 133918,
+    "ownedStars": 133931,
     "commits": 7422,
     "pullRequests": 1970,
     "issues": 297,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 224,
-      "measuredValue": 82005,
+      "measuredValue": 82018,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 82005,
-      "forks": 14796,
+      "stars": 82018,
+      "forks": 14799,
       "updatedAt": "2026-12-07T14:03:09Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -196,12 +196,12 @@
         {
           "name": "TypeScript",
           "color": "#3178c6",
-          "percentage": 82.7
+          "percentage": 82.2
         },
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "percentage": 7.8
+          "percentage": 7.7
         },
         {
           "name": "HTML",
@@ -211,12 +211,12 @@
         {
           "name": "Python",
           "color": "#3572A5",
-          "percentage": 2.1
+          "percentage": 2.8
         },
         {
           "name": "CSS",
           "color": "#663399",
-          "percentage": 1.4
+          "percentage": 1.3
         },
         {
           "name": "Shell",
@@ -299,12 +299,12 @@
       "url": "https://github.com/microsoft",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 17812,
+      "ecosystemStars": 17813,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "microsoft/mcp-for-beginners",
-          "stars": 17812,
+          "stars": 17813,
           "url": "https://github.com/microsoft/mcp-for-beginners"
         }
       ],
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 597,
-      "forks": 4015,
+      "forks": 4016,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "994e09114bd042393af0c438d204958e4b77784e050c2b8c3cb71b69dee93199",
-  "generatedAt": "2026-12-07T16:20:20.449Z"
+  "fingerprint": "529d457370cf73b2a65260a7e3a212c87845e4b3d2352593f8f9214e3ac25ac5",
+  "generatedAt": "2026-12-07T16:48:29.778Z"
 }
