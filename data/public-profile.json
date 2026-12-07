@@ -3,11 +3,11 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7882,
+    "followers": 7883,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 133712,
+    "ownedStars": 133715,
     "commits": 7388,
     "pullRequests": 1969,
     "issues": 297,
@@ -19,13 +19,13 @@
   "ranking": {
     "followerWorld": {
       "position": 531,
-      "measuredValue": 7882,
+      "measuredValue": 7883,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 225,
-      "measuredValue": 81821,
+      "measuredValue": 81825,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81821,
-      "forks": 14756,
+      "stars": 81825,
+      "forks": 14758,
       "updatedAt": "2026-12-06T20:35:04Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30795,
+      "stars": 30794,
       "forks": 2753,
       "updatedAt": "2026-12-07T00:58:18Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -261,7 +261,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2897,
-      "forks": 1190,
+      "forks": 1191,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "cdd815034bf23571f0c4a742629e7325885d36123ec05d2de1d616ed85d9c207",
-  "generatedAt": "2026-12-07T01:48:16.873Z"
+  "fingerprint": "9dd8dca77e6e7465a3ff777d77ca2e36237ef1bba82384007bf9d1f495923669",
+  "generatedAt": "2026-12-07T02:24:31.856Z"
 }
