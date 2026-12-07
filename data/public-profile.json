@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 133908,
+    "ownedStars": 133918,
     "commits": 7422,
     "pullRequests": 1970,
     "issues": 297,
@@ -18,14 +18,14 @@
   },
   "ranking": {
     "followerWorld": {
-      "position": 531,
+      "position": 530,
       "measuredValue": 7896,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
-      "position": 225,
-      "measuredValue": 81996,
+      "position": 224,
+      "measuredValue": 82005,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 81996,
-      "forks": 14792,
+      "stars": 82005,
+      "forks": 14796,
       "updatedAt": "2026-12-07T14:03:09Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30808,
+      "stars": 30809,
       "forks": 2752,
       "updatedAt": "2026-12-07T15:30:15Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -475,7 +475,7 @@
       "nameWithOwner": "modelcontextprotocol/rust-sdk",
       "url": "https://github.com/modelcontextprotocol/rust-sdk",
       "stars": 4208,
-      "forks": 752,
+      "forks": 753,
       "language": {
         "name": "Rust",
         "color": "#dea584"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "750b3074c1ea7f6ff6c7c77ea1dc1a61221ffd3fc5d5bc82bab6139af7587af2",
-  "generatedAt": "2026-12-07T15:47:48.031Z"
+  "fingerprint": "994e09114bd042393af0c438d204958e4b77784e050c2b8c3cb71b69dee93199",
+  "generatedAt": "2026-12-07T16:20:20.449Z"
 }
