@@ -3,11 +3,11 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7908,
+    "followers": 7909,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134220,
+    "ownedStars": 134240,
     "commits": 7433,
     "pullRequests": 1978,
     "issues": 297,
@@ -19,13 +19,13 @@
   "ranking": {
     "followerWorld": {
       "position": 528,
-      "measuredValue": 7908,
+      "measuredValue": 7909,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 226,
-      "measuredValue": 82289,
+      "measuredValue": 82307,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 82289,
-      "forks": 14881,
+      "stars": 82307,
+      "forks": 14883,
       "updatedAt": "2026-12-08T10:31:44Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30824,
+      "stars": 30826,
       "forks": 2756,
       "updatedAt": "2026-12-07T23:34:10Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -475,7 +475,7 @@
       "nameWithOwner": "modelcontextprotocol/rust-sdk",
       "url": "https://github.com/modelcontextprotocol/rust-sdk",
       "stars": 4209,
-      "forks": 756,
+      "forks": 757,
       "language": {
         "name": "Rust",
         "color": "#dea584"
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 599,
-      "forks": 4062,
+      "forks": 4063,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "b57e3200d979a974c303b506a7583c30cac03d514e69b04cb64cd80b6a8ab902",
-  "generatedAt": "2026-12-08T17:48:29.394Z"
+  "fingerprint": "8eb29ab391c11ae919bd7d723e41e5a31fa83303e07f787bda9f3fee6a2873d4",
+  "generatedAt": "2026-12-08T18:48:06.700Z"
 }
