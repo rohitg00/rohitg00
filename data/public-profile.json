@@ -7,8 +7,8 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134035,
-    "commits": 7431,
+    "ownedStars": 134040,
+    "commits": 7432,
     "pullRequests": 1978,
     "issues": 297,
     "reviews": 83,
@@ -18,14 +18,14 @@
   },
   "ranking": {
     "followerWorld": {
-      "position": 529,
+      "position": 530,
       "measuredValue": 7903,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 226,
-      "measuredValue": 82111,
+      "measuredValue": 82113,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,20 +87,20 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 82111,
-      "forks": 14824,
-      "updatedAt": "2026-12-08T09:43:15Z",
+      "stars": 82113,
+      "forks": 14825,
+      "updatedAt": "2026-12-08T10:07:05Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
           "name": "Python",
           "color": "#3572A5",
-          "percentage": 36.7
+          "percentage": 36.6
         },
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "percentage": 28.8
+          "percentage": 28.9
         },
         {
           "name": "TypeScript",
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30817,
+      "stars": 30820,
       "forks": 2754,
       "updatedAt": "2026-12-07T23:34:10Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -299,12 +299,12 @@
       "url": "https://github.com/microsoft",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 17819,
+      "ecosystemStars": 17820,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "microsoft/mcp-for-beginners",
-          "stars": 17819,
+          "stars": 17820,
           "url": "https://github.com/microsoft/mcp-for-beginners"
         }
       ],
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 597,
-      "forks": 4039,
+      "forks": 4040,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "7a869e5f3dd0bd00e330dcfde995bd98ab72a9d4cc5ea35f42b66e6df1abcce8",
-  "generatedAt": "2026-12-08T09:47:56.339Z"
+  "fingerprint": "b5d5326c319cebc390523faf5ccdac6ca73a74d56de6bbd91dc4f809b3c39793",
+  "generatedAt": "2026-12-08T10:18:59.947Z"
 }
