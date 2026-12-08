@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134195,
+    "ownedStars": 134207,
     "commits": 7433,
     "pullRequests": 1978,
     "issues": 297,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 226,
-      "measuredValue": 82265,
+      "measuredValue": 82277,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,7 +87,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 82265,
+      "stars": 82277,
       "forks": 14880,
       "updatedAt": "2026-12-08T10:31:44Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -475,7 +475,7 @@
       "nameWithOwner": "modelcontextprotocol/rust-sdk",
       "url": "https://github.com/modelcontextprotocol/rust-sdk",
       "stars": 4209,
-      "forks": 755,
+      "forks": 756,
       "language": {
         "name": "Rust",
         "color": "#dea584"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "f048a52180b36038e72018c1335b60484bd6877ef0bc48aa42260b8ac16491c8",
-  "generatedAt": "2026-12-08T16:47:58.338Z"
+  "fingerprint": "3f7a549ff54bf71ee806911276106e88f4457b2b266a34243ad8635c26684928",
+  "generatedAt": "2026-12-08T17:18:34.108Z"
 }
