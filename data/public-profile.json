@@ -7,9 +7,9 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134026,
-    "commits": 7429,
-    "pullRequests": 1975,
+    "ownedStars": 134029,
+    "commits": 7430,
+    "pullRequests": 1976,
     "issues": 297,
     "reviews": 83,
     "windowDays": 365,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 226,
-      "measuredValue": 82105,
+      "measuredValue": 82107,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,9 +87,9 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 82105,
+      "stars": 82107,
       "forks": 14824,
-      "updatedAt": "2026-12-08T00:14:16Z",
+      "updatedAt": "2026-12-08T09:15:15Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30814,
+      "stars": 30815,
       "forks": 2754,
       "updatedAt": "2026-12-07T23:34:10Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -394,12 +394,12 @@
       "url": "https://github.com/iii-hq",
       "avatarUrl": "https://avatars.githubusercontent.com/u/258310054?v=4",
       "mergedPullRequests": 413,
-      "ecosystemStars": 19140,
+      "ecosystemStars": 19141,
       "repositoryCount": 5,
       "repositories": [
         {
           "nameWithOwner": "iii-hq/iii",
-          "stars": 18987,
+          "stars": 18988,
           "url": "https://github.com/iii-hq/iii"
         },
         {
@@ -430,7 +430,7 @@
       "nameWithOwner": "iii-hq/workers",
       "url": "https://github.com/iii-hq/workers",
       "stars": 119,
-      "forks": 35,
+      "forks": 36,
       "language": {
         "name": "Rust",
         "color": "#dea584"
@@ -444,7 +444,7 @@
     {
       "nameWithOwner": "iii-hq/iii",
       "url": "https://github.com/iii-hq/iii",
-      "stars": 18987,
+      "stars": 18988,
       "forks": 1277,
       "language": {
         "name": "Rust",
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "0a52b18cadea2b1b5f15281070d7ff6a3d43418014e02bb253ce75ca2ab9064c",
-  "generatedAt": "2026-12-08T08:47:43.042Z"
+  "fingerprint": "b23d69c1f106b4164b312f546f28705629df3dc728a87a0de0d1533f95c31709",
+  "generatedAt": "2026-12-08T09:20:47.586Z"
 }
