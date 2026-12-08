@@ -3,12 +3,12 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7903,
+    "followers": 7904,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134040,
-    "commits": 7432,
+    "ownedStars": 134041,
+    "commits": 7433,
     "pullRequests": 1978,
     "issues": 297,
     "reviews": 83,
@@ -18,14 +18,14 @@
   },
   "ranking": {
     "followerWorld": {
-      "position": 530,
-      "measuredValue": 7903,
+      "position": 529,
+      "measuredValue": 7904,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 226,
-      "measuredValue": 82113,
+      "measuredValue": 82114,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,9 +87,9 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 82113,
+      "stars": 82114,
       "forks": 14825,
-      "updatedAt": "2026-12-08T10:07:05Z",
+      "updatedAt": "2026-12-08T10:31:44Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
@@ -299,12 +299,12 @@
       "url": "https://github.com/microsoft",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 17820,
+      "ecosystemStars": 17821,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "microsoft/mcp-for-beginners",
-          "stars": 17820,
+          "stars": 17821,
           "url": "https://github.com/microsoft/mcp-for-beginners"
         }
       ],
@@ -360,12 +360,12 @@
       "url": "https://github.com/kubernetes",
       "avatarUrl": "https://avatars.githubusercontent.com/u/13629408?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 5454,
+      "ecosystemStars": 5453,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "kubernetes/website",
-          "stars": 5454,
+          "stars": 5453,
           "url": "https://github.com/kubernetes/website"
         }
       ],
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 597,
-      "forks": 4040,
+      "forks": 4041,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "b5d5326c319cebc390523faf5ccdac6ca73a74d56de6bbd91dc4f809b3c39793",
-  "generatedAt": "2026-12-08T10:18:59.947Z"
+  "fingerprint": "4940bbfb90600be259251e2a570e5e248a5ec99c696b81f0d266d6567c08d170",
+  "generatedAt": "2026-12-08T10:48:02.601Z"
 }
