@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134240,
+    "ownedStars": 134245,
     "commits": 7433,
     "pullRequests": 1978,
     "issues": 297,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 226,
-      "measuredValue": 82307,
+      "measuredValue": 82312,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 82307,
-      "forks": 14883,
+      "stars": 82312,
+      "forks": 14884,
       "updatedAt": "2026-12-08T10:31:44Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -394,12 +394,12 @@
       "url": "https://github.com/iii-hq",
       "avatarUrl": "https://avatars.githubusercontent.com/u/258310054?v=4",
       "mergedPullRequests": 413,
-      "ecosystemStars": 19140,
+      "ecosystemStars": 19141,
       "repositoryCount": 5,
       "repositories": [
         {
           "nameWithOwner": "iii-hq/iii",
-          "stars": 18987,
+          "stars": 18988,
           "url": "https://github.com/iii-hq/iii"
         },
         {
@@ -444,7 +444,7 @@
     {
       "nameWithOwner": "iii-hq/iii",
       "url": "https://github.com/iii-hq/iii",
-      "stars": 18987,
+      "stars": 18988,
       "forks": 1278,
       "language": {
         "name": "Rust",
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 599,
-      "forks": 4063,
+      "forks": 4065,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "8eb29ab391c11ae919bd7d723e41e5a31fa83303e07f787bda9f3fee6a2873d4",
-  "generatedAt": "2026-12-08T18:48:06.700Z"
+  "fingerprint": "7728a714e2c02daef7670e19a7be7efa0e43b1f9b25a94d3865731d4aac183b1",
+  "generatedAt": "2026-12-08T19:18:32.691Z"
 }
