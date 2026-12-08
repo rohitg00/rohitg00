@@ -3,11 +3,11 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7904,
+    "followers": 7908,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134137,
+    "ownedStars": 134161,
     "commits": 7433,
     "pullRequests": 1978,
     "issues": 297,
@@ -18,14 +18,14 @@
   },
   "ranking": {
     "followerWorld": {
-      "position": 529,
-      "measuredValue": 7904,
+      "position": 528,
+      "measuredValue": 7908,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
-      "position": 228,
-      "measuredValue": 82208,
+      "position": 227,
+      "measuredValue": 82231,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 82208,
-      "forks": 14864,
+      "stars": 82231,
+      "forks": 14874,
       "updatedAt": "2026-12-08T10:31:44Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30822,
+      "stars": 30823,
       "forks": 2754,
       "updatedAt": "2026-12-07T23:34:10Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -343,12 +343,12 @@
       "url": "https://github.com/docker",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5429470?v=4",
       "mergedPullRequests": 2,
-      "ecosystemStars": 598,
+      "ecosystemStars": 599,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "docker/mcp-registry",
-          "stars": 598,
+          "stars": 599,
           "url": "https://github.com/docker/mcp-registry"
         }
       ],
@@ -394,12 +394,12 @@
       "url": "https://github.com/iii-hq",
       "avatarUrl": "https://avatars.githubusercontent.com/u/258310054?v=4",
       "mergedPullRequests": 413,
-      "ecosystemStars": 19141,
+      "ecosystemStars": 19140,
       "repositoryCount": 5,
       "repositories": [
         {
           "nameWithOwner": "iii-hq/iii",
-          "stars": 18988,
+          "stars": 18987,
           "url": "https://github.com/iii-hq/iii"
         },
         {
@@ -444,7 +444,7 @@
     {
       "nameWithOwner": "iii-hq/iii",
       "url": "https://github.com/iii-hq/iii",
-      "stars": 18988,
+      "stars": 18987,
       "forks": 1278,
       "language": {
         "name": "Rust",
@@ -489,8 +489,8 @@
     {
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
-      "stars": 598,
-      "forks": 4055,
+      "stars": 599,
+      "forks": 4058,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -517,7 +517,7 @@
       "shipping": 100,
       "collaboration": 89.9,
       "maintenance": 100,
-      "community": 97.4
+      "community": 97.5
     },
     "model": {
       "version": "1.0.0",
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "002f38ffcf6f740b1eb83203b92886caaf7a5a0c50385dcb3ccf02b4fd8695db",
-  "generatedAt": "2026-12-08T14:19:07.356Z"
+  "fingerprint": "e792022e1b6f5090bd1cab2a57c3e9cda2b43a43bf6dc8fab17825613e1dfade",
+  "generatedAt": "2026-12-08T15:18:51.985Z"
 }
