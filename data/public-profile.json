@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134021,
+    "ownedStars": 134022,
     "commits": 7428,
     "pullRequests": 1975,
     "issues": 297,
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30812,
+      "stars": 30813,
       "forks": 2754,
       "updatedAt": "2026-12-07T23:34:10Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -261,7 +261,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2898,
-      "forks": 1192,
+      "forks": 1193,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -360,12 +360,12 @@
       "url": "https://github.com/kubernetes",
       "avatarUrl": "https://avatars.githubusercontent.com/u/13629408?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 5453,
+      "ecosystemStars": 5454,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "kubernetes/website",
-          "stars": 5453,
+          "stars": 5454,
           "url": "https://github.com/kubernetes/website"
         }
       ],
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "4a51d18df29dc8303be9abf5dab9b6e844d32ad7d051dbf6b9244421735f970b",
-  "generatedAt": "2026-12-08T06:50:12.251Z"
+  "fingerprint": "81df4e5c8d500d9cdcfb50ff4576d428213faba9b4a7522f42e77d6dedf03333",
+  "generatedAt": "2026-12-08T07:19:47.779Z"
 }
