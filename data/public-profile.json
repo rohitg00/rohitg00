@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134050,
+    "ownedStars": 134062,
     "commits": 7433,
     "pullRequests": 1978,
     "issues": 297,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 226,
-      "measuredValue": 82122,
+      "measuredValue": 82134,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 82122,
-      "forks": 14831,
+      "stars": 82134,
+      "forks": 14836,
       "updatedAt": "2026-12-08T10:31:44Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -100,7 +100,7 @@
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "percentage": 28.9
+          "percentage": 29
         },
         {
           "name": "TypeScript",
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 598,
-      "forks": 4042,
+      "forks": 4045,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "550c570c06abc18215a9f2d5ecbd65642d82460ffe50523705f0ace8b341d47b",
-  "generatedAt": "2026-12-08T11:18:03.849Z"
+  "fingerprint": "a666ec80644f3fc9add4e0fa0df2fc40afb3bee97afa8127d8b41b1147b33ada",
+  "generatedAt": "2026-12-08T11:47:53.313Z"
 }
