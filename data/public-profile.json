@@ -3,11 +3,11 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7922,
+    "followers": 7923,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134706,
+    "ownedStars": 134713,
     "commits": 7431,
     "pullRequests": 1977,
     "issues": 296,
@@ -19,13 +19,13 @@
   "ranking": {
     "followerWorld": {
       "position": 527,
-      "measuredValue": 7922,
+      "measuredValue": 7923,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
-      "position": 222,
-      "measuredValue": 82750,
+      "position": 221,
+      "measuredValue": 82756,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,7 +87,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 82750,
+      "stars": 82756,
       "forks": 14922,
       "updatedAt": "2026-12-08T10:31:44Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -399,12 +399,12 @@
       "url": "https://github.com/iii-hq",
       "avatarUrl": "https://avatars.githubusercontent.com/u/258310054?v=4",
       "mergedPullRequests": 413,
-      "ecosystemStars": 19143,
+      "ecosystemStars": 19145,
       "repositoryCount": 5,
       "repositories": [
         {
           "nameWithOwner": "iii-hq/iii",
-          "stars": 18990,
+          "stars": 18992,
           "url": "https://github.com/iii-hq/iii"
         },
         {
@@ -449,7 +449,7 @@
     {
       "nameWithOwner": "iii-hq/iii",
       "url": "https://github.com/iii-hq/iii",
-      "stars": 18990,
+      "stars": 18992,
       "forks": 1278,
       "language": {
         "name": "Rust",
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 598,
-      "forks": 4105,
+      "forks": 4106,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "6e3be4e01072038f9933cf67e1c5708abd2cfff8b77309e804800b044ac14b84",
-  "generatedAt": "2026-12-09T12:29:08.343Z"
+  "fingerprint": "90cf3c875ecd2fb22e8d44f7fe414df1e8aced8d49a53ac8e133443afb86d441",
+  "generatedAt": "2026-12-09T12:51:22.902Z"
 }
