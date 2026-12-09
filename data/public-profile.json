@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134533,
+    "ownedStars": 134548,
     "commits": 7431,
     "pullRequests": 1977,
     "issues": 296,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 223,
-      "measuredValue": 82584,
+      "measuredValue": 82598,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 82584,
-      "forks": 14909,
+      "stars": 82598,
+      "forks": 14912,
       "updatedAt": "2026-12-08T10:31:44Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30834,
+      "stars": 30835,
       "forks": 2756,
       "updatedAt": "2026-12-07T23:34:10Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -261,7 +261,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2902,
-      "forks": 1199,
+      "forks": 1200,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "91a6a027a1f509707a86e76186c6abb1c992b2ff1253d96d625fadaa2d996c8a",
-  "generatedAt": "2026-12-09T06:58:16.716Z"
+  "fingerprint": "e793f0c2e282539af4a5d2deeae115e1a62323cb6fc4dfc4343c0c840fff7f56",
+  "generatedAt": "2026-12-09T07:23:57.318Z"
 }
