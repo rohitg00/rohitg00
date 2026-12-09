@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 598,
-      "forks": 4129,
+      "forks": 4131,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "414e756a72291a9865c167902a78b1c951b3f4ba57107c9ab60801e5216f7558",
-  "generatedAt": "2026-12-09T22:48:33.196Z"
+  "fingerprint": "fcaeba456835bce3263abe8411d7dee1f69ad81b7adc2ddd13c31f4d3caa03b0",
+  "generatedAt": "2026-12-09T23:18:45.816Z"
 }
