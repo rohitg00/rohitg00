@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134463,
+    "ownedStars": 134477,
     "commits": 7431,
     "pullRequests": 1977,
     "issues": 296,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 224,
-      "measuredValue": 82517,
+      "measuredValue": 82531,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 82517,
-      "forks": 14902,
+      "stars": 82531,
+      "forks": 14903,
       "updatedAt": "2026-12-08T10:31:44Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -316,12 +316,12 @@
       "url": "https://github.com/cncf",
       "avatarUrl": "https://avatars.githubusercontent.com/u/13455738?v=4",
       "mergedPullRequests": 5,
-      "ecosystemStars": 10506,
+      "ecosystemStars": 10505,
       "repositoryCount": 3,
       "repositories": [
         {
           "nameWithOwner": "cncf/landscape",
-          "stars": 10046,
+          "stars": 10045,
           "url": "https://github.com/cncf/landscape"
         },
         {
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "269265298e8c25bb688d03b5e57ee2c79b4fca8ac309fe60dfa9a46f3a610a54",
-  "generatedAt": "2026-12-09T04:51:01.878Z"
+  "fingerprint": "f4df8450a81e35b8e98042d5d856b16786099618c7ed1a38cbf92c3f7503ef55",
+  "generatedAt": "2026-12-09T05:22:34.404Z"
 }
