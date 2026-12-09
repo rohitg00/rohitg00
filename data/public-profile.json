@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134777,
+    "ownedStars": 134778,
     "commits": 7433,
     "pullRequests": 1979,
     "issues": 296,
@@ -88,7 +88,7 @@
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 82812,
-      "forks": 14928,
+      "forks": 14929,
       "updatedAt": "2026-12-09T17:51:04Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30843,
+      "stars": 30844,
       "forks": 2758,
       "updatedAt": "2026-12-07T23:34:10Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -261,7 +261,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2903,
-      "forks": 1205,
+      "forks": 1206,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -365,12 +365,12 @@
       "url": "https://github.com/kubernetes",
       "avatarUrl": "https://avatars.githubusercontent.com/u/13629408?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 5454,
+      "ecosystemStars": 5455,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "kubernetes/website",
-          "stars": 5454,
+          "stars": 5455,
           "url": "https://github.com/kubernetes/website"
         }
       ],
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 598,
-      "forks": 4115,
+      "forks": 4118,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "451d5d2b4d7adc56b24fa9d6ba0789920f24b2b9630bd8950c8c938395dc7b12",
-  "generatedAt": "2026-12-09T19:18:23.544Z"
+  "fingerprint": "b5064a4c229aafa39d1f6e30b01db5a6316c9af9d7414a88dbf94e358e0587dd",
+  "generatedAt": "2026-12-09T19:48:46.994Z"
 }
