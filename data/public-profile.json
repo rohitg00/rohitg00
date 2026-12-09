@@ -7,14 +7,14 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134303,
-    "commits": 7433,
-    "pullRequests": 1978,
-    "issues": 297,
-    "reviews": 83,
+    "ownedStars": 134317,
+    "commits": 7431,
+    "pullRequests": 1977,
+    "issues": 296,
+    "reviews": 82,
     "windowDays": 365,
-    "windowStart": "2025-12-08",
-    "windowEnd": "2026-12-08"
+    "windowStart": "2025-12-09",
+    "windowEnd": "2026-12-09"
   },
   "ranking": {
     "followerWorld": {
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 226,
-      "measuredValue": 82365,
+      "measuredValue": 82378,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,7 +87,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 82365,
+      "stars": 82378,
       "forks": 14892,
       "updatedAt": "2026-12-08T10:31:44Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30830,
+      "stars": 30831,
       "forks": 2757,
       "updatedAt": "2026-12-07T23:34:10Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -490,7 +490,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 598,
-      "forks": 4087,
+      "forks": 4089,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "8462b6b0b3fbd6f464996308defb8fb840437570b721b9344fef69d2a2c00c75",
-  "generatedAt": "2026-12-08T23:47:49.369Z"
+  "fingerprint": "549c5670c3b82a5765b1039dd1c73ccd7e0ed4c8f5a1c5b5afd2e72bc315bc2a",
+  "generatedAt": "2026-12-09T00:37:52.126Z"
 }
