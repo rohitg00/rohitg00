@@ -3,11 +3,11 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7914,
+    "followers": 7916,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134346,
+    "ownedStars": 134389,
     "commits": 7431,
     "pullRequests": 1977,
     "issues": 296,
@@ -19,13 +19,13 @@
   "ranking": {
     "followerWorld": {
       "position": 527,
-      "measuredValue": 7914,
+      "measuredValue": 7916,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 226,
-      "measuredValue": 82405,
+      "measuredValue": 82445,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 82405,
-      "forks": 14893,
+      "stars": 82445,
+      "forks": 14896,
       "updatedAt": "2026-12-08T10:31:44Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -260,8 +260,8 @@
       "name": "awesome-claude-code-toolkit",
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
-      "stars": 2899,
-      "forks": 1197,
+      "stars": 2901,
+      "forks": 1198,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -556,6 +556,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "565b05e31252e64b040bc8d59f5a1dbb800086c8d0a63c86f367c5ce861a120c",
-  "generatedAt": "2026-12-09T01:18:33.981Z"
+  "fingerprint": "c44717209dcebfdb87dc5c2eef498f20e637acecddb5bddda5cb9da5409f0ee4",
+  "generatedAt": "2026-12-09T02:23:02.434Z"
 }
