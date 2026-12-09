@@ -3,12 +3,12 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7926,
+    "followers": 7927,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134791,
-    "commits": 7433,
+    "ownedStars": 134792,
+    "commits": 7434,
     "pullRequests": 1979,
     "issues": 296,
     "reviews": 82,
@@ -19,7 +19,7 @@
   "ranking": {
     "followerWorld": {
       "position": 527,
-      "measuredValue": 7926,
+      "measuredValue": 7927,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30844,
+      "stars": 30845,
       "forks": 2759,
       "updatedAt": "2026-12-07T23:34:10Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -382,12 +382,12 @@
       "url": "https://github.com/modelcontextprotocol",
       "avatarUrl": "https://avatars.githubusercontent.com/u/182288589?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 4212,
+      "ecosystemStars": 4213,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "modelcontextprotocol/rust-sdk",
-          "stars": 4212,
+          "stars": 4213,
           "url": "https://github.com/modelcontextprotocol/rust-sdk"
         }
       ],
@@ -479,7 +479,7 @@
     {
       "nameWithOwner": "modelcontextprotocol/rust-sdk",
       "url": "https://github.com/modelcontextprotocol/rust-sdk",
-      "stars": 4212,
+      "stars": 4213,
       "forks": 761,
       "language": {
         "name": "Rust",
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 598,
-      "forks": 4131,
+      "forks": 4130,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "fcaeba456835bce3263abe8411d7dee1f69ad81b7adc2ddd13c31f4d3caa03b0",
-  "generatedAt": "2026-12-09T23:18:45.816Z"
+  "fingerprint": "b0f59a918a21ddd4eea64744a641a76d7e4e9eb12c2e6eb2f1f1ef538167411a",
+  "generatedAt": "2026-12-09T23:48:26.749Z"
 }
