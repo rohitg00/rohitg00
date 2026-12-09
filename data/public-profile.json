@@ -3,13 +3,13 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7925,
+    "followers": 7926,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134763,
-    "commits": 7432,
-    "pullRequests": 1978,
+    "ownedStars": 134770,
+    "commits": 7433,
+    "pullRequests": 1979,
     "issues": 296,
     "reviews": 82,
     "windowDays": 365,
@@ -19,13 +19,13 @@
   "ranking": {
     "followerWorld": {
       "position": 527,
-      "measuredValue": 7925,
+      "measuredValue": 7926,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 221,
-      "measuredValue": 82799,
+      "measuredValue": 82806,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,9 +87,9 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 82799,
-      "forks": 14927,
-      "updatedAt": "2026-12-09T17:48:01Z",
+      "stars": 82806,
+      "forks": 14928,
+      "updatedAt": "2026-12-09T17:51:04Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
@@ -480,7 +480,7 @@
       "nameWithOwner": "modelcontextprotocol/rust-sdk",
       "url": "https://github.com/modelcontextprotocol/rust-sdk",
       "stars": 4212,
-      "forks": 760,
+      "forks": 761,
       "language": {
         "name": "Rust",
         "color": "#dea584"
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 598,
-      "forks": 4110,
+      "forks": 4114,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "7f49b894bb2e9a69b1801e38640af6ce50b87762ba1b5ef4dbb9942228919950",
-  "generatedAt": "2026-12-09T17:48:22.127Z"
+  "fingerprint": "399730424850db1a23f2f958d25f224c86cd62938e4f9e9a3f0b8d57cbc986d8",
+  "generatedAt": "2026-12-09T18:47:46.719Z"
 }
