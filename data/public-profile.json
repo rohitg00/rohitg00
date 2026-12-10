@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134807,
+    "ownedStars": 134812,
     "commits": 7427,
     "pullRequests": 1975,
     "issues": 296,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 223,
-      "measuredValue": 82834,
+      "measuredValue": 82837,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 82834,
-      "forks": 14930,
+      "stars": 82837,
+      "forks": 14931,
       "updatedAt": "2026-12-09T17:51:04Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30847,
+      "stars": 30849,
       "forks": 2759,
       "updatedAt": "2026-12-07T23:34:10Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -480,7 +480,7 @@
       "nameWithOwner": "modelcontextprotocol/rust-sdk",
       "url": "https://github.com/modelcontextprotocol/rust-sdk",
       "stars": 4213,
-      "forks": 761,
+      "forks": 762,
       "language": {
         "name": "Rust",
         "color": "#dea584"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "2a077163674e368bdc31c32cf8484170c5f08714bde3219a4813e542442e52d9",
-  "generatedAt": "2026-12-10T01:52:53.365Z"
+  "fingerprint": "c8e3214fa1c9350a743f56055c27594c292c17bf1cfec2943638c495449e446a",
+  "generatedAt": "2026-12-10T02:29:40.894Z"
 }
