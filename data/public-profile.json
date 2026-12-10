@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134822,
+    "ownedStars": 134823,
     "commits": 7427,
     "pullRequests": 1975,
     "issues": 296,
@@ -88,7 +88,7 @@
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 82844,
-      "forks": 14930,
+      "forks": 14932,
       "updatedAt": "2026-12-09T17:51:04Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30851,
+      "stars": 30852,
       "forks": 2759,
       "updatedAt": "2026-12-07T23:34:10Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "590da5f1507b06197935151854ced894fc076c3581c1fed0e0e7bfeae42708b5",
-  "generatedAt": "2026-12-10T04:25:27.963Z"
+  "fingerprint": "24659a38313dcbd2c66682665748dd7494ed6ec9921bead7f2c9e6b4773ce53b",
+  "generatedAt": "2026-12-10T04:50:55.277Z"
 }
