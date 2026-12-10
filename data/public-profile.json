@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134849,
+    "ownedStars": 134851,
     "commits": 7427,
     "pullRequests": 1975,
     "issues": 296,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 223,
-      "measuredValue": 82865,
+      "measuredValue": 82867,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 82865,
-      "forks": 14936,
+      "stars": 82867,
+      "forks": 14937,
       "updatedAt": "2026-12-09T17:51:04Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -261,7 +261,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2904,
-      "forks": 1208,
+      "forks": 1209,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -343,7 +343,7 @@
       "url": "https://github.com/docker",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5429470?v=4",
       "mergedPullRequests": 3,
-      "ecosystemStars": 824,
+      "ecosystemStars": 825,
       "repositoryCount": 2,
       "repositories": [
         {
@@ -353,7 +353,7 @@
         },
         {
           "nameWithOwner": "docker/sbx-kits-contrib",
-          "stars": 226,
+          "stars": 227,
           "url": "https://github.com/docker/sbx-kits-contrib"
         }
       ],
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "818448e80f51e5b41b8a07898993ac275fd62294af59fe9b648485711237dd07",
-  "generatedAt": "2026-12-10T08:27:50.380Z"
+  "fingerprint": "4f8a6d0b01c3c33bf9ef675ed30d75cbb9e6a34f30b525ac863e8a47e817ea71",
+  "generatedAt": "2026-12-10T08:50:46.151Z"
 }
