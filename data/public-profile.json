@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134826,
+    "ownedStars": 134829,
     "commits": 7427,
     "pullRequests": 1975,
     "issues": 296,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 223,
-      "measuredValue": 82847,
+      "measuredValue": 82849,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,7 +87,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 82847,
+      "stars": 82849,
       "forks": 14932,
       "updatedAt": "2026-12-09T17:51:04Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -190,7 +190,7 @@
       "url": "https://github.com/rohitg00/agentmemory",
       "stars": 30852,
       "forks": 2759,
-      "updatedAt": "2026-12-07T23:34:10Z",
+      "updatedAt": "2026-12-10T05:47:51Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
         {
@@ -234,7 +234,7 @@
       "name": "pro-workflow",
       "nameWithOwner": "rohitg00/pro-workflow",
       "url": "https://github.com/rohitg00/pro-workflow",
-      "stars": 2983,
+      "stars": 2984,
       "forks": 299,
       "updatedAt": "2026-09-29T10:12:13Z",
       "createdAt": "2026-02-01T19:47:29Z",
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "1aa2f2db7ec44852da61e2eb6c85c58769e7c37667d0d40982ee0c48bd4b45d9",
-  "generatedAt": "2026-12-10T05:22:58.956Z"
+  "fingerprint": "7ce5e70bfaaf295bbf0836d53611864c316003e41bb6817b27ab1b4757deccf2",
+  "generatedAt": "2026-12-10T05:49:27.712Z"
 }
