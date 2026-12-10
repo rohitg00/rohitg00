@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134813,
+    "ownedStars": 134818,
     "commits": 7427,
     "pullRequests": 1975,
     "issues": 296,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 223,
-      "measuredValue": 82838,
+      "measuredValue": 82843,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 82838,
-      "forks": 14931,
+      "stars": 82843,
+      "forks": 14929,
       "updatedAt": "2026-12-09T17:51:04Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -261,7 +261,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2903,
-      "forks": 1206,
+      "forks": 1207,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 598,
-      "forks": 4136,
+      "forks": 4137,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "ef07aa6e493ff802270976b543dc91e58a87eabb80cad500484c614123935776",
-  "generatedAt": "2026-12-10T02:49:28.919Z"
+  "fingerprint": "ee0c6645519f7cf45c5ea48f6f7954718e7e197af2a1b2fed8bd3189322d40dc",
+  "generatedAt": "2026-12-10T03:25:40.451Z"
 }
