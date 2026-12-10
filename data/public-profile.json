@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134941,
+    "ownedStars": 134943,
     "commits": 7437,
     "pullRequests": 1981,
     "issues": 296,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 223,
-      "measuredValue": 82948,
+      "measuredValue": 82950,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,7 +87,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 82948,
+      "stars": 82950,
       "forks": 14948,
       "updatedAt": "2026-12-09T17:51:04Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -399,12 +399,12 @@
       "url": "https://github.com/iii-hq",
       "avatarUrl": "https://avatars.githubusercontent.com/u/258310054?v=4",
       "mergedPullRequests": 413,
-      "ecosystemStars": 19149,
+      "ecosystemStars": 19150,
       "repositoryCount": 5,
       "repositories": [
         {
           "nameWithOwner": "iii-hq/iii",
-          "stars": 18996,
+          "stars": 18997,
           "url": "https://github.com/iii-hq/iii"
         },
         {
@@ -449,7 +449,7 @@
     {
       "nameWithOwner": "iii-hq/iii",
       "url": "https://github.com/iii-hq/iii",
-      "stars": 18996,
+      "stars": 18997,
       "forks": 1278,
       "language": {
         "name": "Rust",
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "0abb7214e9538dfe0d2d528259317a770420ad9d1650e34bfc80fc20f19a2ede",
-  "generatedAt": "2026-12-10T21:48:48.986Z"
+  "fingerprint": "80d5e11fe369e92288e0f3441c60463a01832a0d29b5da5bc707d8b51fa8d15c",
+  "generatedAt": "2026-12-10T22:21:14.526Z"
 }
