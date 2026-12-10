@@ -3,11 +3,11 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7930,
+    "followers": 7931,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134899,
+    "ownedStars": 134915,
     "commits": 7434,
     "pullRequests": 1977,
     "issues": 296,
@@ -19,13 +19,13 @@
   "ranking": {
     "followerWorld": {
       "position": 527,
-      "measuredValue": 7930,
+      "measuredValue": 7931,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 223,
-      "measuredValue": 82909,
+      "measuredValue": 82925,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 82909,
-      "forks": 14944,
+      "stars": 82925,
+      "forks": 14945,
       "updatedAt": "2026-12-09T17:51:04Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -299,12 +299,12 @@
       "url": "https://github.com/microsoft",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 17839,
+      "ecosystemStars": 17840,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "microsoft/mcp-for-beginners",
-          "stars": 17839,
+          "stars": 17840,
           "url": "https://github.com/microsoft/mcp-for-beginners"
         }
       ],
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 599,
-      "forks": 4160,
+      "forks": 4165,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "7e77258485c0391361d91e6297d45cd6293350b24f06303f3b0270f978a6c787",
-  "generatedAt": "2026-12-10T15:20:50.317Z"
+  "fingerprint": "8ca530311fcae09803ed2e0344ee81448b3dde8a3f007834c4e04a40fd35eaf3",
+  "generatedAt": "2026-12-10T16:21:28.008Z"
 }
