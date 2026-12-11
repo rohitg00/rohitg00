@@ -3,11 +3,11 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7934,
+    "followers": 7935,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135019,
+    "ownedStars": 135022,
     "commits": 7427,
     "pullRequests": 1978,
     "issues": 296,
@@ -19,13 +19,13 @@
   "ranking": {
     "followerWorld": {
       "position": 527,
-      "measuredValue": 7934,
+      "measuredValue": 7935,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 222,
-      "measuredValue": 83010,
+      "measuredValue": 83012,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,7 +87,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83010,
+      "stars": 83012,
       "forks": 14962,
       "updatedAt": "2026-12-11T09:33:29Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -299,12 +299,12 @@
       "url": "https://github.com/microsoft",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 17844,
+      "ecosystemStars": 17845,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "microsoft/mcp-for-beginners",
-          "stars": 17844,
+          "stars": 17845,
           "url": "https://github.com/microsoft/mcp-for-beginners"
         }
       ],
@@ -382,12 +382,12 @@
       "url": "https://github.com/modelcontextprotocol",
       "avatarUrl": "https://avatars.githubusercontent.com/u/182288589?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 4216,
+      "ecosystemStars": 4217,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "modelcontextprotocol/rust-sdk",
-          "stars": 4216,
+          "stars": 4217,
           "url": "https://github.com/modelcontextprotocol/rust-sdk"
         }
       ],
@@ -479,7 +479,7 @@
     {
       "nameWithOwner": "modelcontextprotocol/rust-sdk",
       "url": "https://github.com/modelcontextprotocol/rust-sdk",
-      "stars": 4216,
+      "stars": 4217,
       "forks": 766,
       "language": {
         "name": "Rust",
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 599,
-      "forks": 4216,
+      "forks": 4217,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "36441c8a381b3f63e4cedf385e5c07323799d3fb371bc5b9d62bc78ab0b66276",
-  "generatedAt": "2026-12-11T11:48:32.908Z"
+  "fingerprint": "3cb516fa27690dea25aea4f17f085fb7c9e15826f2a21d640b365347ca1c4d0f",
+  "generatedAt": "2026-12-11T12:28:12.354Z"
 }
