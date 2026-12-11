@@ -9,7 +9,7 @@
   "metrics": {
     "ownedStars": 135073,
     "commits": 7427,
-    "pullRequests": 1982,
+    "pullRequests": 1986,
     "issues": 296,
     "reviews": 82,
     "windowDays": 365,
@@ -89,7 +89,7 @@
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 83049,
       "forks": 14970,
-      "updatedAt": "2026-12-11T22:17:16Z",
+      "updatedAt": "2026-12-11T22:48:26Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
@@ -236,7 +236,7 @@
       "url": "https://github.com/rohitg00/pro-workflow",
       "stars": 2985,
       "forks": 299,
-      "updatedAt": "2026-12-11T22:16:07Z",
+      "updatedAt": "2026-12-11T22:37:09Z",
       "createdAt": "2026-02-01T19:47:29Z",
       "languages": [
         {
@@ -287,7 +287,7 @@
       "nameWithOwner": "rohitg00/DevOps_Books",
       "url": "https://github.com/rohitg00/DevOps_Books",
       "stars": 2176,
-      "forks": 1249,
+      "forks": 1248,
       "updatedAt": "2025-05-29T16:02:36Z",
       "createdAt": "2022-05-24T10:22:56Z",
       "languages": []
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 600,
-      "forks": 4250,
+      "forks": 4252,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "9bd3c74f943658d5244c040e2eeecbef0b7713615a1eae562cad4ed451d62c2a",
-  "generatedAt": "2026-12-11T22:20:43.375Z"
+  "fingerprint": "e20efd78312a9f11ce01d40e7f119335e2fa5de1ffef0281c5f22d4b77e0ebd5",
+  "generatedAt": "2026-12-11T22:49:10.233Z"
 }
