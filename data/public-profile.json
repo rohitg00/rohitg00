@@ -7,9 +7,9 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135070,
+    "ownedStars": 135073,
     "commits": 7427,
-    "pullRequests": 1979,
+    "pullRequests": 1982,
     "issues": 296,
     "reviews": 82,
     "windowDays": 365,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 222,
-      "measuredValue": 83047,
+      "measuredValue": 83049,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,9 +87,9 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83047,
+      "stars": 83049,
       "forks": 14970,
-      "updatedAt": "2026-12-11T21:41:20Z",
+      "updatedAt": "2026-12-11T22:17:16Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
@@ -236,7 +236,7 @@
       "url": "https://github.com/rohitg00/pro-workflow",
       "stars": 2985,
       "forks": 299,
-      "updatedAt": "2026-09-29T10:12:13Z",
+      "updatedAt": "2026-12-11T22:16:07Z",
       "createdAt": "2026-02-01T19:47:29Z",
       "languages": [
         {
@@ -316,12 +316,12 @@
       "url": "https://github.com/cncf",
       "avatarUrl": "https://avatars.githubusercontent.com/u/13455738?v=4",
       "mergedPullRequests": 5,
-      "ecosystemStars": 10506,
+      "ecosystemStars": 10507,
       "repositoryCount": 3,
       "repositories": [
         {
           "nameWithOwner": "cncf/landscape",
-          "stars": 10046,
+          "stars": 10047,
           "url": "https://github.com/cncf/landscape"
         },
         {
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 600,
-      "forks": 4248,
+      "forks": 4250,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "8935f5aa079b79a8695e724923ca03f91377c226569d65270ddecba5930a6f27",
-  "generatedAt": "2026-12-11T21:48:37.684Z"
+  "fingerprint": "9bd3c74f943658d5244c040e2eeecbef0b7713615a1eae562cad4ed451d62c2a",
+  "generatedAt": "2026-12-11T22:20:43.375Z"
 }
