@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135022,
+    "ownedStars": 135023,
     "commits": 7427,
     "pullRequests": 1978,
     "issues": 296,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 222,
-      "measuredValue": 83012,
+      "measuredValue": 83013,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83012,
-      "forks": 14962,
+      "stars": 83013,
+      "forks": 14963,
       "updatedAt": "2026-12-11T09:33:29Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -480,7 +480,7 @@
       "nameWithOwner": "modelcontextprotocol/rust-sdk",
       "url": "https://github.com/modelcontextprotocol/rust-sdk",
       "stars": 4217,
-      "forks": 766,
+      "forks": 767,
       "language": {
         "name": "Rust",
         "color": "#dea584"
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 599,
-      "forks": 4217,
+      "forks": 4220,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "3cb516fa27690dea25aea4f17f085fb7c9e15826f2a21d640b365347ca1c4d0f",
-  "generatedAt": "2026-12-11T12:28:12.354Z"
+  "fingerprint": "28a56f8f85fd6cc6c16dca08545478e43ccc6b535d02b5d28b9aee9df108e572",
+  "generatedAt": "2026-12-11T12:52:13.207Z"
 }
