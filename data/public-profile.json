@@ -88,7 +88,7 @@
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 83038,
-      "forks": 14967,
+      "forks": 14968,
       "updatedAt": "2026-12-11T09:33:29Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -343,12 +343,12 @@
       "url": "https://github.com/docker",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5429470?v=4",
       "mergedPullRequests": 3,
-      "ecosystemStars": 828,
+      "ecosystemStars": 829,
       "repositoryCount": 2,
       "repositories": [
         {
           "nameWithOwner": "docker/mcp-registry",
-          "stars": 599,
+          "stars": 600,
           "url": "https://github.com/docker/mcp-registry"
         },
         {
@@ -494,8 +494,8 @@
     {
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
-      "stars": 599,
-      "forks": 4233,
+      "stars": 600,
+      "forks": 4236,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "1d9a6e7d0bbf40be702317cceb5ccdf97108a3af78483fe8d75e9b1465a5efa6",
-  "generatedAt": "2026-12-11T16:49:05.835Z"
+  "fingerprint": "ba13b19adb611c2494b6233c7ec87b28382193b69cebc69c0b1b388c62c25d17",
+  "generatedAt": "2026-12-11T17:20:20.633Z"
 }
