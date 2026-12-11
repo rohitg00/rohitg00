@@ -3,11 +3,11 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7932,
+    "followers": 7933,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 134992,
+    "ownedStars": 134993,
     "commits": 7426,
     "pullRequests": 1977,
     "issues": 296,
@@ -19,13 +19,13 @@
   "ranking": {
     "followerWorld": {
       "position": 527,
-      "measuredValue": 7932,
+      "measuredValue": 7933,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 222,
-      "measuredValue": 82989,
+      "measuredValue": 82990,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 82989,
-      "forks": 14956,
+      "stars": 82990,
+      "forks": 14957,
       "updatedAt": "2026-12-09T17:51:04Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -287,7 +287,7 @@
       "nameWithOwner": "rohitg00/DevOps_Books",
       "url": "https://github.com/rohitg00/DevOps_Books",
       "stars": 2176,
-      "forks": 1250,
+      "forks": 1249,
       "updatedAt": "2025-05-29T16:02:36Z",
       "createdAt": "2022-05-24T10:22:56Z",
       "languages": []
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "3a8d064baff5769e078251b3168dec86fb1331bdb5ec0583a37e4cb1c9d52c9d",
-  "generatedAt": "2026-12-11T07:23:30.994Z"
+  "fingerprint": "e2ddd545748a4e59fa821aa5952e83d55e6ba566fe018a45acb9b4ab63623a55",
+  "generatedAt": "2026-12-11T07:48:15.012Z"
 }
