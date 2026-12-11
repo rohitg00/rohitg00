@@ -7,9 +7,9 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135069,
+    "ownedStars": 135070,
     "commits": 7427,
-    "pullRequests": 1978,
+    "pullRequests": 1979,
     "issues": 296,
     "reviews": 82,
     "windowDays": 365,
@@ -89,7 +89,7 @@
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 83047,
       "forks": 14970,
-      "updatedAt": "2026-12-11T09:33:29Z",
+      "updatedAt": "2026-12-11T21:41:20Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
@@ -261,7 +261,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2905,
-      "forks": 1217,
+      "forks": 1218,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "1509dd228b5e4fc3cde299ad532524fda0b202c90641814d407156ce031f6445",
-  "generatedAt": "2026-12-11T21:19:31.761Z"
+  "fingerprint": "8935f5aa079b79a8695e724923ca03f91377c226569d65270ddecba5930a6f27",
+  "generatedAt": "2026-12-11T21:48:37.684Z"
 }
