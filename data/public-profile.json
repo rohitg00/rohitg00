@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135052,
+    "ownedStars": 135054,
     "commits": 7427,
     "pullRequests": 1978,
     "issues": 296,
@@ -88,7 +88,7 @@
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 83038,
-      "forks": 14968,
+      "forks": 14969,
       "updatedAt": "2026-12-11T09:33:29Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30875,
+      "stars": 30876,
       "forks": 2760,
       "updatedAt": "2026-12-10T12:41:24Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -399,12 +399,12 @@
       "url": "https://github.com/iii-hq",
       "avatarUrl": "https://avatars.githubusercontent.com/u/258310054?v=4",
       "mergedPullRequests": 413,
-      "ecosystemStars": 19150,
+      "ecosystemStars": 19151,
       "repositoryCount": 5,
       "repositories": [
         {
           "nameWithOwner": "iii-hq/iii",
-          "stars": 18997,
+          "stars": 18998,
           "url": "https://github.com/iii-hq/iii"
         },
         {
@@ -449,7 +449,7 @@
     {
       "nameWithOwner": "iii-hq/iii",
       "url": "https://github.com/iii-hq/iii",
-      "stars": 18997,
+      "stars": 18998,
       "forks": 1278,
       "language": {
         "name": "Rust",
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 600,
-      "forks": 4236,
+      "forks": 4240,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "ba13b19adb611c2494b6233c7ec87b28382193b69cebc69c0b1b388c62c25d17",
-  "generatedAt": "2026-12-11T17:20:20.633Z"
+  "fingerprint": "d1016ed3acb8c574dda5012d2ebb39d76b17471834b481185d7ee19ba5e21041",
+  "generatedAt": "2026-12-11T18:24:49.774Z"
 }
