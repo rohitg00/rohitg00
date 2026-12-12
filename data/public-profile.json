@@ -7,9 +7,9 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135103,
+    "ownedStars": 135105,
     "commits": 7426,
-    "pullRequests": 1986,
+    "pullRequests": 1992,
     "issues": 296,
     "reviews": 82,
     "windowDays": 365,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 222,
-      "measuredValue": 83067,
+      "measuredValue": 83068,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,7 +87,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83067,
+      "stars": 83068,
       "forks": 14974,
       "updatedAt": "2026-12-12T02:03:30Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -188,9 +188,9 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30888,
+      "stars": 30889,
       "forks": 2762,
-      "updatedAt": "2026-12-10T12:41:24Z",
+      "updatedAt": "2026-12-12T10:08:50Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
         {
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "ddbe099e2e763708605400780dbcbf181b984a2cb4c60bd7b5c33dadf95ad591",
-  "generatedAt": "2026-12-12T09:48:17.270Z"
+  "fingerprint": "c22701a9399393a76022b9b8cfff30a032cf31081fdccce3279377920a039543",
+  "generatedAt": "2026-12-12T10:19:47.985Z"
 }
