@@ -89,7 +89,7 @@
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 83050,
       "forks": 14970,
-      "updatedAt": "2026-12-12T00:40:57Z",
+      "updatedAt": "2026-12-12T00:48:53Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 600,
-      "forks": 4256,
+      "forks": 4259,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "1f4a21b8caf05ae1451b262e64620894258b65fda07520171dddd91d482c5834",
-  "generatedAt": "2026-12-12T00:43:20.703Z"
+  "fingerprint": "3f8a332b5b579578f1a84b52177861bf525e73b58981b85c0aecdfd76c35a05b",
+  "generatedAt": "2026-12-12T01:02:00.202Z"
 }
