@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135100,
+    "ownedStars": 135103,
     "commits": 7426,
     "pullRequests": 1986,
     "issues": 296,
@@ -260,7 +260,7 @@
       "name": "awesome-claude-code-toolkit",
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
-      "stars": 2905,
+      "stars": 2906,
       "forks": 1220,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 600,
-      "forks": 4270,
+      "forks": 4272,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "3d056474b1288628e52e69556df93145f103bc70ce04b9a1bf713ff658a6e279",
-  "generatedAt": "2026-12-12T08:48:29.545Z"
+  "fingerprint": "65e2be88b6cce0304fa12f6b6f964b2848dd1aaa2a7f9ac89ad330ff4bbd4068",
+  "generatedAt": "2026-12-12T09:21:26.113Z"
 }
