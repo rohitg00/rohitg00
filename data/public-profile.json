@@ -7,8 +7,8 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135151,
-    "commits": 7442,
+    "ownedStars": 135150,
+    "commits": 7448,
     "pullRequests": 1999,
     "issues": 296,
     "reviews": 83,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 222,
-      "measuredValue": 83102,
+      "measuredValue": 83101,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,7 +87,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83102,
+      "stars": 83101,
       "forks": 14975,
       "updatedAt": "2026-12-12T19:56:01Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -190,7 +190,7 @@
       "url": "https://github.com/rohitg00/agentmemory",
       "stars": 30895,
       "forks": 2762,
-      "updatedAt": "2026-12-12T20:51:16Z",
+      "updatedAt": "2026-12-12T22:42:08Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
         {
@@ -299,12 +299,12 @@
       "url": "https://github.com/microsoft",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 17854,
+      "ecosystemStars": 17855,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "microsoft/mcp-for-beginners",
-          "stars": 17854,
+          "stars": 17855,
           "url": "https://github.com/microsoft/mcp-for-beginners"
         }
       ],
@@ -399,12 +399,12 @@
       "url": "https://github.com/iii-hq",
       "avatarUrl": "https://avatars.githubusercontent.com/u/258310054?v=4",
       "mergedPullRequests": 413,
-      "ecosystemStars": 19149,
+      "ecosystemStars": 19150,
       "repositoryCount": 5,
       "repositories": [
         {
           "nameWithOwner": "iii-hq/iii",
-          "stars": 18996,
+          "stars": 18997,
           "url": "https://github.com/iii-hq/iii"
         },
         {
@@ -449,7 +449,7 @@
     {
       "nameWithOwner": "iii-hq/iii",
       "url": "https://github.com/iii-hq/iii",
-      "stars": 18996,
+      "stars": 18997,
       "forks": 1278,
       "language": {
         "name": "Rust",
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 600,
-      "forks": 4303,
+      "forks": 4304,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "8aba7a6dec7122ffd1e089b7a3607400a32dd715dd2efe5a66091b61e41cfe5c",
-  "generatedAt": "2026-12-12T22:19:32.153Z"
+  "fingerprint": "35467485ac0a843d05e0f31e82c964a503ccaaa5b3cccd431594757f153ae846",
+  "generatedAt": "2026-12-12T22:48:45.017Z"
 }
