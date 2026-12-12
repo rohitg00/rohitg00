@@ -3,11 +3,11 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7939,
+    "followers": 7940,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135094,
+    "ownedStars": 135096,
     "commits": 7426,
     "pullRequests": 1986,
     "issues": 296,
@@ -19,13 +19,13 @@
   "ranking": {
     "followerWorld": {
       "position": 527,
-      "measuredValue": 7939,
+      "measuredValue": 7940,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 222,
-      "measuredValue": 83062,
+      "measuredValue": 83064,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,7 +87,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83062,
+      "stars": 83064,
       "forks": 14975,
       "updatedAt": "2026-12-12T02:03:30Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -480,7 +480,7 @@
       "nameWithOwner": "modelcontextprotocol/rust-sdk",
       "url": "https://github.com/modelcontextprotocol/rust-sdk",
       "stars": 4219,
-      "forks": 770,
+      "forks": 771,
       "language": {
         "name": "Rust",
         "color": "#dea584"
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 600,
-      "forks": 4265,
+      "forks": 4266,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "36e2d1f9aa980b5dc7c98efb8e489dae2e54d837a2baf27dab1997db55abb7ec",
-  "generatedAt": "2026-12-12T07:21:57.246Z"
+  "fingerprint": "66beac68c4447f7c3282397197e8614fd42af9dc420675e3c8931d78accb0ee9",
+  "generatedAt": "2026-12-12T07:48:24.025Z"
 }
