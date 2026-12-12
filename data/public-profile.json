@@ -399,12 +399,12 @@
       "url": "https://github.com/iii-hq",
       "avatarUrl": "https://avatars.githubusercontent.com/u/258310054?v=4",
       "mergedPullRequests": 413,
-      "ecosystemStars": 19150,
+      "ecosystemStars": 19149,
       "repositoryCount": 5,
       "repositories": [
         {
           "nameWithOwner": "iii-hq/iii",
-          "stars": 18997,
+          "stars": 18996,
           "url": "https://github.com/iii-hq/iii"
         },
         {
@@ -449,7 +449,7 @@
     {
       "nameWithOwner": "iii-hq/iii",
       "url": "https://github.com/iii-hq/iii",
-      "stars": 18997,
+      "stars": 18996,
       "forks": 1278,
       "language": {
         "name": "Rust",
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "86fae079ac0cb7c80e8e8e209dd43dd1c2b5777368600b92976d969e977efeb0",
-  "generatedAt": "2026-12-12T21:48:35.514Z"
+  "fingerprint": "8aba7a6dec7122ffd1e089b7a3607400a32dd715dd2efe5a66091b61e41cfe5c",
+  "generatedAt": "2026-12-12T22:19:32.153Z"
 }
