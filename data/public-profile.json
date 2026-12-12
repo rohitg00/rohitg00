@@ -7,8 +7,8 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135150,
-    "commits": 7448,
+    "ownedStars": 135151,
+    "commits": 7491,
     "pullRequests": 1999,
     "issues": 296,
     "reviews": 83,
@@ -88,7 +88,7 @@
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 83101,
-      "forks": 14975,
+      "forks": 14977,
       "updatedAt": "2026-12-12T19:56:01Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -190,7 +190,7 @@
       "url": "https://github.com/rohitg00/agentmemory",
       "stars": 30895,
       "forks": 2762,
-      "updatedAt": "2026-12-12T22:42:08Z",
+      "updatedAt": "2026-12-12T23:13:09Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
         {
@@ -234,7 +234,7 @@
       "name": "pro-workflow",
       "nameWithOwner": "rohitg00/pro-workflow",
       "url": "https://github.com/rohitg00/pro-workflow",
-      "stars": 2984,
+      "stars": 2985,
       "forks": 299,
       "updatedAt": "2026-12-12T19:21:11Z",
       "createdAt": "2026-02-01T19:47:29Z",
@@ -261,7 +261,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2908,
-      "forks": 1223,
+      "forks": 1224,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "35467485ac0a843d05e0f31e82c964a503ccaaa5b3cccd431594757f153ae846",
-  "generatedAt": "2026-12-12T22:48:45.017Z"
+  "fingerprint": "b6ff503b2936b709da52867e6db9c836dc9b7582df4428af9892ffee45770a6b",
+  "generatedAt": "2026-12-12T23:18:30.388Z"
 }
