@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135105,
+    "ownedStars": 135108,
     "commits": 7426,
     "pullRequests": 1993,
     "issues": 296,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 222,
-      "measuredValue": 83068,
+      "measuredValue": 83071,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83068,
-      "forks": 14973,
+      "stars": 83071,
+      "forks": 14972,
       "updatedAt": "2026-12-12T02:03:30Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -190,7 +190,7 @@
       "url": "https://github.com/rohitg00/agentmemory",
       "stars": 30889,
       "forks": 2762,
-      "updatedAt": "2026-12-12T10:41:46Z",
+      "updatedAt": "2026-12-12T10:59:46Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
         {
@@ -399,12 +399,12 @@
       "url": "https://github.com/iii-hq",
       "avatarUrl": "https://avatars.githubusercontent.com/u/258310054?v=4",
       "mergedPullRequests": 413,
-      "ecosystemStars": 19151,
+      "ecosystemStars": 19150,
       "repositoryCount": 5,
       "repositories": [
         {
           "nameWithOwner": "iii-hq/iii",
-          "stars": 18998,
+          "stars": 18997,
           "url": "https://github.com/iii-hq/iii"
         },
         {
@@ -449,7 +449,7 @@
     {
       "nameWithOwner": "iii-hq/iii",
       "url": "https://github.com/iii-hq/iii",
-      "stars": 18998,
+      "stars": 18997,
       "forks": 1278,
       "language": {
         "name": "Rust",
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 600,
-      "forks": 4274,
+      "forks": 4276,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "cb81c8d0b207c29c313651356fe0b2227272a1def5b10c6cf6b9d73b497f9090",
-  "generatedAt": "2026-12-12T10:48:43.848Z"
+  "fingerprint": "8195866e9b26a3baaf7384d2934416967e465fbee9cb0d4632ef06476c6181c6",
+  "generatedAt": "2026-12-12T11:19:02.218Z"
 }
