@@ -9,7 +9,7 @@
   "metrics": {
     "ownedStars": 135105,
     "commits": 7426,
-    "pullRequests": 1992,
+    "pullRequests": 1993,
     "issues": 296,
     "reviews": 82,
     "windowDays": 365,
@@ -88,7 +88,7 @@
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 83068,
-      "forks": 14974,
+      "forks": 14973,
       "updatedAt": "2026-12-12T02:03:30Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -190,7 +190,7 @@
       "url": "https://github.com/rohitg00/agentmemory",
       "stars": 30889,
       "forks": 2762,
-      "updatedAt": "2026-12-12T10:08:50Z",
+      "updatedAt": "2026-12-12T10:41:46Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
         {
@@ -365,12 +365,12 @@
       "url": "https://github.com/kubernetes",
       "avatarUrl": "https://avatars.githubusercontent.com/u/13629408?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 5457,
+      "ecosystemStars": 5458,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "kubernetes/website",
-          "stars": 5457,
+          "stars": 5458,
           "url": "https://github.com/kubernetes/website"
         }
       ],
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 600,
-      "forks": 4273,
+      "forks": 4274,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "c22701a9399393a76022b9b8cfff30a032cf31081fdccce3279377920a039543",
-  "generatedAt": "2026-12-12T10:19:47.985Z"
+  "fingerprint": "cb81c8d0b207c29c313651356fe0b2227272a1def5b10c6cf6b9d73b497f9090",
+  "generatedAt": "2026-12-12T10:48:43.848Z"
 }
