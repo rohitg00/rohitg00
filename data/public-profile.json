@@ -88,7 +88,7 @@
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 83055,
-      "forks": 14972,
+      "forks": 14973,
       "updatedAt": "2026-12-12T02:03:30Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -261,7 +261,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2905,
-      "forks": 1217,
+      "forks": 1218,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "d94896c372e36562ff36d526efc5e424d1319cc4390a8a10825770ce5355c320",
-  "generatedAt": "2026-12-12T03:24:14.974Z"
+  "fingerprint": "962aedeff8d295d206658f5e8bac85c2726f47c2fedaccb7789079473dcaded9",
+  "generatedAt": "2026-12-12T03:50:21.829Z"
 }
