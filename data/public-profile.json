@@ -3,11 +3,11 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7939,
+    "followers": 7940,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135122,
+    "ownedStars": 135123,
     "commits": 7429,
     "pullRequests": 1994,
     "issues": 296,
@@ -19,13 +19,13 @@
   "ranking": {
     "followerWorld": {
       "position": 527,
-      "measuredValue": 7939,
+      "measuredValue": 7940,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 222,
-      "measuredValue": 83082,
+      "measuredValue": 83083,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,7 +87,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83082,
+      "stars": 83083,
       "forks": 14969,
       "updatedAt": "2026-12-12T14:08:28Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -130,7 +130,7 @@
         {
           "name": "CSS",
           "color": "#663399",
-          "percentage": 1.4
+          "percentage": 1.5
         },
         {
           "name": "Julia",
@@ -261,7 +261,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2907,
-      "forks": 1219,
+      "forks": 1220,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -299,12 +299,12 @@
       "url": "https://github.com/microsoft",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 17853,
+      "ecosystemStars": 17854,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "microsoft/mcp-for-beginners",
-          "stars": 17853,
+          "stars": 17854,
           "url": "https://github.com/microsoft/mcp-for-beginners"
         }
       ],
@@ -382,12 +382,12 @@
       "url": "https://github.com/modelcontextprotocol",
       "avatarUrl": "https://avatars.githubusercontent.com/u/182288589?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 4219,
+      "ecosystemStars": 4220,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "modelcontextprotocol/rust-sdk",
-          "stars": 4219,
+          "stars": 4220,
           "url": "https://github.com/modelcontextprotocol/rust-sdk"
         }
       ],
@@ -479,7 +479,7 @@
     {
       "nameWithOwner": "modelcontextprotocol/rust-sdk",
       "url": "https://github.com/modelcontextprotocol/rust-sdk",
-      "stars": 4219,
+      "stars": 4220,
       "forks": 772,
       "language": {
         "name": "Rust",
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "6bd49a54bb28e562e0672904da5c71e539dd97b0e1e1a6740e8b45512058f89f",
-  "generatedAt": "2026-12-12T14:20:04.193Z"
+  "fingerprint": "e372294ff17dd0b8fcea75a14a2956cfcbcae26c31414c64255a110fbd13b403",
+  "generatedAt": "2026-12-12T14:48:11.944Z"
 }
