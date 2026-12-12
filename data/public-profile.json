@@ -8,13 +8,13 @@
   },
   "metrics": {
     "ownedStars": 135074,
-    "commits": 7428,
+    "commits": 7426,
     "pullRequests": 1986,
     "issues": 296,
     "reviews": 82,
     "windowDays": 365,
-    "windowStart": "2025-12-11",
-    "windowEnd": "2026-12-11"
+    "windowStart": "2025-12-12",
+    "windowEnd": "2026-12-12"
   },
   "ranking": {
     "followerWorld": {
@@ -89,7 +89,7 @@
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 83050,
       "forks": 14970,
-      "updatedAt": "2026-12-11T22:58:24Z",
+      "updatedAt": "2026-12-12T00:40:57Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
@@ -480,7 +480,7 @@
       "nameWithOwner": "modelcontextprotocol/rust-sdk",
       "url": "https://github.com/modelcontextprotocol/rust-sdk",
       "stars": 4218,
-      "forks": 769,
+      "forks": 770,
       "language": {
         "name": "Rust",
         "color": "#dea584"
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 600,
-      "forks": 4254,
+      "forks": 4256,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "99247757217e76ab40550c45c2c9886fdaf3bad3b1d6c1fda7afe15c2649ebe8",
-  "generatedAt": "2026-12-11T23:20:11.891Z"
+  "fingerprint": "1f4a21b8caf05ae1451b262e64620894258b65fda07520171dddd91d482c5834",
+  "generatedAt": "2026-12-12T00:43:20.703Z"
 }
