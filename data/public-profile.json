@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135088,
+    "ownedStars": 135093,
     "commits": 7426,
     "pullRequests": 1986,
     "issues": 296,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 222,
-      "measuredValue": 83058,
+      "measuredValue": 83061,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,7 +87,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83058,
+      "stars": 83061,
       "forks": 14975,
       "updatedAt": "2026-12-12T02:03:30Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30885,
+      "stars": 30886,
       "forks": 2760,
       "updatedAt": "2026-12-10T12:41:24Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -382,12 +382,12 @@
       "url": "https://github.com/modelcontextprotocol",
       "avatarUrl": "https://avatars.githubusercontent.com/u/182288589?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 4218,
+      "ecosystemStars": 4219,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "modelcontextprotocol/rust-sdk",
-          "stars": 4218,
+          "stars": 4219,
           "url": "https://github.com/modelcontextprotocol/rust-sdk"
         }
       ],
@@ -479,7 +479,7 @@
     {
       "nameWithOwner": "modelcontextprotocol/rust-sdk",
       "url": "https://github.com/modelcontextprotocol/rust-sdk",
-      "stars": 4218,
+      "stars": 4219,
       "forks": 770,
       "language": {
         "name": "Rust",
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 600,
-      "forks": 4264,
+      "forks": 4265,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "448655ea24be9661e0d515083a650513371f78c930cad6552876fd0a503b1962",
-  "generatedAt": "2026-12-12T05:48:13.167Z"
+  "fingerprint": "3a79bb246ab4ff35e4e96f30c38b42efb6beee589eae999651f403ba90b5c593",
+  "generatedAt": "2026-12-12T06:29:36.471Z"
 }
