@@ -3,13 +3,13 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7940,
+    "followers": 7939,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135119,
-    "commits": 7428,
-    "pullRequests": 1993,
+    "ownedStars": 135122,
+    "commits": 7429,
+    "pullRequests": 1994,
     "issues": 296,
     "reviews": 83,
     "windowDays": 365,
@@ -19,13 +19,13 @@
   "ranking": {
     "followerWorld": {
       "position": 527,
-      "measuredValue": 7940,
+      "measuredValue": 7939,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 222,
-      "measuredValue": 83080,
+      "measuredValue": 83082,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,9 +87,9 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83080,
-      "forks": 14975,
-      "updatedAt": "2026-12-12T13:34:08Z",
+      "stars": 83082,
+      "forks": 14969,
+      "updatedAt": "2026-12-12T14:08:28Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 600,
-      "forks": 4279,
+      "forks": 4280,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "c7c1dade4f22c44bf2b22b427238ba6d01f17bca061eed7045e34818b09daea1",
-  "generatedAt": "2026-12-12T13:48:46.425Z"
+  "fingerprint": "6bd49a54bb28e562e0672904da5c71e539dd97b0e1e1a6740e8b45512058f89f",
+  "generatedAt": "2026-12-12T14:20:04.193Z"
 }
