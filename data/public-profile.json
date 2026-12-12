@@ -7,9 +7,9 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135123,
-    "commits": 7429,
-    "pullRequests": 1994,
+    "ownedStars": 135126,
+    "commits": 7432,
+    "pullRequests": 1997,
     "issues": 296,
     "reviews": 83,
     "windowDays": 365,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 222,
-      "measuredValue": 83083,
+      "measuredValue": 83086,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,9 +87,9 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83083,
-      "forks": 14969,
-      "updatedAt": "2026-12-12T14:08:28Z",
+      "stars": 83086,
+      "forks": 14970,
+      "updatedAt": "2026-12-12T15:05:06Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
@@ -236,7 +236,7 @@
       "url": "https://github.com/rohitg00/pro-workflow",
       "stars": 2984,
       "forks": 299,
-      "updatedAt": "2026-12-11T23:19:11Z",
+      "updatedAt": "2026-12-12T15:16:00Z",
       "createdAt": "2026-02-01T19:47:29Z",
       "languages": [
         {
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 600,
-      "forks": 4280,
+      "forks": 4284,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "e372294ff17dd0b8fcea75a14a2956cfcbcae26c31414c64255a110fbd13b403",
-  "generatedAt": "2026-12-12T14:48:11.944Z"
+  "fingerprint": "9f015b0e9a50d4b493a1ef60a74725386e413c9479a377c3f6fe9d71771cd8c8",
+  "generatedAt": "2026-12-12T15:19:18.722Z"
 }
