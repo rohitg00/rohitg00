@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135081,
+    "ownedStars": 135080,
     "commits": 7426,
     "pullRequests": 1986,
     "issues": 296,
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30881,
+      "stars": 30880,
       "forks": 2760,
       "updatedAt": "2026-12-10T12:41:24Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -261,7 +261,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2905,
-      "forks": 1218,
+      "forks": 1219,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 600,
-      "forks": 4262,
+      "forks": 4263,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "962aedeff8d295d206658f5e8bac85c2726f47c2fedaccb7789079473dcaded9",
-  "generatedAt": "2026-12-12T03:50:21.829Z"
+  "fingerprint": "b84247c01e9fc453a2bd8c4e5b03bbb620f0357f4dbf96daf55b15d7f3e39ae5",
+  "generatedAt": "2026-12-12T04:23:31.242Z"
 }
