@@ -1,14 +1,16 @@
 export const THEMES = {
   light: {
-    ink: '#17213a',
-    blue: '#304de6',
-    paper: '#f8f9fc',
-    accent: '#bf421a',
+    ink: '#1a1a1a',
+    blue: '#3553ff',
+    paper: '#fafaf5',
+    positive: '#167244',
+    negative: '#af3540',
   },
   dark: {
-    ink: '#ebf1ff',
-    blue: '#8ca6ff',
-    paper: '#101829',
-    accent: '#ff966c',
+    ink: '#e6edf3',
+    blue: '#8294ff',
+    paper: '#0d1117',
+    positive: '#56d88f',
+    negative: '#ff7b86',
   },
 };

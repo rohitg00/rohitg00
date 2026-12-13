@@ -1,59 +1,61 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 
+import { readJson } from '../scripts/lib/assets.mjs';
+import { sparkline } from '../scripts/lib/charts.mjs';
+import { dashboard, starTrend } from '../scripts/lib/dashboard.mjs';
 import { renderProfileSvg } from '../scripts/lib/profile-svg.mjs';
+import { number } from '../scripts/lib/svg.mjs';
 import { THEMES } from '../scripts/lib/theme.mjs';
 
-const snapshot = {
-  profile: { login: 'rohitg00', name: 'Rohit Ghumare', originalRepositoryCount: 104 },
-  metrics: { ownedStars: 135152 },
-  generatedAt: '2026-12-13T12:00:00Z',
-};
-const history = [
-  { date: '2026-11-12', ownedStars: 10 },
-  { date: '2026-11-13', ownedStars: 129929 },
-  { date: '2026-11-23', ownedStars: 131490 },
-  { date: '2026-12-13', ownedStars: 2 },
-  { date: '2026-12-14', ownedStars: 1 },
-];
+const withoutImages = svg => svg.replaceAll(/<image [^>]+>/g, '');
 
-test('both sizes preserve text, geometry and a single 30-day trend across themes', () => {
+const snapshot = await readJson('data/profile.json');
+const history = await readJson('data/public-profile-history.json');
+const projects = await readJson('data/project-history.json');
+const data = dashboard(snapshot, history, projects);
+
+test('the four dashboard variants render the same current stats and all measured series', () => {
+  const charts = [data.trend, ...data.projects.map(repo => repo.trend)].filter(t => t.change !== null);
   for (const compact of [true, false]) {
-    const light = renderProfileSvg(snapshot, history, { compact });
-    const dark = renderProfileSvg(snapshot, history, { compact, theme: 'dark' });
-    assert.equal(light.replaceAll(/#[a-f\d]{6}/gi, ''), dark.replaceAll(/#[a-f\d]{6}/gi, ''));
+    const light = renderProfileSvg(data, { compact });
+    const dark = renderProfileSvg(data, { compact, theme: 'dark' });
+    const stripPalette = svg => svg.replaceAll(/#[a-f\d]{6}/gi, '');
+    assert.ok(stripPalette(light) === stripPalette(dark));
     for (const color of Object.values(THEMES.dark)) assert.ok(dark.includes(color));
-    assert.ok(light.includes(compact ? 'width="560"' : 'width="1140"'));
-    assert.match(light, /aria-label="Rohit Ghumare"/);
-    assert.match(light, /135,152/);
-    assert.match(light, /104 repositories/);
-    assert.match(light, /13 Nov to 13 Dec 2026/);
-    assert.match(light, /\+5,223 stars/);
-    assert.equal(light.match(/stroke-linejoin="round"/g).length, 1);
-    assert.doesNotMatch(light, /NaN|Infinity|undefined|SELECTED CONTRIBUTIONS|GITRANKS|RANK|<script|href=/i);
-  }
-});
-
-test('the horizontal scale uses actual dates, including gaps', () => {
-  const svg = renderProfileSvg(snapshot, history);
-  assert.match(svg, /M0.00,46.00 L98.67,[\d.]+ L296.00,0.00/);
-});
-
-test('the chart handles a short history, a decrease, and no movement', () => {
-  for (const compact of [true, false]) {
-    const empty = renderProfileSvg(snapshot, [], { compact });
-    assert.doesNotMatch(empty, /NaN|Infinity|undefined|stroke-linejoin="round"/);
-    for (const [ownedStars, expected] of [[136152, '-1,000 stars'], [135152, '0 stars']]) {
-      const svg = renderProfileSvg(snapshot, [{ date: '2026-12-09', ownedStars }], { compact });
-      assert.ok(svg.includes(expected));
-      assert.match(svg, /9 Dec to 13 Dec 2026/);
-      assert.doesNotMatch(svg, /NaN|Infinity|undefined/);
+    assert.ok(light.includes(compact ? 'width="540"' : 'width="1120"'));
+    assert.ok(light.includes('fill="url(#halftone)"'));
+    assert.ok(light.includes('GITHUB WORLD RANKS') && light.includes('GITRANKS BY STARS'));
+    assert.ok(light.includes('BUILDER INDEX') && light.includes('Custom score'));
+    assert.ok(light.includes(number(snapshot.metrics.ownedStars)));
+    for (const repo of data.projects) {
+      assert.ok(light.includes(`aria-label="${repo.name}"`));
+      assert.ok(light.includes(`aria-label="${number(repo.stars)}"`));
     }
+    assert.equal([...light.matchAll(/stroke-linejoin="round"/g)].length, charts.length);
+    assert.ok(!/SELECTED CONTRIBUTIONS|MERGED PR|<script|href="https?:/.test(light));
+    assert.ok(!/NaN|Infinity|undefined/.test(withoutImages(light)));
   }
 });
 
-test('profile names are escaped in the SVG title and labels', () => {
-  const svg = renderProfileSvg({ ...snapshot, profile: { ...snapshot.profile, name: 'Rohit <A & B>' } });
-  assert.match(svg, /Rohit &lt;A &amp; B&gt;/);
-  assert.doesNotMatch(svg, /<A & B>/);
+test('charts use observation dates for horizontal spacing and handle zero and negative growth', () => {
+  const start = '2026-11-13';
+  const end = '2026-12-13';
+  const points = [{ date: start, ownedStars: 10 }, { date: '2026-11-23', ownedStars: 15 }];
+  const chart = (history, total) => sparkline(starTrend(history, start, end, total), 0, 0, 300, 60, THEMES.light);
+  assert.match(chart(points, 20), /M0.00,60.00 L100.00,30.00 L300.00,0.00/);
+  assert.match(chart(points.slice(0, 1), 10), /M0.00,30.00 L300.00,30.00/);
+  assert.match(chart(points.slice(0, 1), 5), /M0.00,0.00 L300.00,60.00/);
+  assert.equal(chart(points.slice(1), 20), '');
+});
+
+test('missing ranks and missing baselines do not produce fake figures', () => {
+  const sample = structuredClone(snapshot);
+  sample.profile.name = 'Rohit <A & B>';
+  sample.ranking.followerWorld.position = null;
+  sample.ranking.gitRanks = { world: null, uk: null, comparisons: { india: null } };
+  const svg = renderProfileSvg(dashboard(sample, [], []));
+  assert.ok(svg.includes('Rohit &lt;A &amp; B&gt;'));
+  assert.ok(svg.includes('Rankings unavailable') && svg.includes('No 30-day baseline'));
+  assert.ok(!/NaN|undefined|stroke-linejoin="round"|<A & B>|indexed stars/.test(withoutImages(svg)));
 });

@@ -1,0 +1,342 @@
+[
+  {
+    "date": "2026-11-13",
+    "source": "756883b3d44bb925756c91d498542d003dc2342b",
+    "stars": {
+      "ai-engineering-from-scratch": 78684,
+      "agentmemory": 30347,
+      "pro-workflow": 2955,
+      "awesome-claude-code-toolkit": 2837,
+      "DevOps_Books": 2151
+    }
+  },
+  {
+    "date": "2026-11-14",
+    "source": "6aaa90f5c3fddc6916c9bc2476a25dcaa285d869",
+    "stars": {
+      "ai-engineering-from-scratch": 78946,
+      "agentmemory": 30362,
+      "pro-workflow": 2957,
+      "awesome-claude-code-toolkit": 2840,
+      "DevOps_Books": 2152
+    }
+  },
+  {
+    "date": "2026-11-15",
+    "source": "430eafff667c2e3f24cfd318eed60512d221b576",
+    "stars": {
+      "ai-engineering-from-scratch": 79051,
+      "agentmemory": 30385,
+      "pro-workflow": 2958,
+      "awesome-claude-code-toolkit": 2843,
+      "DevOps_Books": 2152
+    }
+  },
+  {
+    "date": "2026-11-16",
+    "source": "f4a32917963719969b643235369428b379b31200",
+    "stars": {
+      "ai-engineering-from-scratch": 79158,
+      "agentmemory": 30408,
+      "pro-workflow": 2960,
+      "awesome-claude-code-toolkit": 2847,
+      "DevOps_Books": 2152
+    }
+  },
+  {
+    "date": "2026-11-17",
+    "source": "e494e707aff95aabaf4731ff9fb39184d253c499",
+    "stars": {
+      "ai-engineering-from-scratch": 79306,
+      "agentmemory": 30428,
+      "pro-workflow": 2962,
+      "awesome-claude-code-toolkit": 2848,
+      "DevOps_Books": 2157
+    }
+  },
+  {
+    "date": "2026-11-18",
+    "source": "a0ee4742099e3e2d83420eedb8c358f9635432d4",
+    "stars": {
+      "ai-engineering-from-scratch": 79512,
+      "agentmemory": 30452,
+      "pro-workflow": 2964,
+      "awesome-claude-code-toolkit": 2848,
+      "DevOps_Books": 2158
+    }
+  },
+  {
+    "date": "2026-11-19",
+    "source": "39b5f0519a0bd7c391d54986b671645a217d57c6",
+    "stars": {
+      "ai-engineering-from-scratch": 79607,
+      "agentmemory": 30474,
+      "pro-workflow": 2964,
+      "awesome-claude-code-toolkit": 2851,
+      "DevOps_Books": 2155
+    }
+  },
+  {
+    "date": "2026-11-20",
+    "source": "0e1c252c86c2efb44cc4352b8da46ed9e5eed80a",
+    "stars": {
+      "ai-engineering-from-scratch": 79690,
+      "agentmemory": 30502,
+      "pro-workflow": 2966,
+      "awesome-claude-code-toolkit": 2854,
+      "DevOps_Books": 2158
+    }
+  },
+  {
+    "date": "2026-11-21",
+    "source": "c46f3e2ccf6ec2ec4c22e222986c86e21b90d074",
+    "stars": {
+      "ai-engineering-from-scratch": 79765,
+      "agentmemory": 30521,
+      "pro-workflow": 2966,
+      "awesome-claude-code-toolkit": 2858,
+      "DevOps_Books": 2159
+    }
+  },
+  {
+    "date": "2026-11-22",
+    "source": "5757972c436677d27368a417748012f600892e8a",
+    "stars": {
+      "ai-engineering-from-scratch": 79852,
+      "agentmemory": 30537,
+      "pro-workflow": 2968,
+      "awesome-claude-code-toolkit": 2859,
+      "DevOps_Books": 2160
+    }
+  },
+  {
+    "date": "2026-11-23",
+    "source": "1b9a2caba6448ad15b0ea479eac3ae00a0f50ff2",
+    "stars": {
+      "ai-engineering-from-scratch": 79948,
+      "agentmemory": 30551,
+      "pro-workflow": 2968,
+      "awesome-claude-code-toolkit": 2861,
+      "DevOps_Books": 2161
+    }
+  },
+  {
+    "date": "2026-11-24",
+    "source": "d0e48b2b43faef8a0f8a871b9ba672343231e381",
+    "stars": {
+      "ai-engineering-from-scratch": 80046,
+      "agentmemory": 30568,
+      "pro-workflow": 2971,
+      "awesome-claude-code-toolkit": 2865,
+      "DevOps_Books": 2162
+    }
+  },
+  {
+    "date": "2026-11-25",
+    "source": "2ce74154db30767b2431b113fb30aadc3e59fd2d",
+    "stars": {
+      "ai-engineering-from-scratch": 80125,
+      "agentmemory": 30589,
+      "pro-workflow": 2971,
+      "awesome-claude-code-toolkit": 2868,
+      "DevOps_Books": 2161
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "source": "380ba25928d01b6e572889b16a270fbb522296fd",
+    "stars": {
+      "ai-engineering-from-scratch": 80603,
+      "agentmemory": 30610,
+      "pro-workflow": 2971,
+      "awesome-claude-code-toolkit": 2870,
+      "DevOps_Books": 2163
+    }
+  },
+  {
+    "date": "2026-11-27",
+    "source": "ab1510c36f9449f455c9adfe6bb629679a94d3b6",
+    "stars": {
+      "ai-engineering-from-scratch": 80879,
+      "agentmemory": 30634,
+      "pro-workflow": 2972,
+      "awesome-claude-code-toolkit": 2876,
+      "DevOps_Books": 2164
+    }
+  },
+  {
+    "date": "2026-11-28",
+    "source": "9ea6f5f7c62902a1f834fc9dabbafc860c3c8b6b",
+    "stars": {
+      "ai-engineering-from-scratch": 81032,
+      "agentmemory": 30656,
+      "pro-workflow": 2972,
+      "awesome-claude-code-toolkit": 2877,
+      "DevOps_Books": 2163
+    }
+  },
+  {
+    "date": "2026-11-29",
+    "source": "6795e5de0ed8eafb1f410e054dbc212f8451bc0f",
+    "stars": {
+      "ai-engineering-from-scratch": 81168,
+      "agentmemory": 30673,
+      "pro-workflow": 2972,
+      "awesome-claude-code-toolkit": 2878,
+      "DevOps_Books": 2164
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "source": "c4ca943831ac7b819dc86daa28461fe896867591",
+    "stars": {
+      "ai-engineering-from-scratch": 81265,
+      "agentmemory": 30695,
+      "pro-workflow": 2971,
+      "awesome-claude-code-toolkit": 2877,
+      "DevOps_Books": 2167
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "source": "36f3d1589055af5df3e4fed1b6452be806cdb1b9",
+    "stars": {
+      "ai-engineering-from-scratch": 81362,
+      "agentmemory": 30719,
+      "pro-workflow": 2972,
+      "awesome-claude-code-toolkit": 2882,
+      "DevOps_Books": 2169
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "source": "2b326ab32bc7daea943555c9850d71bbbda4ebde",
+    "stars": {
+      "ai-engineering-from-scratch": 81453,
+      "agentmemory": 30742,
+      "pro-workflow": 2974,
+      "awesome-claude-code-toolkit": 2887,
+      "DevOps_Books": 2170
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "source": "0f9f451d5f92de6ec3ac074ae5a3cc114b94918a",
+    "stars": {
+      "ai-engineering-from-scratch": 81519,
+      "agentmemory": 30755,
+      "pro-workflow": 2974,
+      "awesome-claude-code-toolkit": 2888,
+      "DevOps_Books": 2171
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "source": "bf7aa6dbc66d3c5bdd0b1bdf30912117f72fbcd3",
+    "stars": {
+      "ai-engineering-from-scratch": 81628,
+      "agentmemory": 30763,
+      "pro-workflow": 2975,
+      "awesome-claude-code-toolkit": 2890,
+      "DevOps_Books": 2172
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "source": "77b996a18dbb8a2d92fb05eaaa9707e05684d46f",
+    "stars": {
+      "ai-engineering-from-scratch": 81744,
+      "agentmemory": 30775,
+      "pro-workflow": 2974,
+      "awesome-claude-code-toolkit": 2892,
+      "DevOps_Books": 2172
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "source": "702fbd69dae3f9d0bffd089b4018842fa6816ea2",
+    "stars": {
+      "ai-engineering-from-scratch": 81818,
+      "agentmemory": 30794,
+      "pro-workflow": 2977,
+      "awesome-claude-code-toolkit": 2897,
+      "DevOps_Books": 2173
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "source": "842b64dd264023b3ef5ad5e4a5b19544310f9897",
+    "stars": {
+      "ai-engineering-from-scratch": 82071,
+      "agentmemory": 30809,
+      "pro-workflow": 2978,
+      "awesome-claude-code-toolkit": 2898,
+      "DevOps_Books": 2175
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "source": "94e1cb24b3ce324918c6ec44dcaabda33ca8da64",
+    "stars": {
+      "ai-engineering-from-scratch": 82365,
+      "agentmemory": 30830,
+      "pro-workflow": 2979,
+      "awesome-claude-code-toolkit": 2898,
+      "DevOps_Books": 2176
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "source": "ffc9e6ff55a63adb61a47ca10ce0c8bda8480a8a",
+    "stars": {
+      "ai-engineering-from-scratch": 82822,
+      "agentmemory": 30845,
+      "pro-workflow": 2982,
+      "awesome-claude-code-toolkit": 2903,
+      "DevOps_Books": 2176
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "source": "302cc62ca01ce03d99187d6a71a831a979c3d706",
+    "stars": {
+      "ai-engineering-from-scratch": 82954,
+      "agentmemory": 30865,
+      "pro-workflow": 2984,
+      "awesome-claude-code-toolkit": 2904,
+      "DevOps_Books": 2176
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "source": "a31c59d7bb0f070ed6f9b6ca2335f92d18ad962b",
+    "stars": {
+      "ai-engineering-from-scratch": 83050,
+      "agentmemory": 30880,
+      "pro-workflow": 2985,
+      "awesome-claude-code-toolkit": 2905,
+      "DevOps_Books": 2176
+    }
+  },
+  {
+    "date": "2026-12-12",
+    "source": "6f88fc18797d40ae0b6f1e594b236e22825ab92a",
+    "stars": {
+      "ai-engineering-from-scratch": 83102,
+      "agentmemory": 30895,
+      "pro-workflow": 2985,
+      "awesome-claude-code-toolkit": 2908,
+      "DevOps_Books": 2175
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "stars": {
+      "ai-engineering-from-scratch": 83104,
+      "agentmemory": 30895,
+      "pro-workflow": 2985,
+      "awesome-claude-code-toolkit": 2908,
+      "DevOps_Books": 2175
+    }
+  }
+]

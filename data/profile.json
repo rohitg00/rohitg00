@@ -7,59 +7,393 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135152,
-    "commits": 7503,
-    "pullRequests": 1997,
+    "ownedStars": 135155,
+    "ownedForks": 23814,
+    "commits": 7506,
     "issues": 296,
     "reviews": 83,
+    "pullRequests": 2007,
     "windowDays": 365,
     "windowStart": "2025-12-13",
     "windowEnd": "2026-12-13"
   },
-  "repositories": [
-    {
-      "name": "agentmemory",
-      "stars": 30895,
-      "forks": 2762
+  "ranking": {
+    "followerWorld": {
+      "position": 527,
+      "measuredValue": 7940,
+      "source": "GitHub Search",
+      "method": "users with more followers plus one"
     },
+    "topProjectWorld": {
+      "position": 222,
+      "measuredValue": 83104,
+      "repository": "rohitg00/ai-engineering-from-scratch",
+      "source": "GitHub Search",
+      "method": "repositories with more stars plus one"
+    },
+    "gitRanks": {
+      "world": {
+        "position": 62,
+        "stars": 134630,
+        "source": "https://gitranks.com/by/stars/1",
+        "measuredAt": "2026-12-13T00:50:38.733Z",
+        "status": "fresh"
+      },
+      "uk": {
+        "position": 2,
+        "stars": 134630,
+        "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
+        "measuredAt": "2026-12-13T00:50:38.733Z",
+        "status": "fresh"
+      },
+      "comparisons": {
+        "india": {
+          "position": 1,
+          "stars": 135155,
+          "source": "https://gitranks.com/country/India/stars/1",
+          "measuredAt": "2026-12-13T00:50:38.733Z",
+          "status": "fresh"
+        },
+        "usa": {
+          "position": 18,
+          "stars": 135155,
+          "source": "https://gitranks.com/country/United%20States/stars/1",
+          "measuredAt": "2026-12-13T00:50:38.733Z",
+          "status": "fresh"
+        },
+        "china": {
+          "position": 8,
+          "stars": 135155,
+          "source": "https://gitranks.com/country/China/stars/1",
+          "measuredAt": "2026-12-13T00:50:38.733Z",
+          "status": "fresh"
+        }
+      }
+    }
+  },
+  "topRepositories": [
     {
       "name": "ai-engineering-from-scratch",
-      "stars": 83102,
-      "forks": 14977
+      "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "stars": 83104,
+      "forks": 14977,
+      "updatedAt": "2026-12-13T00:48:37Z",
+      "createdAt": "2026-03-18T18:38:02Z",
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "percentage": 36.6
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "percentage": 29
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "percentage": 15.9
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "percentage": 8.8
+        },
+        {
+          "name": "Rust",
+          "color": "#dea584",
+          "percentage": 2.4
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "percentage": 2.3
+        },
+        {
+          "name": "Go",
+          "color": "#00ADD8",
+          "percentage": 1.6
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "percentage": 1.5
+        },
+        {
+          "name": "Julia",
+          "color": "#a270ba",
+          "percentage": 1.1
+        },
+        {
+          "name": "Assembly",
+          "color": "#6E4C13",
+          "percentage": 0.6
+        },
+        {
+          "name": "C",
+          "color": "#555555",
+          "percentage": 0.1
+        },
+        {
+          "name": "Java",
+          "color": "#b07219",
+          "percentage": 0
+        },
+        {
+          "name": "C#",
+          "color": "#7355dd",
+          "percentage": 0
+        },
+        {
+          "name": "WebAssembly",
+          "color": "#04133b",
+          "percentage": 0
+        },
+        {
+          "name": "TeX",
+          "color": "#3D6117",
+          "percentage": 0
+        },
+        {
+          "name": "Dockerfile",
+          "color": "#384d54",
+          "percentage": 0
+        },
+        {
+          "name": "C++",
+          "color": "#f34b7d",
+          "percentage": 0
+        },
+        {
+          "name": "Lua",
+          "color": "#000080",
+          "percentage": 0
+        }
+      ]
     },
     {
-      "name": "kubectl-mcp-server",
-      "stars": 976,
-      "forks": 188
+      "name": "agentmemory",
+      "nameWithOwner": "rohitg00/agentmemory",
+      "url": "https://github.com/rohitg00/agentmemory",
+      "stars": 30895,
+      "forks": 2763,
+      "updatedAt": "2026-12-13T00:27:44Z",
+      "createdAt": "2026-02-25T07:32:52Z",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "percentage": 82.4
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "percentage": 7.6
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "percentage": 5.7
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "percentage": 2.7
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "percentage": 1.3
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "percentage": 0.2
+        },
+        {
+          "name": "Dockerfile",
+          "color": "#384d54",
+          "percentage": 0
+        }
+      ]
     },
     {
       "name": "pro-workflow",
+      "nameWithOwner": "rohitg00/pro-workflow",
+      "url": "https://github.com/rohitg00/pro-workflow",
       "stars": 2985,
-      "forks": 299
+      "forks": 299,
+      "updatedAt": "2026-12-12T19:21:11Z",
+      "createdAt": "2026-02-01T19:47:29Z",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "percentage": 74.7
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "percentage": 24.5
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "percentage": 0.8
+        }
+      ]
     },
     {
-      "name": "skills",
-      "stars": 12,
-      "forks": 3
+      "name": "awesome-claude-code-toolkit",
+      "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
+      "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
+      "stars": 2908,
+      "forks": 1225,
+      "updatedAt": "2026-05-12T07:18:34Z",
+      "createdAt": "2026-02-04T21:09:33Z",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "percentage": 51.1
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "percentage": 39.4
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "percentage": 9.5
+        }
+      ]
+    },
+    {
+      "name": "DevOps_Books",
+      "nameWithOwner": "rohitg00/DevOps_Books",
+      "url": "https://github.com/rohitg00/DevOps_Books",
+      "stars": 2175,
+      "forks": 1248,
+      "updatedAt": "2025-05-29T16:02:36Z",
+      "createdAt": "2022-05-24T10:22:56Z",
+      "languages": []
     }
   ],
-  "essays": [
+  "ecosystemOrganizations": [
     {
-      "title": "Inside the Freehand Harness: A Shell, a Transcript File, and a Meter",
-      "url": "https://rohitghumare.com/blog/inside-the-freehand-harness/",
-      "date": "2026-12-09"
+      "login": "microsoft",
+      "url": "https://github.com/microsoft",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
+      "mergedPullRequests": 1,
+      "relationship": "merged-public-prs",
+      "avatarDataUri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABC0lEQVR42u3boYoCURiG4XfEJCIIXsHegNcgyFr3AmxehRbxGuwmi0WsazVP2bhhs5YRTBMENxyFgxfwl3m/9DPlPzwwM+HjgGl2itdw+/poAYPA3XXv8HcDWB7pAp3A3dXqkztAO3s4AC6Bh9gAs+c8BxaBu4fAD0Cr6a+AAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCBAY5JXYzWprorKKZvL4N0VxgBZPc722iW1tFEpmfb3AI9vxsAocPe6mHB+/wZ0iK2oN8D+OY+Cd+8gAfgbFEAAAQQQQAABBBBAAAEEEEAAAQQQQAABBBBAAAEEaEryaqwi3aiMSl5Rr0l1VVR+MQaAf2YNIlxfNGW1AAAAAElFTkSuQmCC"
     },
     {
-      "title": "Gemini 4 Carbon Doubled. Caching Cannot Buy It Back.",
-      "url": "https://rohitghumare.com/blog/gemini-4-launch-discount-ends/",
-      "date": "2026-12-09"
+      "login": "cncf",
+      "url": "https://github.com/cncf",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13455738?v=4",
+      "mergedPullRequests": 5,
+      "relationship": "merged-public-prs",
+      "avatarDataUri": "data:image/png;base64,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"
     },
     {
-      "title": "Nano Banana 3 in Practice: Edit One Piece, Keep the Rest",
-      "url": "https://rohitghumare.com/blog/nano-banana-3-in-practice/",
-      "date": "2026-12-08"
+      "login": "docker",
+      "url": "https://github.com/docker",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5429470?v=4",
+      "mergedPullRequests": 3,
+      "relationship": "merged-public-prs",
+      "avatarDataUri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAADMUlEQVR4nOyYT0zTbBzHn7b7z5b2LQPKO/bC3iCgMEEikeg8AEa4EEQvnjQkHownw4HEi4I3vejBm2fxYoR48E+CkQQ0KpMgDMIfIzolQ8BRNoRtbKsZ8MOgg7WjRdDn87v8vr8+If2wPu1WVUOjgHYzJDRYAAtgASyABbAAFsACWAALYAEssNsEVNCIRRCQb3bIO/06uDAloCiM45NlO2li8hBCH8daF+bdMF4pQp9iybRWa/VpMImVjx+ZnugMhWZhsIqZc6RlOiAlK/Dl89NBZ8ucdwAGCaBZ+4qAe6x1ZvI5jH/QT+n3HbycW3geIRQJB/peNLrf3YWD6yg4gLYkIAhoyNkyOnATBvIQiSwOvLpEUVpbQcObrgsT421wRCxiBYb7rst+9mvlcjYbjP8lcfZiNzE/0z/cdw2SBARB1CuPcMjn6mmGtBEENNIFRvpvICGKxCxdz1JwdS/qDBzM4uObdUEbn43+QmKBSCQ4+ekxJGnwX9+iZThrNcySgSCoDEsVJIkCfn40GglAkobH/TAaDSOELLZ6mt0PY8nY9p4zGLMgSRRYCs1BK5nAgsc9FrstkqSq/NgdI5338woR9W92rb3sKqRk70JJ43I2p1sqDUaLwZhVUffs/dDtifH2b/4PaPkhKAjR8NI8rEWIINVqI7Qami3KyTtjsdUT8TdwrIiE70anPd3dj2ohJYOJyT9S066Ptwv9/GjH/UOQEM0WVZ7ogiQKUuzCLZSfH+l8UOFxP4GBnCh+CcFmmHzZcZoxl1r/P8Wml+kMHEHE/neBxam1NTtaAB6IvfxM71qUpbbjElIULIAFsMAfL6DWMNAqjkpDQyufgInJJSkdJGVhWDu08glQlI6z1kBSFoutDlr5BBBC+cWNBEFBUgoz50jNKIckqwCTai8oaYKkCGrtP6VHb0GSWyD2IZQ07bFfhCQzWj3nqG5LMWXDQAEBgkBFZVcOH79HS99nm0CSmpz8s1X13Yy5GGbSSPyD5lfmvIPeqZ7gYuJXi5tAUTojnWvmHBots91fp2m2kGYLIf1mSGnLd15hASyABbAAFsACWAALYAEsgAX+XoHvAwAxldn+1ekcJwAAAABJRU5ErkJggg=="
+    },
+    {
+      "login": "kubernetes",
+      "url": "https://github.com/kubernetes",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13629408?v=4",
+      "mergedPullRequests": 1,
+      "relationship": "merged-public-prs",
+      "avatarDataUri": "data:image/png;base64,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"
+    },
+    {
+      "login": "modelcontextprotocol",
+      "url": "https://github.com/modelcontextprotocol",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/182288589?v=4",
+      "mergedPullRequests": 1,
+      "relationship": "merged-public-prs",
+      "avatarDataUri": "data:image/png;base64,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"
+    },
+    {
+      "login": "iii-hq",
+      "url": "https://github.com/iii-hq",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/258310054?v=4",
+      "mergedPullRequests": 413,
+      "relationship": "merged-public-prs",
+      "avatarDataUri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAABaklEQVR4nOyYsWrCUBiFb+sdK8QhZqujm9W6+BYOdquLi118Ajv5LnXwDewmdrX4AC7ajDWhwYSYIdxC4HAJzRCxVErOR4ZzuP/yQS4XfqmUEv+ZawQKUIACFKAABShAAQpQ4M8FJEIuGo27IAjQNP3+42QyEQnL5dtgMMBJiun0pdPpJFGMx8+z2QwnGqNivK9WaL8tYNv2wT+gaVzXRRRhGO4+dmgpoihCFI7jZI75gY9YjF+I7wDfAb4DhXoHut3u8RiiaVqtFqKwLOuh10NLYZomomi37z3vC01zUy4j5uKKeyHuhc7bC512B9brdRzHaBrTrNZqtyLB87zNZoOTFPV6vYxffLvd7fefONFIKZvNJloO1CkYRqUk5c9vNBphRM3nr5kzJSkXiwWm1HD4lDlTtSyM5IJ34NJ3gAIUoAAFKEABClCAAhSgAAUocCkBLra42DpzsUUBClCAAhSgAAUoUGSB7wEAjD7D17mnrK8AAAAASUVORK5CYII="
+    },
+    {
+      "login": "GoogleCloudPlatform",
+      "displayName": "Google Cloud",
+      "url": "https://github.com/GoogleCloudPlatform",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2810941?v=4",
+      "relationship": "Google Developer Expert (Cloud & GenAI)",
+      "avatarDataUri": "data:image/png;base64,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"
     }
   ],
-  "fingerprint": "928f1cb65116cc61b55e5db8dcd777418219ab4043f28da9027b30dd352f1036",
-  "generatedAt": "2026-12-13T00:13:05.951Z"
+  "techStack": [
+    "Python",
+    "TypeScript",
+    "Rust",
+    "Kubernetes",
+    "MCP"
+  ],
+  "builderIndex": {
+    "score": 97.7,
+    "scale": 100,
+    "values": {
+      "creation": 100,
+      "shipping": 100,
+      "collaboration": 89.9,
+      "maintenance": 100,
+      "community": 97.5
+    },
+    "model": {
+      "version": "1.0.0",
+      "components": {
+        "creation": {
+          "weight": 0.35,
+          "cap": 100000
+        },
+        "shipping": {
+          "weight": 0.25,
+          "cap": 1000
+        },
+        "collaboration": {
+          "weight": 0.2,
+          "pullRequestCap": 250,
+          "reviewCap": 500
+        },
+        "maintenance": {
+          "weight": 0.1,
+          "cap": 250
+        },
+        "community": {
+          "weight": 0.1,
+          "cap": 10000
+        }
+      }
+    },
+    "classification": "Public ecosystem builder",
+    "globalRank": null,
+    "globalRankStatus": "A reproducible comparison corpus is required before this score can claim a world rank."
+  },
+  "privacy": {
+    "visibility": "public-only",
+    "privateRepositoriesIncluded": false,
+    "restrictedContributionTotalsIncluded": false,
+    "titlesAndCommitMessagesIncluded": false,
+    "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
+  },
+  "fingerprint": "998a1291380eaf29a17f6e14363ee18bbaeb5e51f93adf83c1c42a8ade59889f",
+  "generatedAt": "2026-12-13T00:50:38.733Z"
 }

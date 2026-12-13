@@ -1,31 +1,34 @@
 {
   "username": "rohitg00",
   "activityWindowDays": 365,
-  "projects": [
+  "topRepositories": 5,
+  "contributedOrganizations": 7,
+  "contributedOrganizationPriority": [
+    "microsoft",
+    "cncf",
+    "docker",
+    "kubernetes",
+    "modelcontextprotocol",
+    "iii-hq"
+  ],
+  "featuredAffiliations": [
     {
-      "repo": "ai-engineering-from-scratch",
-      "title": "AI Engineering from Scratch",
-      "example": "Change the [learning rate](https://aiengineeringfromscratch.com/learn/math-foundations/optimization#loss-landscape-visualization) and watch gradient descent converge or diverge."
-    },
-    {
-      "repo": "agentmemory",
-      "title": "AgentMemory",
-      "example": "Run the [memory demo](https://github.com/rohitg00/agentmemory#try-it-in-30-seconds) to search past coding sessions for a database fix."
-    },
-    {
-      "repo": "pro-workflow",
-      "title": "Pro Workflow",
-      "example": "Save a coding rule and [look up the reason for it](https://github.com/rohitg00/pro-workflow#save-a-correction-and-find-it-again) in your next session."
-    },
-    {
-      "repo": "skills",
-      "title": "Agent skills",
-      "example": "Use [Claim Check](https://github.com/rohitg00/skills#check-a-claim-before-you-publish-it) to compare a product claim with what a demo actually shows."
-    },
-    {
-      "repo": "kubectl-mcp-server",
-      "title": "kubectl MCP server",
-      "example": "Use pod logs and events to [diagnose a crash](https://github.com/rohitg00/kubectl-mcp-server#what-can-you-do) in Kubernetes."
+      "login": "GoogleCloudPlatform",
+      "label": "Google Cloud",
+      "relationship": "Google Developer Expert (Cloud & GenAI)"
     }
+  ],
+  "creatorBenchmarkCountries": [
+    { "key": "india", "label": "India", "path": "India" },
+    { "key": "usa", "label": "USA", "path": "United States" },
+    { "key": "uk", "label": "UK", "path": "United Kingdom" },
+    { "key": "china", "label": "China", "path": "China" }
+  ],
+  "techStack": [
+    "Python",
+    "TypeScript",
+    "Rust",
+    "Kubernetes",
+    "MCP"
   ]
 }

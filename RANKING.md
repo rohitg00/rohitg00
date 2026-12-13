@@ -1,45 +1,41 @@
-# Profile data and artwork
+# How to read the dashboard
 
-[README](./README.md) links to projects and specific examples from [the profile configuration](./config/profile.json). The order is editorial. The refresh skips any project that no longer appears in the public repository list.
+The [snapshot](./data/profile.json) records the public counts, ranks and Builder Index shown on the [profile](./README.md). Dates use UTC.
 
-## GitHub data
+## Stars, forks and 30-day growth
 
-The [snapshot](./data/profile.json) records the last change in public data. GitHub supplies the data through the GitHub CLI.
+The [GitHub collector](./scripts/lib/github.mjs) totals stars and forks across all public repositories owned by `rohitg00`, excluding forks and archived projects. It checks every page and counts each repository ID once. The dashboard shows the five most starred projects. Language shares use GitHub's byte counts per project.
 
-- The star total covers all public repositories that I own, excluding forks and archived repositories. Each repository counts once. Someone who stars two projects contributes two stars.
-- The chart plots that total by UTC date for up to 30 days. Each point comes from the [daily history](./data/public-profile-history.json) or the latest snapshot. The chart connects available observations and shows the difference between the first and last totals. Archiving or transferring a project can change that difference.
-- Each project in the README shows its own star count. The total also includes projects outside that list.
-- The follower count comes from my public GitHub profile.
-- The activity summary covers the preceding 365 days. GitHub returns up to 100 repositories per contribution type. The generator adds only rows with `PUBLIC` visibility, so counts can be lower than my GitHub calendar totals. It does not save private project names, commit messages, issue titles or pull request titles.
+Growth subtracts the star count **exactly 30 calendar days earlier** from the current count. The percentage divides that change by the earlier count, when positive. Charts connect recorded points and scale each series independently. Transfers and archives can change the account total.
 
-The history keeps one entry per UTC day for up to 365 entries. Only the dates and star totals contribute to the chart.
+The [account history](./data/public-profile-history.json) keeps up to 365 daily observations. The [project history](./data/project-history.json) keeps up to 91, tracking each day's top five by name. Renamed projects and newcomers may lack a baseline. Without one, the dashboard omits the change and chart.
 
-## Essays
+Each backfilled day in the project history includes the `source` commit for its original `data/public-profile.json`, such as the [12 December 2026 snapshot](https://github.com/rohitg00/rohitg00/blob/6f88fc18797d40ae0b6f1e594b236e22825ab92a/data/public-profile.json). New rows come from the current snapshot.
 
-The three most recent posts come from [my blog feed](https://rohitghumare.com/feed.xml). The generator accepts dated articles under `https://rohitghumare.com/blog/`. If the feed fails, the last valid links keep their original publication dates.
+## Ranks
 
-## Banner
+- **GitHub Search** estimates worldwide follower rank by counting user accounts with more followers and adding one. Project rank counts public, non-fork repositories with more stars than the leading project and adds one. Ties share a position. The index can lag. Failed or incomplete searches leave ranks unavailable.
+- **GitRanks** publishes the [world](https://gitranks.com/by/stars/1) and [UK](https://gitranks.com/country/United%20Kingdom/stars/1) positions. The [collector](./scripts/lib/gitranks.mjs) reads each board through Jina Reader and verifies a unique `rohitg00` row with a valid position and star count. GitRanks indexes stars independently, so totals can differ from GitHub's.
+- **India, USA and China** show where the current GitHub star total would place, regardless of residency. Each comparison counts higher scores and adds one. It requires positions 1 through 100, valid counts and a final score at or below the GitHub total.
 
-The orange dots trace 12 gradient descent steps on a sample loss surface. The [drawing code](./scripts/lib/landscape.mjs) uses a learning rate of 0.12 and starts at (−0.7, −0.95). You can [experiment with the learning rate](https://aiengineeringfromscratch.com/learn/math-foundations/optimization#loss-landscape-visualization) in the course.
+If a board fails verification, its cached result retains its original date. The dashboard and text summary only show results checked on the snapshot's UTC date. Comparisons must also match the current GitHub star total.
 
-The README uses GitHub theme markers and responsive images. The compact version fits phones and the narrower profile column beside the tablet sidebar.
+## Activity and Builder Index
 
-## Refresh
+Activity covers the trailing 365 days. When GitHub returns its limit of 100 repositories for an activity type, the collector splits that period into two non-overlapping intervals and sums only that type again. If any interval still reaches the limit after four levels of splitting, the refresh stops. Only rows marked `PUBLIC` count. The collector omits restricted totals, private repository names, titles and commit messages. Organization logos indicate a verified public merged pull request or a [configured affiliation](./config/profile.json).
 
-Use Node.js 20 or newer. Run the offline checks and rebuild the README and four SVGs from the saved data.
+The [Builder Index](./scripts/lib/model.mjs) is a custom score out of 100 with no global rank. Each input scores `min(100, 100 × ln(1 + count) / ln(1 + cap))`. Components and the final weighted sum round to one decimal place.
 
-```sh
-npm ci
-npm run verify
-```
+| Component | Weight | Input | Cap |
+| --- | --- | --- | --- |
+| Creation | 35% | Stars across eligible projects | 100,000 |
+| Shipping | 25% | Commits | 1,000 |
+| Collaboration | 20% | 65% pull request score plus 35% review score | 250 pull requests, 500 reviews |
+| Maintenance | 10% | Issues opened | 250 |
+| Community | 10% | Followers | 10,000 |
 
-To collect fresh public data, authenticate the GitHub CLI and run the updater.
+## Rebuild and refresh
 
-```sh
-gh auth login
-npm run update
-```
+Use Node.js 20 or newer and run `npm ci`. Run `npm run verify` to test and render offline, or `npm run render` to render only. The [renderer](./scripts/lib/assets.mjs) builds light and dark SVGs for desktop and mobile from the same saved data and updates the README text between the dashboard markers.
 
-The commands write local files. The [update workflow](./.github/workflows/update-public-profile.yml) runs on `master` at minutes 17 and 47 of each hour, after generator changes, or on manual request. GitHub can delay scheduled runs and cache images. The workflow uses the repository token and commits generated files only. Pull requests run the offline checks.
-
-Edit project blurbs in `config/profile.json`. The generator replaces only the marked projects, essays and activity sections in the README. Keep other edits outside these markers.
+For fresh data, authenticate GitHub CLI and run `npm run update` locally. The [update workflow](./.github/workflows/update-public-profile.yml) runs on `master` at minutes 17 and 47 of each hour, after generator changes or on manual request. GitHub can delay scheduled runs and cache images.

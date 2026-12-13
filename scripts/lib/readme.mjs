@@ -1,50 +1,45 @@
-const number = value => value.toLocaleString('en-US');
-const date = iso => new Date(iso).toLocaleDateString('en-GB', {
-  day: '2-digit', month: 'short', year: 'numeric', timeZone: 'UTC',
-});
+import { date, number, rank, signed } from './svg.mjs';
 
-function section(markdown, name, content) {
-  const start = `<!-- ${name}:start -->`;
-  const end = `<!-- ${name}:end -->`;
+export function renderReadme(markdown, data) {
+  const start = '<!-- dashboard:start -->';
+  const end = '<!-- dashboard:end -->';
   const before = markdown.indexOf(start);
   const after = markdown.indexOf(end);
   if (before < 0 || after < before || before !== markdown.lastIndexOf(start) || after !== markdown.lastIndexOf(end)) {
-    throw new Error(`Missing or duplicate README markers for ${name}`);
+    throw new Error('Missing or duplicate README dashboard markers');
   }
-  return markdown.slice(0, before + start.length) + '\n\n' + content + '\n\n' + markdown.slice(after);
-}
-
-function projects(config, repositories) {
-  const lines = [];
-  for (const { repo, title, example } of config.projects) {
-    const current = repositories.find(item => item.name === repo);
-    if (!current) continue;
-    const url = `https://github.com/${config.username}/${repo}`;
-    lines.push(`**[${title}](${url})** · ${number(current.stars)} stars<br>${example}`);
-  }
-  if (!lines.length) throw new Error('No featured projects in the public repository list.');
-  return lines.join('\n\n');
-}
-
-export function renderReadme(markdown, config, snapshot) {
-  const { profile, metrics, essays, repositories } = snapshot;
-  const writing = essays.map(({ date: published, title, url }) => {
-    const label = title.replaceAll('&', '&amp;').replace(/([\\[\]*_`~<>])/g, '\\$1');
-    return `- [${label}](${url}) · ${date(published)}`;
-  });
-  const activity = [
+  const { metrics, profile, ranking, projects, world, uk, benchmarks } = data;
+  const lines = [
     '<details>',
-    `<summary>GitHub activity · ${date(snapshot.generatedAt)}</summary>`,
+    '<summary>Text summary and project links</summary>',
     '',
-    `My ${number(profile.originalRepositoryCount)} original public repositories have ${number(metrics.ownedStars)} stars. ${number(profile.followers)} people follow me on GitHub.`,
+    `On ${date(data.end)}, my ${profile.originalRepositoryCount} original public repositories had **${number(metrics.ownedStars)} stars** and ${number(metrics.ownedForks)} forks.`,
     '',
-    `Over ${metrics.windowDays} days, my public work included ${number(metrics.commits)} commits, ${number(metrics.pullRequests)} pull requests, ${number(metrics.issues)} issues and ${number(metrics.reviews)} reviews.`,
+    [
+      `I have ${number(profile.followers)} followers on GitHub.`,
+      ranking.followerWorld.position && `GitHub Search puts me at rank ${number(ranking.followerWorld.position)} worldwide by followers.`,
+      ranking.topProjectWorld.position && `My most starred project is at rank ${number(ranking.topProjectWorld.position)} by stars.`,
+    ].filter(Boolean).join(' '),
     '',
-    '[Sources and counting rules](./RANKING.md)',
-    '',
-    '</details>',
   ];
-  let result = section(markdown, 'projects', projects(config, repositories));
-  result = section(result, 'essays', writing.length ? writing.join('\n') : '[Read the blog](https://rohitghumare.com/blog/)');
-  return section(result, 'activity', activity.join('\n'));
+  for (const [label, entry] of [['World', world], ['UK', uk]]) {
+    if (entry) lines.push(`- [GitRanks · ${label} ${rank(entry.position)}](${entry.source}) with ${number(entry.stars)} indexed stars.`);
+  }
+  const comparisons = benchmarks.filter(b => b.entry).map(({ label, entry }) => `[${label} ${rank(entry.position)}](${entry.source})`);
+  if (comparisons.length) lines.push('', `My GitHub star count would place me at these positions on the country leaderboards. ${comparisons.join(' · ')}`);
+  lines.push('',
+    `My public activity over ${metrics.windowDays} days included ${number(metrics.commits)} commits, ${number(metrics.pullRequests)} pull requests, ${number(metrics.issues)} issues and ${number(metrics.reviews)} reviews.`,
+    '',
+    `**Project growth from ${date(data.start)} to ${date(data.end)}**`,
+    '',
+  );
+  if (data.trend.change !== null) {
+    lines.push(`Across all repositories, the net change was ${signed(data.trend.change)} stars.`, '');
+  }
+  for (const repo of projects) {
+    const change = repo.trend.change === null ? 'no baseline' : signed(repo.trend.change);
+    lines.push(`- [${repo.name}](${repo.url}) · ${number(repo.stars)} stars (${change}) · ${number(repo.forks)} forks`);
+  }
+  lines.push('', '</details>');
+  return markdown.slice(0, before + start.length) + '\n\n' + lines.join('\n') + '\n\n' + markdown.slice(after);
 }
