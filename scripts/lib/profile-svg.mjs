@@ -164,7 +164,6 @@ export function renderProfileSvg(data, { compact = false, theme = 'light' } = {}
       .section, .label {font-size:${compact ? 20 : 17}px; font-weight:bold; letter-spacing:.45px}
       .small, .up, .down {font-size:${compact ? 20 : 17}px}
       .brand {font: bold ${compact ? 23 : 21}px 'Helvetica Neue', Arial, sans-serif}
-      .caption {font-size:${compact ? 18 : 16}px; opacity:.82}
       .axis {font-size:${compact ? 16 : 14}px}
       .serif {font: ${compact ? 33 : 29}px Georgia, 'Liberation Serif', serif}
       .accent {fill:${blue}}

@@ -7,12 +7,12 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135211,
-    "ownedForks": 23820,
+    "ownedStars": 135212,
+    "ownedForks": 23821,
     "commits": 7558,
     "issues": 296,
     "reviews": 83,
-    "pullRequests": 2019,
+    "pullRequests": 2022,
     "windowDays": 365,
     "windowStart": "2025-12-13",
     "windowEnd": "2026-12-13"
@@ -26,7 +26,7 @@
     },
     "topProjectWorld": {
       "position": 221,
-      "measuredValue": 83139,
+      "measuredValue": 83140,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -36,36 +36,36 @@
         "position": 62,
         "stars": 134630,
         "source": "https://gitranks.com/by/stars/1",
-        "measuredAt": "2026-12-13T11:31:05.434Z",
+        "measuredAt": "2026-12-13T11:39:01.181Z",
         "status": "fresh"
       },
       "uk": {
         "position": 2,
         "stars": 134630,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
-        "measuredAt": "2026-12-13T11:31:05.434Z",
+        "measuredAt": "2026-12-13T11:39:01.181Z",
         "status": "fresh"
       },
       "comparisons": {
         "india": {
           "position": 1,
-          "stars": 135211,
+          "stars": 135212,
           "source": "https://gitranks.com/country/India/stars/1",
-          "measuredAt": "2026-12-13T11:31:05.434Z",
+          "measuredAt": "2026-12-13T11:39:01.181Z",
           "status": "fresh"
         },
         "usa": {
           "position": 18,
-          "stars": 135211,
+          "stars": 135212,
           "source": "https://gitranks.com/country/United%20States/stars/1",
-          "measuredAt": "2026-12-13T11:31:05.434Z",
+          "measuredAt": "2026-12-13T11:39:01.181Z",
           "status": "fresh"
         },
         "china": {
           "position": 8,
-          "stars": 135211,
+          "stars": 135212,
           "source": "https://gitranks.com/country/China/stars/1",
-          "measuredAt": "2026-12-13T11:31:05.434Z",
+          "measuredAt": "2026-12-13T11:39:01.181Z",
           "status": "fresh"
         }
       }
@@ -76,9 +76,9 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83139,
+      "stars": 83140,
       "forks": 14974,
-      "updatedAt": "2026-12-13T11:29:25Z",
+      "updatedAt": "2026-12-13T11:38:01Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
@@ -178,7 +178,7 @@
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
       "stars": 30906,
-      "forks": 2765,
+      "forks": 2766,
       "updatedAt": "2026-12-13T11:25:22Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
@@ -288,8 +288,6 @@
       "label": "Docker",
       "repo": "docker/sbx-kits-contrib",
       "pr": 482,
-      "caption": "Sandbox kit",
-      "summary": "Added an agentmemory sandbox kit for Claude Code and Codex.",
       "url": "https://github.com/docker/sbx-kits-contrib/pull/482"
     },
     {
@@ -297,8 +295,6 @@
       "label": "Microsoft",
       "repo": "microsoft/mcp-for-beginners",
       "pr": 98,
-      "caption": "MCP guide",
-      "summary": "Fixed lesson numbering and typos in the introductory MCP guide.",
       "url": "https://github.com/microsoft/mcp-for-beginners/pull/98"
     },
     {
@@ -306,8 +302,6 @@
       "label": "GitHub",
       "repo": "github/india",
       "pr": 943,
-      "caption": "India listing",
-      "summary": "Listed DevOpsCommunity and myself as its maintainer in GitHub India’s directories.",
       "url": "https://github.com/github/india/pull/943"
     },
     {
@@ -315,8 +309,6 @@
       "label": "Chainguard",
       "repo": "chainguard-dev/dfc",
       "pr": 70,
-      "caption": "MCP server",
-      "summary": "Built a Go MCP server for Dockerfile Converter with examples and tests.",
       "url": "https://github.com/chainguard-dev/dfc/pull/70"
     },
     {
@@ -324,26 +316,20 @@
       "label": "Cerbos",
       "repo": "cerbos/cerbos",
       "pr": 2109,
-      "caption": "Fly.io docs",
-      "summary": "Documented the service binding needed to run Cerbos on Fly.io.",
       "url": "https://github.com/cerbos/cerbos/pull/2109"
     },
     {
       "kind": "company",
-      "label": "Motia",
-      "repo": "MotiaDev/motia-examples",
-      "pr": 138,
-      "caption": "PM2 deploy",
-      "summary": "Documented PM2 deployment for the to-do example and updated its dependencies.",
-      "url": "https://github.com/MotiaDev/motia-examples/pull/138"
+      "label": "iii",
+      "repo": "iii-hq/spec-forge",
+      "pr": 5,
+      "url": "https://github.com/iii-hq/spec-forge/pull/5"
     },
     {
       "kind": "project",
       "label": "Kubernetes",
       "repo": "kubernetes/website",
       "pr": 36270,
-      "caption": "Registry docs",
-      "summary": "Updated the download guide to use registry.k8s.io.",
       "url": "https://github.com/kubernetes/website/pull/36270"
     },
     {
@@ -351,8 +337,6 @@
       "label": "CNCF",
       "repo": "cncf/landscape",
       "pr": 4683,
-      "caption": "Landscape",
-      "summary": "Added kubectl-mcp-server to the CNCF Landscape.",
       "url": "https://github.com/cncf/landscape/pull/4683"
     },
     {
@@ -360,8 +344,6 @@
       "label": "OWASP",
       "repo": "OWASP/CheatSheetSeries",
       "pr": 1530,
-      "caption": "Secrets guide",
-      "summary": "Added multi-cloud guidance to the Secrets Management Cheat Sheet.",
       "url": "https://github.com/OWASP/CheatSheetSeries/pull/1530"
     },
     {
@@ -369,8 +351,6 @@
       "label": "agentgateway",
       "repo": "agentgateway/agentgateway",
       "pr": 2123,
-      "caption": "CLI releases",
-      "summary": "Automated building and attaching agctl binaries to releases.",
       "url": "https://github.com/agentgateway/agentgateway/pull/2123"
     },
     {
@@ -378,8 +358,6 @@
       "label": "npmx",
       "repo": "npmx-dev/npmx.dev",
       "pr": 2805,
-      "caption": "Compare view",
-      "summary": "Fixed long package links that overflowed the comparison grid.",
       "url": "https://github.com/npmx-dev/npmx.dev/pull/2805"
     },
     {
@@ -387,8 +365,6 @@
       "label": "Hermes Agent",
       "repo": "NousResearch/hermes-agent",
       "pr": 165199,
-      "caption": "Plugin update",
-      "summary": "Updated the agentmemory plugin in the Hermes Agent catalog.",
       "url": "https://github.com/NousResearch/hermes-agent/pull/165199"
     }
   ],
@@ -446,6 +422,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "95875385fc7b6b79090bd190c5eaf5cb31b5ddc183cce381264eb808cc9d902d",
-  "generatedAt": "2026-12-13T11:31:05.434Z"
+  "fingerprint": "2bb42c8c9e3dd62ce53de889dc78fb6ad87530c7064cdb51b3b7390a089f6eb6",
+  "generatedAt": "2026-12-13T11:39:01.181Z"
 }

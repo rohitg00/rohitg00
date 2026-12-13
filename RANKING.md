@@ -22,7 +22,7 @@ If a board fails verification, its cached result retains its original date. The 
 
 ## Open-source work
 
-The two logo rows show examples from company repositories and open-source projects. Each item links to one public pull request in the expandable contribution list. The [configuration](./config/profile.json) pairs each example with a short description. The collector checks the public base repository, author, merge date and canonical pull request URL on every refresh. Examples that fail verification are omitted. The logos indicate contributions only.
+The two logo rows show examples from company repositories and open-source projects. Each name in the text summary links to a [configured public pull request](./config/profile.json). The collector checks the public base repository, author, merge date and canonical pull request URL on every refresh. Examples that fail verification are omitted. The logos indicate contributions only.
 
 The tech stack uses [SVGL](https://svgl.app/) icons. The [bundled logos](./assets/logos/README.md) render offline in both themes.
 

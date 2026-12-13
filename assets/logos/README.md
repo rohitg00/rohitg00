@@ -1,6 +1,6 @@
 # Dashboard logos
 
-The [renderer](../../scripts/lib/logos.mjs) embeds local copies of these marks in the profile. Both layouts work without a client connection to an image host. The contribution list links each company and project to a specific merged pull request.
+The [renderer](../../scripts/lib/logos.mjs) embeds local copies of these marks in the profile. Both layouts work without a client connection to an image host. Names in the text summary link to the verified pull requests.
 
 ## SVGL
 
@@ -21,6 +21,6 @@ The [SVGL catalog](https://svgl.app/) supplied the stack icons and four of the c
 
 - [agentgateway](https://github.com/agentgateway/agentgateway/blob/main/ui/public/favicon.svg) uses its UI favicon.
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent/blob/main/apps/desktop/assets/appx/Square150x150Logo.png) uses its desktop app icon.
-- The remaining marks come from the public GitHub organization avatars for [Chainguard](https://github.com/chainguard-dev), [Cerbos](https://github.com/cerbos), [Motia](https://github.com/MotiaDev), [CNCF](https://github.com/cncf), [OWASP](https://github.com/OWASP) and [npmx](https://github.com/npmx-dev).
+- The remaining marks come from the public GitHub organization avatars for [Chainguard](https://github.com/chainguard-dev), [Cerbos](https://github.com/cerbos), [iii](https://github.com/iii-hq), [CNCF](https://github.com/cncf), [OWASP](https://github.com/OWASP) and [npmx](https://github.com/npmx-dev).
 
 The marks identify their respective owners. The profile makes no claim of sponsorship or endorsement.

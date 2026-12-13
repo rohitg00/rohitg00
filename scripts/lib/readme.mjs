@@ -1,18 +1,14 @@
 import { date, number, rank, signed } from './svg.mjs';
 
 function contributionLinks(highlights = []) {
-  if (!highlights.length) return [];
-  const lines = ['<details>', '<summary>Open source · What I contributed</summary>', ''];
+  const lines = [];
   for (const [kind, title] of [['company', 'Company repositories'], ['project', 'Open-source projects']]) {
     const group = highlights.filter(item => item.kind === kind);
     if (!group.length) continue;
-    lines.push(`**${title}**`, '');
-    for (const { label, url, summary } of group) {
-      lines.push(`- [${label}](${url}) · ${summary}`);
-    }
-    lines.push('');
+    const links = group.map(({ label, url }) => `[${label}](${url})`);
+    lines.push(`**${title}** · ${links.join(' · ')}`, '');
   }
-  return [...lines, '</details>', ''];
+  return lines;
 }
 
 export function renderReadme(markdown, data) {
@@ -25,11 +21,11 @@ export function renderReadme(markdown, data) {
   }
   const { metrics, profile, ranking, projects, world, uk, benchmarks } = data;
   const lines = [
-    ...contributionLinks(data.ecosystemOrganizations),
     '<details>',
     '<summary>Text summary and project links</summary>',
     '',
     ...(data.techStack?.length ? [`I work with ${new Intl.ListFormat('en-GB').format(data.techStack)}.`, ''] : []),
+    ...contributionLinks(data.ecosystemOrganizations),
     `On ${date(data.end)}, my ${profile.originalRepositoryCount} public repositories had **${number(metrics.ownedStars)} stars** and ${number(metrics.ownedForks)} forks. These totals exclude forks of other projects and archived repositories.`,
     '',
     [

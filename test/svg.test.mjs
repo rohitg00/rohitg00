@@ -45,6 +45,8 @@ test('the stack and both contribution groups render self-contained logos with ac
     const icons = theme => {
       const svg = renderProfileSvg(sample, { compact, theme });
       assert.ok(svg.includes('COMPANIES') && svg.includes('OSS PROJECTS'));
+      assert.ok(!svg.includes('class="caption"') && !svg.includes('>Motia<'));
+      assert.ok(svg.includes('aria-label="iii"'));
       const sources = [...svg.matchAll(/<image aria-label="([^"]+)" href="([^"]+)"/g)];
       assert.deepEqual(sources.map(m => m[1]), [...config.techStack, ...config.contributionHighlights.map(item => item.label)]);
       for (const [, name, uri] of sources) {

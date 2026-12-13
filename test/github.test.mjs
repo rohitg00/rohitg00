@@ -251,7 +251,6 @@ test('language percentages reflect code size and private responses cannot supply
 
 const company = {
   kind: 'company', label: 'Example', repo: 'example/tool', pr: 482,
-  caption: 'Example CLI', summary: 'Added a sample configuration for the CLI.',
 };
 const project = { kind: 'project', label: 'Platform', repo: 'platform/core', pr: 56 };
 

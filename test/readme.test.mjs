@@ -79,8 +79,9 @@ test('links to the verified examples by group and gives the stack a text equival
   };
   const rendered = renderReadme(start + end, sample);
   assert.ok(rendered.includes('I work with Python, TypeScript and Rust.'));
-  assert.ok(rendered.includes('**Company repositories**\n\n- [Example](https://github.com/example/cli/pull/19) · Added a command.'));
-  assert.ok(rendered.includes('**Open-source projects**\n\n- [Library](https://github.com/library/sdk/pull/27) · Fixed the docs.'));
+  assert.ok(rendered.includes('**Company repositories** · [Example](https://github.com/example/cli/pull/19)'));
+  assert.ok(rendered.includes('**Open-source projects** · [Library](https://github.com/library/sdk/pull/27)'));
+  assert.doesNotMatch(rendered, /Added a command|Fixed the docs|What I contributed/);
   assert.doesNotMatch(renderReadme(rendered, data), /example\/cli|library\/sdk|What I contributed/);
 });
 

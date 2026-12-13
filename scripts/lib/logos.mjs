@@ -13,7 +13,7 @@ const files = {
   Docker: 'docker.svg',
   Chainguard: 'chainguard.png',
   Cerbos: 'cerbos.png',
-  Motia: 'motia.png',
+  iii: 'iii.png',
   CNCF: 'cncf.png',
   OWASP: 'owasp.png',
   agentgateway: 'agentgateway.svg',
@@ -62,7 +62,7 @@ export function openSource({ ecosystemOrganizations }, { compact, left, right, t
     text(right, 37, compact ? 'Merged PRs' : 'Merged pull requests', 'small', 'end'),
   ];
   const columns = compact ? 3 : 6;
-  const rowHeight = compact ? 147 : 137;
+  const rowHeight = compact ? 121 : 112;
   let y = 79;
   for (const [kind, group] of [['company', 'COMPANIES'], ['project', 'OSS PROJECTS']]) {
     const entries = ecosystemOrganizations.filter(item => item.kind === kind);
@@ -71,12 +71,11 @@ export function openSource({ ecosystemOrganizations }, { compact, left, right, t
     y += 19;
     for (let start = 0; start < entries.length; start += columns) {
       const row = entries.slice(start, start + columns);
-      row.forEach(({ label, caption }, i) => {
+      row.forEach(({ label }, i) => {
         const center = left + (i + .5) * (right - left) / row.length;
         blocks.push(
           logo(label, theme, center, y, compact ? 57 : 55),
           text(center, y + 86, label, 'brand', 'middle'),
-          text(center, y + 113, caption, 'caption', 'middle'),
         );
       });
       y += rowHeight;

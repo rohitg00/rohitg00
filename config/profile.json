@@ -36,97 +36,73 @@
       "kind": "company",
       "label": "Docker",
       "repo": "docker/sbx-kits-contrib",
-      "pr": 482,
-      "caption": "Sandbox kit",
-      "summary": "Added an agentmemory sandbox kit for Claude Code and Codex."
+      "pr": 482
     },
     {
       "kind": "company",
       "label": "Microsoft",
       "repo": "microsoft/mcp-for-beginners",
-      "pr": 98,
-      "caption": "MCP guide",
-      "summary": "Fixed lesson numbering and typos in the introductory MCP guide."
+      "pr": 98
     },
     {
       "kind": "company",
       "label": "GitHub",
       "repo": "github/india",
-      "pr": 943,
-      "caption": "India listing",
-      "summary": "Listed DevOpsCommunity and myself as its maintainer in GitHub India’s directories."
+      "pr": 943
     },
     {
       "kind": "company",
       "label": "Chainguard",
       "repo": "chainguard-dev/dfc",
-      "pr": 70,
-      "caption": "MCP server",
-      "summary": "Built a Go MCP server for Dockerfile Converter with examples and tests."
+      "pr": 70
     },
     {
       "kind": "company",
       "label": "Cerbos",
       "repo": "cerbos/cerbos",
-      "pr": 2109,
-      "caption": "Fly.io docs",
-      "summary": "Documented the service binding needed to run Cerbos on Fly.io."
+      "pr": 2109
     },
     {
       "kind": "company",
-      "label": "Motia",
-      "repo": "MotiaDev/motia-examples",
-      "pr": 138,
-      "caption": "PM2 deploy",
-      "summary": "Documented PM2 deployment for the to-do example and updated its dependencies."
+      "label": "iii",
+      "repo": "iii-hq/spec-forge",
+      "pr": 5
     },
     {
       "kind": "project",
       "label": "Kubernetes",
       "repo": "kubernetes/website",
-      "pr": 36270,
-      "caption": "Registry docs",
-      "summary": "Updated the download guide to use registry.k8s.io."
+      "pr": 36270
     },
     {
       "kind": "project",
       "label": "CNCF",
       "repo": "cncf/landscape",
-      "pr": 4683,
-      "caption": "Landscape",
-      "summary": "Added kubectl-mcp-server to the CNCF Landscape."
+      "pr": 4683
     },
     {
       "kind": "project",
       "label": "OWASP",
       "repo": "OWASP/CheatSheetSeries",
-      "pr": 1530,
-      "caption": "Secrets guide",
-      "summary": "Added multi-cloud guidance to the Secrets Management Cheat Sheet."
+      "pr": 1530
     },
     {
       "kind": "project",
       "label": "agentgateway",
       "repo": "agentgateway/agentgateway",
-      "pr": 2123,
-      "caption": "CLI releases",
-      "summary": "Automated building and attaching agctl binaries to releases."
+      "pr": 2123
     },
     {
       "kind": "project",
       "label": "npmx",
       "repo": "npmx-dev/npmx.dev",
-      "pr": 2805,
-      "caption": "Compare view",
-      "summary": "Fixed long package links that overflowed the comparison grid."
+      "pr": 2805
     },
     {
       "kind": "project",
       "label": "Hermes Agent",
       "repo": "NousResearch/hermes-agent",
-      "pr": 165199,
-      "caption": "Plugin update",
-      "summary": "Updated the agentmemory plugin in the Hermes Agent catalog."
+      "pr": 165199
     }
   ]
 }
