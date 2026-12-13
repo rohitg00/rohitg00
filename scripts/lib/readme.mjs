@@ -1,5 +1,20 @@
 import { date, number, rank, signed } from './svg.mjs';
 
+function contributionLinks(highlights = []) {
+  if (!highlights.length) return [];
+  const lines = ['<details>', '<summary>Open source · What I contributed</summary>', ''];
+  for (const [kind, title] of [['company', 'Company repositories'], ['project', 'Open-source projects']]) {
+    const group = highlights.filter(item => item.kind === kind);
+    if (!group.length) continue;
+    lines.push(`**${title}**`, '');
+    for (const { label, url, summary } of group) {
+      lines.push(`- [${label}](${url}) · ${summary}`);
+    }
+    lines.push('');
+  }
+  return [...lines, '</details>', ''];
+}
+
 export function renderReadme(markdown, data) {
   const start = '<!-- dashboard:start -->';
   const end = '<!-- dashboard:end -->';
@@ -10,10 +25,12 @@ export function renderReadme(markdown, data) {
   }
   const { metrics, profile, ranking, projects, world, uk, benchmarks } = data;
   const lines = [
+    ...contributionLinks(data.ecosystemOrganizations),
     '<details>',
     '<summary>Text summary and project links</summary>',
     '',
-    `On ${date(data.end)}, my ${profile.originalRepositoryCount} original public repositories had **${number(metrics.ownedStars)} stars** and ${number(metrics.ownedForks)} forks.`,
+    ...(data.techStack?.length ? [`I work with ${new Intl.ListFormat('en-GB').format(data.techStack)}.`, ''] : []),
+    `On ${date(data.end)}, my ${profile.originalRepositoryCount} public repositories had **${number(metrics.ownedStars)} stars** and ${number(metrics.ownedForks)} forks. These totals exclude forks of other projects and archived repositories.`,
     '',
     [
       `I have ${number(profile.followers)} followers on GitHub.`,
@@ -34,7 +51,7 @@ export function renderReadme(markdown, data) {
     '',
   );
   if (data.trend.change !== null) {
-    lines.push(`Across all repositories, the net change was ${signed(data.trend.change)} stars.`, '');
+    lines.push(`Across those repositories, the net change was ${signed(data.trend.change)} stars.`, '');
   }
   for (const repo of projects) {
     const change = repo.trend.change === null ? 'no baseline' : signed(repo.trend.change);

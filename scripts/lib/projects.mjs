@@ -38,7 +38,7 @@ export function projects(data, layout) {
   const cells = compact ? [left, 158, 296] : [498, 626, 754];
   const labels = ['STARS', 'FORKS', 'NET 30D'];
   const output = [
-    text(left, 36, 'FIG_005 / TOP REPOSITORIES', 'section'),
+    text(left, 36, 'FIG_006 / TOP REPOSITORIES', 'section'),
     text(compact ? left : right, compact ? 69 : 36, `Star growth · ${date(data.start, false)} to ${date(data.end, false)}`, 'small', compact ? 'start' : 'end'),
   ];
   if (!compact) {
@@ -65,39 +65,4 @@ export function projects(data, layout) {
     output.push(sparkline(trend, compact ? 410 : 902, y + (compact ? 84 : 34), compact ? 99 : 174, compact ? 48 : 56, palette));
   });
   return { height: top + step * data.projects.length, body: output.join('') };
-}
-
-export function ecosystem(data, { compact, left, right, palette }) {
-  const { blue } = palette;
-  const output = [text(left, 36, 'FIG_006 / TECH STACK', 'section')];
-  const chips = data.techStack;
-  const gap = compact ? 10 : 16;
-  let y = 55;
-  const columns = compact ? 3 : chips.length;
-  chips.forEach((label, index) => {
-    const i = index % columns;
-    if (index && i === 0) y += 62;
-    const count = Math.min(columns, chips.length - index + i);
-    const width = (right - left + gap) / count - gap;
-    const x = left + i * (width + gap);
-    output.push(`<rect x="${x}" y="${y}" width="${width}" height="50" fill="none" stroke="${blue}" opacity=".72"/>`);
-    output.push(display(x + 12, y + 36, label, 35, blue, width - 24));
-  });
-  y += 99;
-  output.push(text(left, y, 'OPEN SOURCE & COMMUNITY ROLES', 'small'));
-  const names = { microsoft: 'Microsoft', cncf: 'CNCF', docker: 'Docker', kubernetes: 'Kubernetes', modelcontextprotocol: 'MCP', 'iii-hq': 'iii' };
-  const orgs = data.ecosystemOrganizations;
-  const cols = compact ? 4 : orgs.length;
-  orgs.forEach((org, index) => {
-    const i = index % cols;
-    if (index && i === 0) y += 103;
-    const count = Math.min(cols, orgs.length - index + i);
-    const x = left + (i + .5) * (right - left) / count;
-    if (org.avatarDataUri) {
-      output.push(`<rect x="${x - 27}" y="${y + 18}" width="54" height="54" fill="#ffffff" stroke="${blue}"/>
-        <image href="${escapeXml(org.avatarDataUri)}" x="${x - 22}" y="${y + 23}" width="44" height="44"/>`);
-    }
-    output.push(text(x, y + 97, org.displayName ?? names[org.login] ?? org.login, 'small', 'middle'));
-  });
-  return { height: y + 125, body: output.join('') };
 }

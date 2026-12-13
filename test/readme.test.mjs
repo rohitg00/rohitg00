@@ -68,6 +68,22 @@ test('unavailable ranks cannot produce links or invented places in the summary',
   assert.ok(result.includes('6,000 followers'));
 });
 
+test('links to the verified examples by group and gives the stack a text equivalent', () => {
+  const sample = {
+    ...data,
+    techStack: ['Python', 'TypeScript', 'Rust'],
+    ecosystemOrganizations: [
+      { kind: 'company', label: 'Example', url: 'https://github.com/example/cli/pull/19', summary: 'Added a command.' },
+      { kind: 'project', label: 'Library', url: 'https://github.com/library/sdk/pull/27', summary: 'Fixed the docs.' },
+    ],
+  };
+  const rendered = renderReadme(start + end, sample);
+  assert.ok(rendered.includes('I work with Python, TypeScript and Rust.'));
+  assert.ok(rendered.includes('**Company repositories**\n\n- [Example](https://github.com/example/cli/pull/19) · Added a command.'));
+  assert.ok(rendered.includes('**Open-source projects**\n\n- [Library](https://github.com/library/sdk/pull/27) · Fixed the docs.'));
+  assert.doesNotMatch(renderReadme(rendered, data), /example\/cli|library\/sdk|What I contributed/);
+});
+
 test('missing, duplicated and reversed dashboard markers abort regeneration', () => {
   for (const template of [start, end, end + start, source + end, start + source]) {
     assert.throws(() => renderReadme(template, data), /markers/);

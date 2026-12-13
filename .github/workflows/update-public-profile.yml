@@ -10,6 +10,7 @@ on:
       - scripts/**
       - config/**
       - assets/fonts/**
+      - assets/logos/**
       - package*.json
       - .github/workflows/update-public-profile.yml
 

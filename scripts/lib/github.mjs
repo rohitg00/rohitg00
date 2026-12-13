@@ -25,23 +25,6 @@ function contributionsQuery(fields) {
     }`;
 }
 
-const ORGANIZATION_QUERY = `
-  query PublicOrganization($query: String!) {
-    search(query: $query, type: ISSUE, first: 1) {
-      issueCount
-      nodes {
-        ... on PullRequest {
-          mergedAt
-          repository {
-            visibility
-            owner { __typename login avatarUrl url }
-          }
-        }
-      }
-    }
-  }
-`;
-
 const LANGUAGES_QUERY = `
   query RepositoryLanguages($owner: String!, $name: String!) {
     repository(owner: $owner, name: $name) {
@@ -183,65 +166,40 @@ async function searchPosition(type, query, token, api) {
   }
 }
 
-async function avatarDataUri(source, fetcher) {
-  if (!source) return null;
-  try {
-    const url = new URL(source);
-    if (url.origin !== 'https://avatars.githubusercontent.com') return null;
-    url.searchParams.set('s', '64');
-    const response = await fetcher(url, { redirect: 'error', signal: AbortSignal.timeout(15_000) });
-    const type = response.headers.get('content-type')?.split(';')[0];
-    if (!response.ok || !['image/png', 'image/jpeg', 'image/webp'].includes(type)) return null;
-    const bytes = Buffer.from(await response.arrayBuffer());
-    if (!bytes.length || bytes.length > 150_000) return null;
-    return `data:${type};base64,${bytes.toString('base64')}`;
-  } catch {
+async function verifyHighlight(item, username, token, api) {
+  const { kind, label, repo, pr } = item;
+  if (!['company', 'project'].includes(kind) || !label?.trim() || !Number.isSafeInteger(pr) || pr < 1 ||
+      !/^[a-z0-9-]+\/(?!\.{1,2}$)[a-z0-9._-]+$/i.test(repo)) return null;
+
+  const pull = await api(`/repos/${repo}/pulls/${pr}`, token);
+  const base = pull.base?.repo;
+  const owner = base?.owner;
+  if (base?.visibility !== 'public' || base.private !== false ||
+      base.full_name?.toLowerCase() !== repo.toLowerCase() || owner?.type !== 'Organization' ||
+      owner.login?.toLowerCase() !== repo.split('/')[0].toLowerCase() ||
+      pull.user?.login?.toLowerCase() !== username.toLowerCase() || pull.number !== pr ||
+      pull.merged !== true || typeof pull.merged_at !== 'string' || !Number.isFinite(Date.parse(pull.merged_at))) {
     return null;
   }
+  const url = `https://github.com/${base.full_name}/pull/${pr}`;
+  if (pull.html_url !== url) return null;
+  return { ...item, url };
 }
 
-async function fetchEcosystem(config, token, api, fetcher) {
-  const priorities = config.contributedOrganizationPriority ?? [];
-  const contributed = priorities.map(async login => {
-    const result = await api('graphql', token, {
-      query: ORGANIZATION_QUERY,
-      variables: { query: `is:pr is:merged is:public author:${config.username} org:${login}` },
-    });
-    const search = result.data?.search;
-    const node = search?.nodes?.[0];
-    const owner = node?.repository?.owner;
-    if (result.errors?.length || !isCount(search?.issueCount) || !search.issueCount ||
-        !node?.mergedAt || node.repository?.visibility !== 'PUBLIC' ||
-        owner?.__typename !== 'Organization' || owner.login?.toLowerCase() !== login.toLowerCase()) return null;
-    return {
-      login: owner.login, url: owner.url, avatarUrl: owner.avatarUrl,
-      mergedPullRequests: search.issueCount, relationship: 'merged-public-prs',
-    };
-  });
-  const affiliations = (config.featuredAffiliations ?? []).map(async affiliation => {
-    const organization = await api(`/orgs/${encodeURIComponent(affiliation.login)}`, token);
-    if (organization.login?.toLowerCase() !== affiliation.login.toLowerCase()) return null;
-    return {
-      login: organization.login,
-      displayName: affiliation.label ?? organization.name ?? organization.login,
-      url: organization.html_url,
-      avatarUrl: organization.avatar_url,
-      relationship: affiliation.relationship,
-    };
-  });
-  const lookups = await Promise.allSettled([...contributed, ...affiliations]);
-  const marks = new Map();
-  for (const { value: organization } of lookups) {
-    if (!organization) continue;
-    const brand = organization.login.toLowerCase().replace(/-(?:hq|experimental)$/, '');
-    if (!marks.has(brand)) marks.set(brand, organization);
+async function fetchEcosystem({ contributionHighlights = [], username }, token, api) {
+  const marks = [];
+  const batchSize = 3;
+  for (let i = 0; i < contributionHighlights.length; i += batchSize) {
+    const batch = contributionHighlights.slice(i, i + batchSize);
+    const results = await Promise.allSettled(batch.map(item => verifyHighlight(item, username, token, api)));
+    for (const result of results) {
+      if (result.status === 'fulfilled' && result.value) marks.push(result.value);
+    }
   }
-  return Promise.all([...marks.values()].slice(0, config.contributedOrganizations ?? 7).map(async organization => ({
-    ...organization, avatarDataUri: await avatarDataUri(organization.avatarUrl, fetcher),
-  })));
+  return marks;
 }
 
-export async function fetchPublicGitHubProfile(config, token, now = new Date(), api = githubApi, fetcher = fetch) {
+export async function fetchPublicGitHubProfile(config, token, now = new Date(), api = githubApi) {
   const { username, activityWindowDays } = config;
   const end = Math.floor(now.getTime() / 1000);
   const start = end - activityWindowDays * 86_400;
@@ -259,7 +217,7 @@ export async function fetchPublicGitHubProfile(config, token, now = new Date(), 
     Promise.all(selected.map(repo => fetchLanguages(repo, username, token, api))),
     searchPosition('users', `type:user followers:>${profile.followers}`, token, api),
     first ? searchPosition('repositories', `is:public fork:false stars:>${first.stars}`, token, api) : null,
-    fetchEcosystem(config, token, api, fetcher),
+    fetchEcosystem(config, token, api),
   ]);
 
   return {

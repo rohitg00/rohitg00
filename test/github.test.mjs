@@ -249,52 +249,87 @@ test('language percentages reflect code size and private responses cannot supply
   await assert.rejects(fetchPublicGitHubProfile(config, 'mock-token', now, api), /language data/);
 });
 
-test('organization logos require a verified public merge or configured affiliation and never store PR details', async () => {
-  const settings = {
-    ...config,
-    contributedOrganizationPriority: ['example-hq', 'example-experimental', 'hidden', 'unmerged', 'wrong-owner'],
-    featuredAffiliations: [{ login: 'cloud', label: 'Cloud', relationship: 'Contributor' }],
-  };
-  const base = mockApi([]);
-  const avatar = 'https://avatars.githubusercontent.com/u/42?v=4';
-  const api = async (endpoint, token, body) => {
-    if (endpoint === '/orgs/cloud') return { login: 'cloud', html_url: 'https://github.com/cloud', avatar_url: avatar };
-    if (!body?.query?.includes('PublicOrganization')) return base(endpoint, token, body);
-    assert.doesNotMatch(body.query, /nameWithOwner|additions|deletions/);
-    assert.match(body.variables.query, /^is:pr is:merged is:public author:rohitg00 org:/);
-    const login = body.variables.query.split('org:')[1];
-    const owner = {
-      __typename: 'Organization', login: login === 'wrong-owner' ? 'other' : login,
-      avatarUrl: avatar, url: `https://github.com/${login}`,
-    };
-    const repository = { visibility: login === 'hidden' ? 'PRIVATE' : 'PUBLIC', owner, nameWithOwner: 'omit/me' };
-    const node = { mergedAt: login === 'unmerged' ? null : '2026-12-12T00:00:00Z', repository };
-    return { data: { search: { issueCount: 3, nodes: [node] } } };
-  };
-  const fetcher = async url => {
-    assert.equal(url.searchParams.get('s'), '64');
-    return new Response('avatar', { headers: { 'Content-Type': 'image/png' } });
-  };
-  const result = await fetchPublicGitHubProfile(settings, 'mock-token', now, api, fetcher);
-  const marks = result.ecosystemOrganizations;
-  assert.deepEqual(marks.map(mark => mark.login), ['example-hq', 'cloud']);
-  assert.equal(marks[0].mergedPullRequests, 3);
-  assert.equal(marks[0].relationship, 'merged-public-prs');
-  assert.match(marks[0].avatarDataUri, /^data:image\/png;base64,/);
-  assert.equal(marks[1].displayName, 'Cloud');
-  assert.equal(marks[1].relationship, 'Contributor');
-  assert.doesNotMatch(JSON.stringify(result), /omit\/me|recentContributions|additions|deletions/);
-});
+const company = {
+  kind: 'company', label: 'Example', repo: 'example/tool', pr: 482,
+  caption: 'Example CLI', summary: 'Added a sample configuration for the CLI.',
+};
+const project = { kind: 'project', label: 'Platform', repo: 'platform/core', pr: 56 };
 
-test('optional logos do not block refresh or attribute a role to the wrong organization', async () => {
-  const settings = { ...config, featuredAffiliations: [{ login: 'down' }, { login: 'redirect' }, { login: 'example' }] };
+function publicPull({ repo, pr }) {
+  const owner = { type: 'Organization', login: repo.split('/')[0] };
+  return {
+    number: pr, html_url: `https://github.com/${repo}/pull/${pr}`, user: { login: 'RohitG00' },
+    merged: true, merged_at: '2026-12-12T00:05:00Z', title: 'omit me', body: 'omit me', additions: 14,
+    base: { repo: { full_name: repo, visibility: 'public', private: false, owner } },
+  };
+}
+
+test('verified public PRs add only the canonical URL to each configured highlight', async () => {
+  const settings = { ...config, contributionHighlights: [company, project] };
   const base = mockApi([]);
-  const api = async (path, ...args) => {
-    if (path === '/orgs/down') throw new Error('Offline');
-    if (path === '/orgs/redirect') return { login: 'another' };
-    if (path === '/orgs/example') return { login: 'example', avatar_url: 'bad' };
-    return base(path, ...args);
+  const requests = [];
+  const api = (path, token, body) => {
+    if (!path.startsWith('/repos/')) return base(path, token, body);
+    requests.push([path, token, body]);
+    return publicPull(path.includes('/example/') ? company : project);
   };
   const { ecosystemOrganizations } = await fetchPublicGitHubProfile(settings, 'mock-token', now, api);
-  assert.deepEqual(ecosystemOrganizations.map(org => [org.login, org.avatarDataUri]), [['example', null]]);
+  assert.deepEqual(requests, [
+    ['/repos/example/tool/pulls/482', 'mock-token', undefined],
+    ['/repos/platform/core/pulls/56', 'mock-token', undefined],
+  ]);
+  assert.deepEqual(ecosystemOrganizations, [
+    { ...company, url: 'https://github.com/example/tool/pull/482' },
+    { ...project, url: 'https://github.com/platform/core/pull/56' },
+  ]);
+});
+
+test('private, unmerged or mismatched evidence cannot supply a link', async () => {
+  const invalid = [
+    pull => { pull.base.repo.visibility = 'internal'; },
+    pull => { delete pull.base.repo.visibility; },
+    pull => { pull.base.repo.private = true; },
+    pull => { pull.base.repo.full_name = 'example/other'; },
+    pull => { pull.base.repo.owner.type = 'User'; },
+    pull => { pull.base.repo.owner.login = 'unrelated'; },
+    pull => { pull.user.login = 'another'; },
+    pull => { pull.number++; },
+    pull => { pull.html_url += '/files'; },
+    pull => { pull.merged = false; },
+    pull => { delete pull.merged; },
+    pull => { pull.merged_at = null; },
+    pull => { pull.merged_at = 'invalid'; },
+  ];
+  const items = invalid.map((_, index) => ({ ...company, pr: index + 1 }));
+  const base = mockApi([]);
+  const api = (path, ...args) => {
+    if (!path.startsWith('/repos/')) return base(path, ...args);
+    const index = Number(path.split('/').at(-1)) - 1;
+    const pull = publicPull(items[index]);
+    invalid[index](pull);
+    return pull;
+  };
+  const settings = { ...config, contributionHighlights: items };
+  const result = await fetchPublicGitHubProfile(settings, 'mock-token', now, api);
+  assert.deepEqual(result.ecosystemOrganizations, []);
+});
+
+test('optional PR failures stay isolated and verified links keep their configured order', async () => {
+  const items = [company, { ...company, pr: 123 }, project, { ...project, pr: 789 }];
+  const settings = { ...config, contributionHighlights: items };
+  const base = mockApi([]);
+  let active = 0;
+  let peak = 0;
+  const api = async (path, ...args) => {
+    if (!path.startsWith('/repos/')) return base(path, ...args);
+    peak = Math.max(peak, ++active);
+    await Promise.resolve();
+    active--;
+    const item = items.find(item => path.endsWith('/' + item.pr));
+    if (item.pr === 123) throw new Error('Offline');
+    return publicPull(item);
+  };
+  const { ecosystemOrganizations } = await fetchPublicGitHubProfile(settings, 'mock-token', now, api);
+  assert.equal(peak, 3);
+  assert.deepEqual(ecosystemOrganizations.map(item => item.pr), [482, 56, 789]);
 });

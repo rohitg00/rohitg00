@@ -20,9 +20,15 @@ Each backfilled day in the project history includes the `source` commit for its 
 
 If a board fails verification, its cached result retains its original date. The dashboard and text summary only show results checked on the snapshot's UTC date. Comparisons must also match the current GitHub star total.
 
+## Open-source work
+
+The two logo rows show examples from company repositories and open-source projects. Each item links to one public pull request in the expandable contribution list. The [configuration](./config/profile.json) pairs each example with a short description. The collector checks the public base repository, author, merge date and canonical pull request URL on every refresh. Examples that fail verification are omitted. The logos indicate contributions only.
+
+The tech stack uses [SVGL](https://svgl.app/) icons. The [bundled logos](./assets/logos/README.md) render offline in both themes.
+
 ## Activity and Builder Index
 
-Activity covers the trailing 365 days. When GitHub returns its limit of 100 repositories for an activity type, the collector splits that period into two non-overlapping intervals and sums only that type again. If any interval still reaches the limit after four levels of splitting, the refresh stops. Only rows marked `PUBLIC` count. The collector omits restricted totals, private repository names, titles and commit messages. Organization logos indicate a verified public merged pull request or a [configured affiliation](./config/profile.json).
+Activity covers the trailing 365 days. When GitHub returns its limit of 100 repositories for an activity type, the collector splits that period into two non-overlapping intervals and sums only that type again. If any interval still reaches the limit after four levels of splitting, the refresh stops. Only rows marked `PUBLIC` count. The collector omits restricted totals, private repository names, titles and commit messages.
 
 The [Builder Index](./scripts/lib/model.mjs) is a custom score out of 100 with no global rank. Each input scores `min(100, 100 × ln(1 + count) / ln(1 + cap))`. Components and the final weighted sum round to one decimal place.
 
