@@ -8,11 +8,11 @@
   },
   "metrics": {
     "ownedStars": 135212,
-    "ownedForks": 23821,
+    "ownedForks": 23822,
     "commits": 7558,
     "issues": 296,
     "reviews": 83,
-    "pullRequests": 2022,
+    "pullRequests": 2028,
     "windowDays": 365,
     "windowStart": "2025-12-13",
     "windowEnd": "2026-12-13"
@@ -36,14 +36,14 @@
         "position": 62,
         "stars": 134630,
         "source": "https://gitranks.com/by/stars/1",
-        "measuredAt": "2026-12-13T11:39:01.181Z",
+        "measuredAt": "2026-12-13T11:55:50.121Z",
         "status": "fresh"
       },
       "uk": {
         "position": 2,
         "stars": 134630,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
-        "measuredAt": "2026-12-13T11:39:01.181Z",
+        "measuredAt": "2026-12-13T11:55:50.121Z",
         "status": "fresh"
       },
       "comparisons": {
@@ -51,21 +51,21 @@
           "position": 1,
           "stars": 135212,
           "source": "https://gitranks.com/country/India/stars/1",
-          "measuredAt": "2026-12-13T11:39:01.181Z",
+          "measuredAt": "2026-12-13T11:55:50.121Z",
           "status": "fresh"
         },
         "usa": {
           "position": 18,
           "stars": 135212,
           "source": "https://gitranks.com/country/United%20States/stars/1",
-          "measuredAt": "2026-12-13T11:39:01.181Z",
+          "measuredAt": "2026-12-13T11:55:50.121Z",
           "status": "fresh"
         },
         "china": {
           "position": 8,
           "stars": 135212,
           "source": "https://gitranks.com/country/China/stars/1",
-          "measuredAt": "2026-12-13T11:39:01.181Z",
+          "measuredAt": "2026-12-13T11:55:50.121Z",
           "status": "fresh"
         }
       }
@@ -73,12 +73,13 @@
   },
   "topRepositories": [
     {
+      "id": 1185590488,
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 83140,
       "forks": 14974,
-      "updatedAt": "2026-12-13T11:38:01Z",
+      "updatedAt": "2026-12-13T11:55:42Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
@@ -174,12 +175,13 @@
       ]
     },
     {
+      "id": 1166408297,
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
       "stars": 30906,
       "forks": 2766,
-      "updatedAt": "2026-12-13T11:25:22Z",
+      "updatedAt": "2026-12-13T11:51:34Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
         {
@@ -220,6 +222,7 @@
       ]
     },
     {
+      "id": 1147470802,
       "name": "pro-workflow",
       "nameWithOwner": "rohitg00/pro-workflow",
       "url": "https://github.com/rohitg00/pro-workflow",
@@ -246,6 +249,7 @@
       ]
     },
     {
+      "id": 1150071903,
       "name": "awesome-claude-code-toolkit",
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
@@ -272,6 +276,7 @@
       ]
     },
     {
+      "id": 495772752,
       "name": "DevOps_Books",
       "nameWithOwner": "rohitg00/DevOps_Books",
       "url": "https://github.com/rohitg00/DevOps_Books",
@@ -310,13 +315,6 @@
       "repo": "chainguard-dev/dfc",
       "pr": 70,
       "url": "https://github.com/chainguard-dev/dfc/pull/70"
-    },
-    {
-      "kind": "company",
-      "label": "Cerbos",
-      "repo": "cerbos/cerbos",
-      "pr": 2109,
-      "url": "https://github.com/cerbos/cerbos/pull/2109"
     },
     {
       "kind": "company",
@@ -366,6 +364,13 @@
       "repo": "NousResearch/hermes-agent",
       "pr": 165199,
       "url": "https://github.com/NousResearch/hermes-agent/pull/165199"
+    }
+  ],
+  "communityRoles": [
+    {
+      "label": "Google",
+      "role": "Google Developer Expert",
+      "url": "https://rohitghumare.com/"
     }
   ],
   "techStack": [
@@ -422,6 +427,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "2bb42c8c9e3dd62ce53de889dc78fb6ad87530c7064cdb51b3b7390a089f6eb6",
-  "generatedAt": "2026-12-13T11:39:01.181Z"
+  "fingerprint": "8f16e8c2a974e663eca988cca9356e143c909262e97d7c2dc1cfe762571b92f6",
+  "generatedAt": "2026-12-13T11:55:50.121Z"
 }

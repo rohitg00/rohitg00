@@ -24,44 +24,45 @@ test('the four dashboard variants render the same current stats and all measured
     assert.ok(stripPalette(light) === stripPalette(dark));
     for (const color of Object.values(THEMES.dark)) assert.ok(dark.includes(color));
     assert.ok(light.includes(compact ? 'width="540"' : 'width="1120"'));
-    assert.ok(light.includes('fill="url(#halftone)"'));
-    assert.ok(light.includes('GITHUB WORLD RANKS') && light.includes('GITRANKS BY STARS'));
-    assert.ok(light.includes('BUILDER INDEX') && light.includes('Custom score'));
+    assert.ok(light.includes('Top projects') && light.includes('Public activity'));
+    assert.ok(light.includes('Star rankings') && light.includes('Worldwide'));
+    assert.doesNotMatch(withoutImages(light), /FIG[_ .-]?\d|builder index|custom score|country comparisons|No language data|net 30d/i);
     assert.ok(light.includes(number(snapshot.metrics.ownedStars)));
     for (const repo of data.projects) {
       assert.ok(light.includes(`aria-label="${repo.name}"`));
-      assert.ok(light.includes(`aria-label="${number(repo.stars)}"`));
+      assert.ok(light.includes(`>${number(repo.stars)}${compact ? ' stars' : ''}</text>`));
     }
-    assert.equal([...light.matchAll(/stroke-linejoin="round"/g)].length, charts.length);
-    assert.ok(!/SELECTED CONTRIBUTIONS|SUM OF MERGED PR DIFFS|<script|href="https?:/.test(light));
+    assert.equal([...light.matchAll(/class="star-trend"/g)].length, charts.length);
+    assert.doesNotMatch(withoutImages(light), /selected contributions|sum of merged pr diffs|<script|href="https?:/i);
     assert.ok(!/NaN|Infinity|undefined/.test(withoutImages(light)));
   }
 });
 
 test('the stack and both contribution groups render self-contained logos with accessible names', async () => {
   const config = await readJson('config/profile.json');
-  const sample = { ...data, ecosystemOrganizations: config.contributionHighlights };
+  const sample = { ...data, communityRoles: config.communityRoles, ecosystemOrganizations: config.contributionHighlights };
   for (const compact of [false, true]) {
     const icons = theme => {
       const svg = renderProfileSvg(sample, { compact, theme });
-      assert.ok(svg.includes('COMPANIES') && svg.includes('OSS PROJECTS'));
-      assert.ok(!svg.includes('class="caption"') && !svg.includes('>Motia<'));
+      assert.ok(svg.includes('Companies') && svg.includes('Open-source projects'));
+      assert.doesNotMatch(withoutImages(svg), /class="caption"|Motia|Cerbos/);
+      assert.ok(svg.includes('aria-label="Google"') && svg.includes('<title>Google Developer Expert</title>'));
       assert.ok(svg.includes('aria-label="iii"'));
       const sources = [...svg.matchAll(/<image aria-label="([^"]+)" href="([^"]+)"/g)];
-      assert.deepEqual(sources.map(m => m[1]), [...config.techStack, ...config.contributionHighlights.map(item => item.label)]);
+      assert.deepEqual(sources.map(m => m[1]), [...config.techStack, ...config.communityRoles.map(item => item.label), ...config.contributionHighlights.map(item => item.label)]);
       for (const [, name, uri] of sources) {
         assert.match(uri, /^data:image\/(svg\+xml|png);base64,/, name);
         if (!uri.includes('svg+xml')) continue;
         const vector = Buffer.from(uri.split(',')[1], 'base64').toString();
         assert.match(vector, /^<svg\b/);
-        assert.doesNotMatch(vector, /<script|<foreignObject|\bhref=|\bon\w+=/i);
+        assert.doesNotMatch(vector, /<script|<foreignObject|\bhref\s*=\s*(?!["']#)|\bon\w+=/i);
       }
       return Object.fromEntries(sources.map(([, label, uri]) => [label, uri]));
     };
     const light = icons('light');
     const dark = icons('dark');
     for (const name of ['Rust', 'GitHub', 'MCP']) assert.ok(light[name] !== dark[name]);
-    assert.ok(!renderProfileSvg({ ...data, ecosystemOrganizations: [] }, { compact }).includes('COMPANIES'));
+    assert.ok(!renderProfileSvg({ ...data, ecosystemOrganizations: [], communityRoles: [] }, { compact }).includes('Companies'));
   }
 });
 
@@ -83,6 +84,27 @@ test('missing ranks and missing baselines do not produce fake figures', () => {
   sample.ranking.gitRanks = { world: null, uk: null, comparisons: { india: null } };
   const svg = renderProfileSvg(dashboard(sample, [], []));
   assert.ok(svg.includes('Rohit &lt;A &amp; B&gt;'));
-  assert.ok(svg.includes('Rankings unavailable') && svg.includes('No 30-day baseline'));
-  assert.ok(!/NaN|undefined|stroke-linejoin="round"|<A & B>|indexed stars/.test(withoutImages(svg)));
+  assert.ok(svg.includes('GitRanks unavailable'));
+  assert.doesNotMatch(withoutImages(svg), /NaN|undefined|star-trend|<A & B>|indexed stars|Where my stars would rank|class="rank"|in 30 days/);
+});
+
+test('published positions and country comparisons stay distinct, including when one board fails', () => {
+  const example = {
+    ...data,
+    world: { position: 68, stars: 134000 },
+    uk: { position: 3, stars: 134000 },
+    benchmarks: [
+      { label: 'India', entry: { position: 1 } },
+      { label: 'China', entry: { position: 8 } },
+      { label: 'US', entry: { position: 18 } },
+    ],
+  };
+  for (const compact of [true, false]) {
+    const svg = withoutImages(renderProfileSvg(example, { compact }));
+    assert.match(svg, /class="rank"[^>]*>#68<.*class="rank"[^>]*>#3<.*GitRanks · 134,000 stars/s);
+    assert.match(svg, /Where my stars would rank.*>#1<.*>India<.*>#8<.*>China<.*>#18<.*>US</s);
+    const partial = renderProfileSvg({ ...example, uk: null, benchmarks: [{ label: 'US', entry: null }] }, { compact });
+    assert.match(partial, />#68</);
+    assert.doesNotMatch(partial, />#3<|>#18<|Where my stars would rank/);
+  }
 });

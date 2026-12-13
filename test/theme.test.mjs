@@ -11,11 +11,13 @@ function luminance(hex) {
 
 test('text, chart and growth indicators meet 4.5:1 contrast against each theme background', () => {
   for (const [name, theme] of Object.entries(THEMES)) {
-    const background = luminance(theme.paper);
-    for (const key of ['ink', 'blue', 'positive', 'negative']) {
-      const foreground = luminance(theme[key]);
-      const contrast = (Math.max(foreground, background) + .05) / (Math.min(foreground, background) + .05);
-      assert.ok(contrast >= 4.5, `${name} ${key}: ${contrast.toFixed(2)}:1`);
+    for (const surface of ['paper', 'tint']) {
+      const background = luminance(theme[surface]);
+      for (const key of ['ink', 'muted', 'blue', 'positive', 'negative']) {
+        const foreground = luminance(theme[key]);
+        const contrast = (Math.max(foreground, background) + .05) / (Math.min(foreground, background) + .05);
+        assert.ok(contrast >= 4.5, `${name} ${key} on ${surface}: ${contrast.toFixed(2)}:1`);
+      }
     }
   }
 });

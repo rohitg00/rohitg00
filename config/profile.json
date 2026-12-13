@@ -31,6 +31,13 @@
     "Kubernetes",
     "MCP"
   ],
+  "communityRoles": [
+    {
+      "label": "Google",
+      "role": "Google Developer Expert",
+      "url": "https://rohitghumare.com/"
+    }
+  ],
   "contributionHighlights": [
     {
       "kind": "company",
@@ -55,12 +62,6 @@
       "label": "Chainguard",
       "repo": "chainguard-dev/dfc",
       "pr": 70
-    },
-    {
-      "kind": "company",
-      "label": "Cerbos",
-      "repo": "cerbos/cerbos",
-      "pr": 2109
     },
     {
       "kind": "company",

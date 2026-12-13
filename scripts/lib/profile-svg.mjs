@@ -1,181 +1,178 @@
-import { radar, sparkline } from './charts.mjs';
+import { sparkline } from './charts.mjs';
+import { landscape } from './landscape.mjs';
 import { openSource, techStack } from './logos.mjs';
 import { projects } from './projects.mjs';
-import { date, display, escapeXml, impactField, line, number, rank, signed, text } from './svg.mjs';
+import { changeStyle, date, display, escapeXml, icon, line, number, rank, signed, text } from './svg.mjs';
 import { THEMES } from './theme.mjs';
 
-function cover({ profile, end, techStack: stack }, layout) {
-  const { left, right, compact, palette } = layout;
-  const body = [
-    text(left, 36, compact ? 'FIG_000 / BUILDER PROFILE' : 'FIG_000 / PUBLIC BUILDER PROFILE', 'section accent'),
-    text(right, 36, '@' + profile.login, 'small', 'end'),
-    line(left, 52, right, 52),
-    techStack(stack, layout),
-    display(left - 2, 132, (profile.name || profile.login).toUpperCase(), 102, palette.blue, compact ? 495 : 585),
-  ];
-  if (compact) {
-    body.push(
-      text(left, 178, 'Building AI agent infrastructure', 'serif'),
-      text(left, 219, 'and developer tools.', 'serif'),
-      impactField(17, 227, .69, palette),
-      text(left, 407, 'CNCF Ambassador · Docker Captain', 'small'),
-      text(left, 438, 'Google Developer Expert', 'small'),
-      text(left, 469, 'Platform Engineering Ambassador', 'small'),
-    );
-  } else {
-    body.push(
-      text(left, 188, 'Building AI agent infrastructure and developer tools.', 'serif'),
-      impactField(606, 67, .65, palette),
-      text(left, 232, 'CNCF Ambassador · Docker Captain · Google Developer Expert · Platform Engineering Ambassador', 'small'),
-      text(right - 140, 36, date(end) + ' UTC', 'small', 'end'),
-    );
-  }
-  return { body: body.join(''), height: compact ? 496 : 258 };
-}
-
-function rankings(data, { left, right, compact, palette }) {
-  const { profile, ranking, before, builderIndex } = data;
-  const { blue } = palette;
-  const output = [text(left, 39, 'FIG_003 / GITHUB WORLD RANKS', 'section'),
-    text(compact ? right : 645, 39, 'Estimates', 'small', 'end')];
-  const stats = [
-    ['FOLLOWERS', ranking.followerWorld.position, before?.followerRank, number(profile.followers) + ' followers'],
-    [compact ? 'TOP PROJECT' : 'TOP PROJECT BY STARS', ranking.topProjectWorld.position, before?.topProjectRank, number(ranking.topProjectWorld.measuredValue) + ' stars'],
-  ];
-  stats.forEach(([label, position, previous, value], i) => {
-    const x = i ? (compact ? 283 : 377) : left;
-    output.push(
-      text(x, 84, label, 'label'),
-      display(x - 5, compact ? 183 : 218, rank(position), compact ? 136 : 184, blue, compact ? 226 : 308),
-      text(x, compact ? 224 : 260, value, 'body'),
-    );
-    if (previous && position) {
-      const change = previous - position;
-      const direction = change > 0 ? 'Up' : 'Down';
-      const movement = change ? `${direction} ${Math.abs(change)} ${Math.abs(change) === 1 ? 'place' : 'places'} · 30d` : 'Unchanged · 30d';
-      output.push(text(x, compact ? 258 : 296, movement, change ? (change > 0 ? 'up' : 'down') : 'small'));
-    }
-  });
-  if (compact) {
-    output.push(line(left, 291, right, 291, true));
-  } else {
-    output.push(line(685, 24, 685, 300, true));
-  }
-  const x = compact ? left : 722;
-  output.push(
-    text(x, compact ? 332 : 39, 'FIG_004 / BUILDER INDEX', 'section'),
-    radar(builderIndex.values, compact ? 340 : 901, compact ? 454 : 157, compact ? 70 : 78, compact, palette),
-    display(x, compact ? 453 : 304, String(builderIndex.score), compact ? 76 : 69, blue, compact ? 129 : 140),
-    text(compact ? x : x + 136, compact ? 490 : 297, '/ 100', 'label'),
-    text(compact ? x : right, compact ? 531 : 297, 'Custom score', 'small', compact ? 'start' : 'end'),
-  );
-  return { body: output.join(''), height: compact ? 568 : 331 };
-}
-
-function leaderboards({ world, uk, benchmarks, metrics }, { left, right, compact, palette }) {
-  const output = [text(left, 36, 'FIG_005 / GITRANKS BY STARS', 'section')];
-  const comparisonX = compact ? left : 540;
-  const comparisonY = compact ? 214 : 36;
-  if (!compact) output.push(line(503, 22, 503, 160, true));
-  else output.push(line(left, 176, right, 176, true));
-  output.push(text(comparisonX, comparisonY, 'COUNTRY COMPARISONS', 'section'));
-  const published = [{ label: 'World', entry: world }, { label: 'UK', entry: uk }];
-  const board = (x, y, step, rows) => {
-    rows.forEach(({ label, entry }, i) => {
-      const start = x + step * i;
-      output.push(text(start, y + 37, label.toUpperCase(), 'label'));
-      output.push(display(start, y + 93, rank(entry?.position), 72, palette.blue, step - 16));
-    });
+function cover({ profile, techStack: stack }, layout) {
+  const { left, compact, palette, width } = layout;
+  const height = compact ? 349 : 270;
+  const [first, ...rest] = (profile.name || profile.login).split(' ');
+  const surname = rest.length ? ` <tspan class="surname">${escapeXml(rest.join(' '))}</tspan>` : '';
+  return {
+    height,
+    body: `<svg width="${width}" height="${height}" overflow="hidden">
+      <rect width="100%" height="100%" fill="${palette.tint}"/>
+      ${landscape(layout)}
+      <text x="${left - 3}" y="${compact ? 73 : 103}" class="name">${escapeXml(first)}${surname}<tspan fill="${palette.blue}">.</tspan></text>
+      ${text(left, compact ? 123 : 147, 'I build developer tools for AI agents.', 'intro')}
+      ${techStack(stack, layout)}
+    </svg>`,
   };
-  board(left, 36, compact ? 265 : 230, published);
-  board(comparisonX, comparisonY, compact ? 180 : 194, benchmarks);
-  const scores = published.filter(row => row.entry).map(row => row.entry.stars);
-  const indexed = [...new Set(scores)].map(number).join(' / ');
-  output.push(
-    text(left, 158, indexed ? indexed + ' indexed stars' : 'Rankings unavailable', 'small'),
-    text(comparisonX, comparisonY + 122, `Where ${number(metrics.ownedStars)} stars would place`, 'small'),
-  );
-  return { height: comparisonY + 149, body: output.join('') };
 }
 
-function growth(data, { left, right, compact, palette }) {
-  const { metrics, profile, trend } = data;
+function growth({ metrics, profile, trend, start, end }, { left, right, compact, palette }) {
   const { change, percent } = trend;
-  const chartX = compact ? left + 5 : 547;
-  const y = compact ? 260 : 59;
-  const bottom = y + 112;
-  const output = [
-    text(left, 38, 'FIG_001 / REPOSITORY GROWTH', 'section'),
-    display(left - 3, 135, number(metrics.ownedStars), 124, palette.blue, 351),
-    text(left + 370, 133, 'stars', 'serif'),
-    text(left, 187, `${profile.originalRepositoryCount} repositories · ${number(metrics.ownedForks)} forks`, 'body'),
-    text(left, 224, change === null ? 'No 30-day baseline' :
-      `${signed(change)} stars${percent === null ? '' : ' (' + percent + '%)'} in 30 days`, change > 0 ? 'up' : change < 0 ? 'down' : 'body'),
+  const label = `Stars across ${number(profile.originalRepositoryCount)} repositories`;
+  const body = [
+    icon(left, 31, 29, 'M12 2l3 6.5 7 1-5 5 1.2 7L12 18l-6.2 3.5L7 14.5l-5-5 7-1z', palette.blue),
+    text(left + 41, 55, label, 'label'),
+    text(left - 3, 143, number(metrics.ownedStars), 'total'),
   ];
-  if (change !== null) {
-    output.push(
-      line(chartX, bottom + 6, right, bottom + 6, true),
-      line(chartX, y + 56, right, y + 56, true),
-      line(chartX, y, right, y, true),
-      sparkline(trend, chartX, y, right - chartX - 6, 112, palette),
-      text(chartX, bottom + 42, `${date(data.start, false)} · ${number(trend.rows[0].stars)}`, 'small'),
-      text(right, bottom + 42, `${date(data.end, false)} · ${number(metrics.ownedStars)}`, 'small', 'end'),
-    );
-  }
-  return { height: compact && change !== null ? 442 : 253, body: output.join('') };
+  if (change === null) return { body: body.join(''), height: 190 };
+  const x = left + (compact ? 281 : 316);
+  body.push(
+    text(x, 112, signed(change) + (percent === null ? '' : ` (${percent}%)`), 'delta ' + changeStyle(change)),
+    text(x, 142, 'in 30 days', 'small muted'),
+    sparkline(trend, left + 3, 178, right - left - 16, 119, palette, true),
+    text(left, 339, `${date(start, false)} · ${number(trend.rows[0].stars)}`, 'small muted'),
+    text(right, 339, `${date(end, false)} · ${number(metrics.ownedStars)}`, 'small muted', 'end'),
+  );
+  return { body: body.join(''), height: 393 };
 }
 
-function activityTotals({ metrics }, { left, compact, palette }) {
-  const output = [text(left, 38, `PUBLIC ACTIVITY / ${metrics.windowDays} DAYS`, 'section')];
-  const activity = [['Commits', metrics.commits], [compact ? 'PRs' : 'Pull requests', metrics.pullRequests], ['Issues', metrics.issues], ['Reviews', metrics.reviews]];
-  activity.forEach(([label, count], i) => {
-    const x = left + i * (compact ? 130 : 273);
-    output.push(display(x, 93, number(count), compact ? 49 : 57, palette.ink, compact ? 119 : 206));
-    output.push(text(x, 125, label, 'small'));
+const symbols = {
+  Followers: 'M9 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21v-1q0-5 7-5t7 5v1M16 4a4 4 0 0 1 0 8M18 15q4 1 4 6',
+  Forks: 'M5 8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM19 8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM5 8v1q0 3 3 3h8q3 0 3-3V8M12 12v5m0 5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z',
+  Commits: 'M7 12H2m20 0h-5M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z',
+  'Pull requests': 'M5 8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM5 8v8a2.5 2.5 0 1 0 .01 0M19 16a2.5 2.5 0 1 0 .01 0M19 16V9q0-3-3-3h-5m3-3-3 3 3 3',
+  Issues: 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 10.8a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 1 0 0-2.4',
+  Reviews: 'M5 3h14q2 0 2 2v10q0 2-2 2H9l-6 5V5q0-2 2-2zM8 10l3 3 5-6',
+};
+
+function overview({ world, uk, benchmarks, metrics, profile }, { left, right, compact, palette }) {
+  const comparisons = benchmarks.filter(({ entry }) => entry);
+  const extra = comparisons.length ? 146 : 0;
+  const height = compact ? 572 + extra : 806;
+  const x = left + 29;
+  const end = right - 29;
+  const middle = (left + right) / 2;
+  const body = [
+    `<rect x="${left}" width="${right - left}" height="${height}" rx="22" fill="${palette.tint}"/>`,
+    text(x, 49, 'Star rankings', 'subheading'),
+  ];
+  const ranks = [['Worldwide', world], [compact ? 'United Kingdom' : 'UK', uk]];
+  ranks.forEach(([label, entry], i) => {
+    const start = i ? middle + 23 : x;
+    body.push(entry ? text(start - 3, 126, rank(entry.position), 'rank') : text(start, 122, 'Unavailable', 'small muted'),
+      text(start, 166, label, 'small'));
   });
-  return { height: 154, body: output.join('') };
+  const indexed = [...new Set([world?.stars, uk?.stars].filter(Number.isInteger))];
+  const source = indexed.length === 1 ? `GitRanks · ${number(indexed[0])} stars` : 'Ranked by GitRanks';
+  body.push(
+    text(x, 198, indexed.length ? source : 'GitRanks unavailable', 'small muted'),
+    line(x, 227, end, 227),
+  );
+  if (comparisons.length) {
+    body.push(text(x, 267, 'Where my stars would rank', 'small'));
+    comparisons.forEach(({ label, entry }, i) => {
+      const center = x + (i + .5) * (end - x) / comparisons.length;
+      body.push(text(center, 315, rank(entry.position), 'comparison', 'middle'),
+        text(center, 345, label, 'small muted', 'middle'));
+    });
+    body.push(line(x, 373, end, 373));
+  }
+  function row(label, value, y) {
+    return icon(x, y - 20, 25, symbols[label], palette.muted)
+      + text(x + 39, y, label, 'small')
+      + text(end, y, number(value), 'value', 'end');
+  }
+  const counts = [['Followers', profile.followers], ['Forks', metrics.ownedForks]];
+  const activity = [['Commits', metrics.commits], ['Pull requests', metrics.pullRequests], ['Issues', metrics.issues], ['Reviews', metrics.reviews]];
+  if (compact) {
+    [...counts, ...activity].forEach(([label, value], i) => {
+      const column = i % 2 ? middle + 23 : x;
+      const y = [272, 420, 508][Math.floor(i / 2)] + extra;
+      body.push(text(column, y, label, 'small muted'), text(column, y + 33, number(value), 'value'));
+    });
+    body.push(line(x, 330 + extra, end, 330 + extra), text(x, 376 + extra, 'Public activity', 'subheading'),
+      text(end, 376 + extra, `${metrics.windowDays} days`, 'small muted', 'end'));
+  } else {
+    const step = comparisons.length ? 46 : 63;
+    const divider = comparisons.length ? 497 : 422;
+    counts.forEach(([label, value], i) => body.push(row(label, value, divider - 40 - (1 - i) * step)));
+    body.push(line(x, divider, end, divider), text(x, divider + 49, 'Public activity', 'subheading'),
+      text(x, divider + 81, `Past ${metrics.windowDays} days`, 'small muted'));
+    activity.forEach(([label, value], i) => body.push(row(label, value, height - 45 - (3 - i) * step)));
+  }
+  return { body: body.join(''), height };
+}
+
+function content(data, layout) {
+  const { compact, left, right } = layout;
+  const main = { ...layout, right: compact ? right : 710 };
+  const chart = growth(data, main);
+  const list = projects(data, main);
+  const stats = overview(data, { ...layout, left: compact ? left : 756 });
+  const statsY = compact ? chart.height + list.height + 25 : 33;
+  return {
+    height: Math.max(chart.height + list.height, statsY + stats.height) + 38,
+    body: chart.body
+      + `<g transform="translate(0 ${chart.height})">${list.body}</g>`
+      + `<g transform="translate(0 ${statsY})">${stats.body}</g>`,
+  };
 }
 
 export function renderProfileSvg(data, { compact = false, theme = 'light' } = {}) {
   const palette = THEMES[theme];
-  const { blue, ink, paper, positive, negative } = palette;
+  const { blue, ink, paper, muted, positive, negative } = palette;
   const width = compact ? 540 : 1120;
-  const left = compact ? 24 : 36;
+  const left = compact ? 24 : 44;
   const right = width - left;
-  const layout = { left, right, compact, palette, theme };
+  const layout = { width, left, right, compact, palette, theme };
   let y = 0;
-  const blocks = [cover, growth, openSource, rankings, leaderboards, projects, activityTotals].map(render => {
+  const blocks = [cover, content, openSource].map(render => {
     const { height, body } = render(data, layout);
     if (!height) return '';
-    const block = `<g transform="translate(0 ${y})">${body}${line(left, height, right, height)}</g>`;
+    const block = `<g transform="translate(0 ${y})">${body}</g>`;
     y += height;
     return block;
   });
-  const height = y + 62;
+  const height = y + 69;
   const name = escapeXml(data.profile.name || data.profile.login);
+  const roles = (data.communityRoles ?? []).map(item => escapeXml(item.role)).join(', ');
   return `<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" color="${ink}">
-  <title id="title">${name} | Public builder profile</title>
-  <desc id="description">${number(data.metrics.ownedStars)} stars across ${data.profile.originalRepositoryCount} original public repositories. Open-source work, GitHub ranks, activity and 30-day project growth on ${data.end}.</desc>
+  <title id="title">${name} on GitHub</title>
+  <desc id="description">${roles ? roles + '. ' : ''}${number(data.metrics.ownedStars)} stars across ${data.profile.originalRepositoryCount} original public repositories. Project growth, star rankings, public activity and open-source contributions on ${data.end}.</desc>
   <defs>
-    <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="${blue}" opacity=".19"/></pattern>
-    <pattern id="halftone" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="${blue}"/></pattern>
+    <linearGradient id="wash" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="${blue}" stop-opacity=".22"/>
+      <stop offset="1" stop-color="${blue}" stop-opacity=".015"/>
+    </linearGradient>
     <style>
-      text {fill:${ink}; font: ${compact ? 23 : 20}px Menlo, 'Liberation Mono', monospace}
-      .section, .label {font-size:${compact ? 20 : 17}px; font-weight:bold; letter-spacing:.45px}
-      .small, .up, .down {font-size:${compact ? 20 : 17}px}
-      .brand {font: bold ${compact ? 23 : 21}px 'Helvetica Neue', Arial, sans-serif}
-      .axis {font-size:${compact ? 16 : 14}px}
-      .serif {font: ${compact ? 33 : 29}px Georgia, 'Liberation Serif', serif}
-      .accent {fill:${blue}}
+      text {fill:${ink};font:400 ${compact ? 24 : 21}px 'Helvetica Neue',Arial,sans-serif;font-variant-numeric:tabular-nums}
+      .name {font-weight:700;font-size:${compact ? 60 : 74}px;letter-spacing:-3px}
+      .surname {font-family:Georgia,'Liberation Serif',serif;font-style:italic;font-weight:400;letter-spacing:-2px}
+      .rank {fill:${blue};font-size:68px;font-weight:700;letter-spacing:-3px}
+      .comparison {font-weight:600;font-size:36px;letter-spacing:-1px}
+      .intro {font-size:${compact ? 26 : 28}px;letter-spacing:-.6px}
+      .total {font-size:${compact ? 72 : 80}px;letter-spacing:-3px;font-weight:700}
+      .heading {font-size:${compact ? 34 : 32}px;font-weight:700;letter-spacing:-1px}
+      .subheading {font-size:${compact ? 29 : 26}px;font-weight:700;letter-spacing:-.6px}
+      .label {font-weight:500;font-size:${compact ? 25 : 23}px;letter-spacing:-.3px}
+      .brand {font-size:${compact ? 22 : 20}px;letter-spacing:-.4px}
+      .small {font-size:${compact ? 22 : 19}px}
+      .project {font-size:${compact ? 25 : 22}px;letter-spacing:-.45px;font-weight:500}
+      .delta, .value {font-size:${compact ? 25 : 23}px;letter-spacing:-.5px;font-weight:600}
+      .muted {fill:${muted}}
       .up {fill:${positive}}
       .down {fill:${negative}}
     </style>
   </defs>
   <rect width="100%" height="100%" fill="${paper}"/>
-  <rect width="100%" height="100%" fill="url(#grid)"/>
   ${blocks.join('\n  ')}
-  ${text(left, y + 39, 'PUBLIC GITHUB DATA', 'small')}
-  ${text(right, y + 39, date(data.end) + ' UTC', 'small', 'end')}
-  <path d="M0 ${height - 3}H${width}" stroke="${blue}" stroke-width="6"/>
+  ${display(left, y + 46, '@' + data.profile.login, compact ? 35 : 32, blue, 190)}
+  ${text(right, y + 43, date(data.end), 'small muted', 'end')}
 </svg>`;
 }

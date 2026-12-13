@@ -150,12 +150,13 @@ test('profile exposes only owned public originals, public aggregates and selecte
         source: 'GitHub Search', method: 'repositories with more stars plus one',
       },
     },
-    topRepositories: [['Alpha', 13], ['zebra', 10]].map(([name, stars]) => ({
-      name, nameWithOwner: `rohitg00/${name}`, url: `https://github.com/rohitg00/${name}`,
+    topRepositories: [[9, 'Alpha', 13], [1, 'zebra', 10]].map(([id, name, stars]) => ({
+      id, name, nameWithOwner: `rohitg00/${name}`, url: `https://github.com/rohitg00/${name}`,
       stars, forks: 5, updatedAt: '2026-12-11T00:00:00Z', createdAt: '2025-01-01T00:00:00Z',
       languages: [],
     })),
     ecosystemOrganizations: [],
+    communityRoles: [],
     techStack: ['Rust'],
   });
 });

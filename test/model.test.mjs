@@ -14,7 +14,7 @@ const data = {
     topProjectWorld: { position: 120 },
     gitRanks: { world, uk: null, comparisons: { india: null } },
   },
-  topRepositories: [{ name: 'example', stars: 23, forks: 4 }],
+  topRepositories: [{ id: 7, name: 'example', createdAt: '2025-04-01T12:34:56Z', stars: 23, forks: 4 }],
 };
 const snapshot = finalizeSnapshot(data, null, now);
 
@@ -55,7 +55,7 @@ test('each history keeps the newest observation per UTC day without modifying ea
   const previous = Array.from({ length: 365 }, (_, index) => ({
     date: new Date(now.getTime() - (365 - index) * 86_400_000).toISOString().slice(0, 10),
     ownedStars: index,
-    stars: { example: index },
+    projects: [{ id: 7, name: 'example', stars: index }],
   }));
   const older = { ...snapshot, generatedAt: '2026-01-13T00:00:00Z' };
   assert.throws(() => updateHistory(previous, older), /predates/);
@@ -78,17 +78,17 @@ test('each history keeps the newest observation per UTC day without modifying ea
   assert.equal(history.at(-1).gitRanksCreatorRank, 20);
   const nextProjects = updateProjectHistory(projects, later);
   assert.equal(nextProjects.length, projects.length);
-  assert.deepEqual(nextProjects.at(-1), { date: '2026-01-15', stars: { example: 24 } });
-  assert.equal(projects.at(-1).stars.example, 23);
+  assert.deepEqual(nextProjects.at(-1), { date: '2026-01-15', projects: [{ id: 7, name: 'example', stars: 24 }] });
+  assert.equal(projects.at(-1).projects[0].stars, 23);
 });
 
 test('the 30-day interval crosses New Year and uses the snapshot once as the last observation', () => {
   const history = [
-    { date: '2025-12-15', ownedStars: 85000, stars: { example: 5 } },
-    { date: '2025-12-16', ownedStars: 90000, stars: { example: 20 } },
-    { date: '2026-01-01', ownedStars: 93000, stars: { other: 100 } },
-    { date: '2026-01-15', ownedStars: 94000, stars: { example: 22 } },
-    { date: '2026-01-16', ownedStars: 96000, stars: { example: 25 } },
+    { date: '2025-12-15', ownedStars: 85000, projects: [{ id: 7, stars: 5 }] },
+    { date: '2025-12-16', ownedStars: 90000, projects: [{ id: 7, stars: 20 }] },
+    { date: '2026-01-01', ownedStars: 93000, projects: [{ id: 8, stars: 100 }] },
+    { date: '2026-01-15', ownedStars: 94000, projects: [{ id: 7, stars: 22 }] },
+    { date: '2026-01-16', ownedStars: 96000, projects: [{ id: 7, stars: 25 }] },
   ];
   const result = dashboard(snapshot, history, history);
   assert.equal(result.start, '2025-12-16');
@@ -102,24 +102,39 @@ test('the 30-day interval crosses New Year and uses the snapshot once as the las
   });
 });
 
+test('project growth follows IDs through renames and never combines repositories by name alone', () => {
+  const { name, createdAt } = snapshot.topRepositories[0];
+  const trend = project => dashboard(snapshot, [], [
+    { date: '2025-12-16', projects: [{ ...project, stars: 20 }] },
+  ]).projects[0].trend;
+  assert.equal(trend({ id: 7, name: 'old-name' }).change, 3);
+  assert.equal(trend({ name, createdAt }).change, 3);
+  for (const invalid of [
+    { id: 8, name, createdAt },
+    { name },
+    { name, createdAt: '2025-04-01T12:34:57Z' },
+    { name: 'other', createdAt },
+  ]) assert.equal(trend(invalid).change, null);
+});
+
 test('missing exact baselines stay unknown, zero and negative growth remain measurable', () => {
   const start = '2024-02-29';
   const end = '2024-03-30';
   const history = [
-    { date: start, stars: { empty: 0, shrinking: 10, unchanged: 8 } },
-    { date: '2024-03-01', ownedStars: 400, stars: { new: 2 } },
+    { date: start, projects: [{ id: 1, stars: 0 }, { id: 2, stars: 10 }, { id: 3, stars: 8 }] },
+    { date: '2024-03-01', ownedStars: 400, projects: [{ id: 4, stars: 2 }] },
   ];
-  const trend = name => starTrend(history, start, end, 8, name);
-  for (const name of ['new', 'absent', undefined]) {
-    assert.equal(trend(name).change, null);
-    assert.equal(trend(name).percent, null);
+  const trend = repo => starTrend(history, start, end, 8, repo);
+  for (const repo of [{ id: 4 }, { id: 5 }, undefined]) {
+    assert.equal(trend(repo).change, null);
+    assert.equal(trend(repo).percent, null);
   }
-  assert.equal(trend('empty').change, 8);
-  assert.equal(trend('empty').percent, null);
-  assert.equal(trend('shrinking').change, -2);
-  assert.equal(trend('shrinking').percent, '-20.0');
-  assert.equal(trend('unchanged').change, 0);
-  assert.equal(trend('unchanged').percent, '0.0');
+  assert.equal(trend({ id: 1 }).change, 8);
+  assert.equal(trend({ id: 1 }).percent, null);
+  assert.equal(trend({ id: 2 }).change, -2);
+  assert.equal(trend({ id: 2 }).percent, '-20.0');
+  assert.equal(trend({ id: 3 }).change, 0);
+  assert.equal(trend({ id: 3 }).percent, '0.0');
 });
 
 test('only same-day ranks and comparisons with the matching GitHub star total are visible', () => {

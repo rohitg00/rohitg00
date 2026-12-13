@@ -23,12 +23,15 @@ const snapshot = {
     },
   },
   topRepositories: [
-    { name: 'alpha', url: 'https://github.com/example/alpha', stars: 1200, forks: 30 },
-    { name: 'beta', url: 'https://github.com/example/beta', stars: 450, forks: 25 },
-    { name: 'gamma', url: 'https://github.com/example/gamma', stars: 350, forks: 180 },
+    { id: 1, name: 'alpha', url: 'https://github.com/example/alpha', stars: 1200, forks: 30 },
+    { id: 2, name: 'beta', url: 'https://github.com/example/beta', stars: 450, forks: 25 },
+    { id: 3, name: 'gamma', url: 'https://github.com/example/gamma', stars: 350, forks: 180 },
   ],
 };
-const data = dashboard(snapshot, [], [{ date: '2026-11-13', stars: { alpha: 1100, beta: 452 } }]);
+const data = dashboard(snapshot, [], [{
+  date: '2026-11-13',
+  projects: [{ id: 1, name: 'alpha', stars: 1100 }, { id: 2, name: 'beta', stars: 452 }],
+}]);
 
 test('regeneration preserves the themed banners and everything outside the summary markers', () => {
   const template = 'Before\n' + source + 'After\n';
@@ -54,7 +57,8 @@ test('the expandable summary distinguishes indexed stars from GitHub totals and 
   assert.ok(result.includes('13 Nov 2026 to 13 Dec 2026'));
   assert.ok(result.includes('[alpha](https://github.com/example/alpha) · 1,200 stars (+100)'));
   assert.ok(result.includes('[beta](https://github.com/example/beta) · 450 stars (-2)'));
-  assert.ok(result.includes('[gamma](https://github.com/example/gamma) · 350 stars (no baseline)'));
+  assert.ok(result.includes('[gamma](https://github.com/example/gamma) · 350 stars'));
+  assert.doesNotMatch(result, /no baseline|FIG_\d+|builder index/i);
   assert.match(result, /86 commits, 12 pull requests, 2 issues and 4 reviews/);
 });
 
@@ -72,6 +76,7 @@ test('links to the verified examples by group and gives the stack a text equival
   const sample = {
     ...data,
     techStack: ['Python', 'TypeScript', 'Rust'],
+    communityRoles: [{ label: 'Google', role: 'Google Developer Expert', url: 'https://example.org/profile' }],
     ecosystemOrganizations: [
       { kind: 'company', label: 'Example', url: 'https://github.com/example/cli/pull/19', summary: 'Added a command.' },
       { kind: 'project', label: 'Library', url: 'https://github.com/library/sdk/pull/27', summary: 'Fixed the docs.' },
@@ -81,8 +86,9 @@ test('links to the verified examples by group and gives the stack a text equival
   assert.ok(rendered.includes('I work with Python, TypeScript and Rust.'));
   assert.ok(rendered.includes('**Company repositories** · [Example](https://github.com/example/cli/pull/19)'));
   assert.ok(rendered.includes('**Open-source projects** · [Library](https://github.com/library/sdk/pull/27)'));
-  assert.doesNotMatch(rendered, /Added a command|Fixed the docs|What I contributed/);
-  assert.doesNotMatch(renderReadme(rendered, data), /example\/cli|library\/sdk|What I contributed/);
+  assert.ok(rendered.includes('**Community** · [Google Developer Expert](https://example.org/profile)'));
+  assert.doesNotMatch(rendered, /Added a command|Fixed the docs|What I contributed|Company repositories.*Google/);
+  assert.doesNotMatch(renderReadme(rendered, data), /example\/cli|library\/sdk|What I contributed|Google Developer Expert/);
 });
 
 test('missing, duplicated and reversed dashboard markers abort regeneration', () => {

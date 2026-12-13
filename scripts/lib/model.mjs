@@ -134,6 +134,6 @@ export function updateHistory(history, snapshot) {
 
 export function updateProjectHistory(history, snapshot) {
   const date = snapshot.generatedAt.slice(0, 10);
-  const stars = Object.fromEntries(snapshot.topRepositories.map(repo => [repo.name, repo.stars]));
-  return addDay(history, { date, stars }, 91);
+  const projects = snapshot.topRepositories.map(({ id, name, stars }) => ({ id, name, stars }));
+  return addDay(history, { date, projects }, 91);
 }

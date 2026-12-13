@@ -1,68 +1,44 @@
 import { sparkline } from './charts.mjs';
-import { date, display, escapeXml, line, number, signed, text } from './svg.mjs';
+import { changeStyle, display, escapeXml, icon, line, number, signed, text } from './svg.mjs';
 
-function changeColor(change, palette) {
-  if (change > 0) return palette.positive;
-  if (change < 0) return palette.negative;
-  return palette.ink;
-}
+const book = 'M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15';
+const names = new Map([
+  ['ai-engineering-from-scratch', ['AI Engineering from Scratch', book]],
+  ['agentmemory', ['AgentMemory', 'M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5']],
+  ['pro-workflow', ['Pro Workflow', 'M4 3h16q2 0 2 2v14q0 2-2 2H4q-2 0-2-2V5q0-2 2-2zM6 8l4 4-4 4M13 16h5']],
+  ['awesome-claude-code-toolkit', ['Claude Code Toolkit', 'M3 7h18v14H3zM8 7V4q0-1 1-1h6q1 0 1 1v3M3 13h18M8 11v4m8-4v4']],
+  ['DevOps_Books', ['DevOps Books', 'M3 4h5v16H3zM8 6h5v14H8zM13 5l4-1 5 15-4 1z']],
+]);
 
-function languages(repo, x, y, width) {
-  if (!repo.languages.length) return text(x, y + 20, 'No language data', 'small');
-  const top = repo.languages.slice(0, 2);
-  let offset = 0;
-  const bars = top.map(lang => {
-    const start = x + offset;
-    const size = width * lang.percentage / 100;
-    offset += size;
-    return `<rect x="${start}" y="${y}" width="${size}" height="8" fill="${escapeXml(lang.color)}"/>`;
-  });
-  const legend = top.map((lang, i) => {
-    const left = x + i * width / 2;
-    const share = ` ${lang.percentage}%`;
-    const room = 18 - share.length;
-    const name = lang.name.length > room ? lang.name.slice(0, room - 1) + '…' : lang.name;
-    const label = name + share;
-    return `<circle cx="${left + 5}" cy="${y + 30}" r="5" fill="${escapeXml(lang.color)}"/>`
-      + text(left + 17, y + 36, label, 'small');
-  });
-  return `<rect x="${x}" y="${y}" width="${width}" height="8" fill="currentColor" opacity=".26"/>`
-    + bars.join('') + legend.join('');
-}
-
-export function projects(data, layout) {
-  const { compact, left, right, palette } = layout;
-  const { ink } = palette;
-  const step = compact ? 223 : 129;
-  const top = compact ? 96 : 84;
-  const cells = compact ? [left, 158, 296] : [498, 626, 754];
-  const labels = ['STARS', 'FORKS', 'NET 30D'];
-  const output = [
-    text(left, 36, 'FIG_006 / TOP REPOSITORIES', 'section'),
-    text(compact ? left : right, compact ? 69 : 36, `Star growth · ${date(data.start, false)} to ${date(data.end, false)}`, 'small', compact ? 'start' : 'end'),
+export function projects({ projects }, { compact, left, right, palette }) {
+  const cells = [
+    text(left, 36, 'Top projects', 'heading'),
+    text(right, 36, compact ? 'Past 30 days' : '30 days', 'small muted', 'end'),
   ];
-  if (!compact) {
-    output.push(text(left, 75, 'PROJECT / TOP LANGUAGES BY SIZE', 'small'));
-    labels.forEach((label, i) => output.push(text(cells[i], 75, label, 'small')));
-    output.push(text(902, 75, '30-DAY TREND', 'small'));
-  }
-  data.projects.forEach((repo, index) => {
-    const y = top + index * step;
-    const { trend } = repo;
-    const values = [number(repo.stars), number(repo.forks), trend.change === null ? 'N/A' : signed(trend.change)];
-    output.push(line(left, y, right, y, true));
-    output.push(display(left, y + 39, repo.name, compact ? 41 : 36, ink, compact ? 490 : 429));
-    output.push(languages(repo, left, y + (compact ? 162 : 64), compact ? 490 : 424));
-    values.forEach((value, i) => {
-      if (compact) output.push(text(cells[i], y + 78, labels[i], 'small'));
-      const color = i === 2 ? changeColor(trend.change, palette) : ink;
-      output.push(display(cells[i], y + (compact ? 119 : 66), value, compact ? 44 : 43, color, compact ? 117 : 115));
-    });
-    if (trend.percent !== null) {
-      const percent = (trend.change > 0 ? '+' : '') + trend.percent + '%';
-      output.push(text(cells[2], y + (compact ? 148 : 99), percent, 'small'));
+  if (!compact) cells.push(text(right - 116, 36, 'Stars', 'small muted', 'end'));
+  const step = compact ? 104 : 78;
+  projects.forEach(({ name, stars, trend }, i) => {
+    const [title, symbol = book] = names.get(name) ?? [];
+    const shortName = name.length > 26 ? name.slice(0, 23) + '...' : name;
+    const y = 58 + i * step;
+    const x = left + (compact ? 48 : 44);
+    const change = trend.change === null ? '' : signed(trend.change);
+    const color = changeStyle(trend.change);
+    cells.push(line(left, y, right, y),
+      `<g aria-label="${escapeXml(name)}">`,
+      icon(left, y + (compact ? 19 : 25), compact ? 31 : 28, symbol, palette.blue),
+      title ? text(x, y + (compact ? 44 : 47), title, 'project')
+        : display(x, y + 46, shortName, compact ? 35 : 30, palette.ink, compact ? 435 : 288));
+    if (compact) {
+      cells.push(text(x, y + 80, number(stars) + ' stars', 'small muted'),
+        text(x + 167, y + 80, change, 'delta ' + color),
+        sparkline(trend, right - 99, y + 60, 96, 23, palette));
+    } else {
+      cells.push(sparkline(trend, right - 313, y + 25, 89, 28, palette),
+        text(right - 116, y + 47, number(stars), 'value', 'end'),
+        text(right, y + 47, change, 'value ' + color, 'end'));
     }
-    output.push(sparkline(trend, compact ? 410 : 902, y + (compact ? 84 : 34), compact ? 99 : 174, compact ? 48 : 56, palette));
+    cells.push('</g>');
   });
-  return { height: top + step * data.projects.length, body: output.join('') };
+  return { height: 58 + projects.length * step, body: cells.join('') };
 }

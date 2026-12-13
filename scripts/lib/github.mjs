@@ -126,6 +126,7 @@ async function fetchRepositories(username, token, api) {
         throw new Error('Incomplete public repository metadata.');
       }
       repositories.set(repo.id, {
+        id: repo.id,
         name: repo.name,
         nameWithOwner: repo.full_name,
         url: repo.html_url,
@@ -252,6 +253,7 @@ export async function fetchPublicGitHubProfile(config, token, now = new Date(), 
     },
     topRepositories,
     ecosystemOrganizations,
+    communityRoles: config.communityRoles ?? [],
     techStack: config.techStack,
   };
 }

@@ -12,7 +12,7 @@ const files = {
   Microsoft: 'microsoft.svg',
   Docker: 'docker.svg',
   Chainguard: 'chainguard.png',
-  Cerbos: 'cerbos.png',
+  Google: 'google.svg',
   iii: 'iii.png',
   CNCF: 'cncf.png',
   OWASP: 'owasp.png',
@@ -35,52 +35,50 @@ function logoSource(label, theme) {
   return sources.get(file);
 }
 
-function logo(label, theme, x, y, size) {
+function logo(label, theme, x, y, size, title = label) {
   const source = logoSource(label, theme);
   const name = escapeXml(label);
   const needsBacking = source.startsWith('data:image/png') || label === 'agentgateway';
   const inset = needsBacking ? 3 : 0;
   const frame = !inset ? '' : `<rect x="${x - size / 2}" y="${y}" width="${size}" height="${size}" fill="#ffffff" rx="5"/>`;
-  return frame + `<image aria-label="${name}" href="${escapeXml(source)}" x="${x - size / 2 + inset}" y="${y + inset}" width="${size - inset * 2}" height="${size - inset * 2}"><title>${name}</title></image>`;
+  return frame + `<image aria-label="${name}" href="${escapeXml(source)}" x="${x - size / 2 + inset}" y="${y + inset}" width="${size - inset * 2}" height="${size - inset * 2}"><title>${escapeXml(title)}</title></image>`;
 }
 
-export function techStack(stack, { compact, theme }) {
-  const size = compact ? 51 : 43;
-  const step = Math.min(compact ? 88 : 68, (compact ? 440 : 328) / stack.length);
-  const center = compact ? 270 : 920;
-  const marks = stack.map((label, index) => {
-    const x = center + (index - (stack.length - 1) / 2) * step;
-    return logo(label, theme, x, compact ? 316 : 157, size);
-  });
+export function techStack(stack, { compact, theme, left }) {
+  const size = compact ? 40 : 38;
+  const marks = stack.map((label, i) =>
+    logo(label, theme, left + size / 2 + i * (size + 24), compact ? 159 : 184, size));
   return `<g aria-label="Tech stack">${marks.join('')}</g>`;
 }
 
-export function openSource({ ecosystemOrganizations }, { compact, left, right, theme }) {
-  if (!ecosystemOrganizations.length) return { body: '', height: 0 };
-  const blocks = [
-    text(left, 37, 'FIG_002 / OPEN SOURCE', 'section'),
-    text(right, 37, compact ? 'Merged PRs' : 'Merged pull requests', 'small', 'end'),
-  ];
-  const columns = compact ? 3 : 6;
-  const rowHeight = compact ? 121 : 112;
-  let y = 79;
-  for (const [kind, group] of [['company', 'COMPANIES'], ['project', 'OSS PROJECTS']]) {
-    const entries = ecosystemOrganizations.filter(item => item.kind === kind);
-    if (!entries.length) continue;
-    blocks.push(text(left, y, group, 'label accent'), line(left + (compact ? 171 : 145), y - 6, right, y - 6, true));
-    y += 19;
-    for (let start = 0; start < entries.length; start += columns) {
-      const row = entries.slice(start, start + columns);
-      row.forEach(({ label }, i) => {
-        const center = left + (i + .5) * (right - left) / row.length;
-        blocks.push(
-          logo(label, theme, center, y, compact ? 57 : 55),
-          text(center, y + 86, label, 'brand', 'middle'),
-        );
-      });
-      y += rowHeight;
-    }
-    y += 14;
+export function openSource({ ecosystemOrganizations, communityRoles = [] }, { compact, left, right, theme }) {
+  const companies = ecosystemOrganizations.filter(item => item.kind === 'company');
+  const groups = [
+    { name: communityRoles.length ? 'Companies & programs' : 'Companies', entries: [...communityRoles, ...companies] },
+    { name: 'Open-source projects', entries: ecosystemOrganizations.filter(item => item.kind === 'project') },
+  ].filter(group => group.entries.length);
+  if (!groups.length) return { body: '', height: 0 };
+
+  const parts = [line(left, 0, right, 0), text(left, 61, communityRoles.length ? 'Contributions & community' : 'Contributions', 'heading')];
+  const step = compact ? 110 : 99;
+  const gap = 52;
+  const width = compact ? right - left : (right - left - gap) / 2;
+  let bottom = 0;
+  groups.forEach(({ name, entries }, i) => {
+    const x = compact ? left : left + i * (width + gap);
+    const y = compact && i ? bottom + 27 : 110;
+    parts.push(text(x, y, name, 'label muted'));
+    entries.forEach(({ label, role }, j) => {
+      const center = x + (j % 3 + .5) * width / 3;
+      const top = y + 25 + Math.floor(j / 3) * step;
+      parts.push(logo(label, theme, center, top, compact ? 54 : 50, role),
+        text(center, top + (compact ? 81 : 76), label, 'brand', 'middle'));
+    });
+    bottom = Math.max(bottom, y + 25 + Math.ceil(entries.length / 3) * step);
+  });
+  if (!compact && groups.length === 2) {
+    const center = (left + right) / 2;
+    parts.push(line(center, 94, center, bottom - 20));
   }
-  return { body: blocks.join(''), height: y - 10 };
+  return { body: parts.join(''), height: bottom };
 }

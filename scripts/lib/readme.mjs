@@ -19,40 +19,48 @@ export function renderReadme(markdown, data) {
   if (before < 0 || after < before || before !== markdown.lastIndexOf(start) || after !== markdown.lastIndexOf(end)) {
     throw new Error('Missing or duplicate README dashboard markers');
   }
-  const { metrics, profile, ranking, projects, world, uk, benchmarks } = data;
+  const { metrics, profile, ranking, projects, world, uk, benchmarks, before: previous } = data;
   const lines = [
     '<details>',
-    '<summary>Text summary and project links</summary>',
-    '',
-    ...(data.techStack?.length ? [`I work with ${new Intl.ListFormat('en-GB').format(data.techStack)}.`, ''] : []),
-    ...contributionLinks(data.ecosystemOrganizations),
-    `On ${date(data.end)}, my ${profile.originalRepositoryCount} public repositories had **${number(metrics.ownedStars)} stars** and ${number(metrics.ownedForks)} forks. These totals exclude forks of other projects and archived repositories.`,
-    '',
-    [
-      `I have ${number(profile.followers)} followers on GitHub.`,
-      ranking.followerWorld.position && `GitHub Search puts me at rank ${number(ranking.followerWorld.position)} worldwide by followers.`,
-      ranking.topProjectWorld.position && `My most starred project is at rank ${number(ranking.topProjectWorld.position)} by stars.`,
-    ].filter(Boolean).join(' '),
-    '',
-  ];
-  for (const [label, entry] of [['World', world], ['UK', uk]]) {
-    if (entry) lines.push(`- [GitRanks · ${label} ${rank(entry.position)}](${entry.source}) with ${number(entry.stars)} indexed stars.`);
-  }
-  const comparisons = benchmarks.filter(b => b.entry).map(({ label, entry }) => `[${label} ${rank(entry.position)}](${entry.source})`);
-  if (comparisons.length) lines.push('', `My GitHub star count would place me at these positions on the country leaderboards. ${comparisons.join(' · ')}`);
-  lines.push('',
-    `My public activity over ${metrics.windowDays} days included ${number(metrics.commits)} commits, ${number(metrics.pullRequests)} pull requests, ${number(metrics.issues)} issues and ${number(metrics.reviews)} reviews.`,
+    '<summary>Project links and statistics</summary>',
     '',
     `**Project growth from ${date(data.start)} to ${date(data.end)}**`,
     '',
-  );
+    `My ${profile.originalRepositoryCount} public repositories have **${number(metrics.ownedStars)} stars** and ${number(metrics.ownedForks)} forks. These totals exclude archived repositories and forks of other projects.`,
+    '',
+  ];
   if (data.trend.change !== null) {
-    lines.push(`Across those repositories, the net change was ${signed(data.trend.change)} stars.`, '');
+    lines.push(`The 30-day change across all of them was ${signed(data.trend.change)} stars.`, '');
   }
   for (const repo of projects) {
-    const change = repo.trend.change === null ? 'no baseline' : signed(repo.trend.change);
-    lines.push(`- [${repo.name}](${repo.url}) · ${number(repo.stars)} stars (${change}) · ${number(repo.forks)} forks`);
+    const change = repo.trend.change === null ? '' : ` (${signed(repo.trend.change)})`;
+    lines.push(`- [${repo.name}](${repo.url}) · ${number(repo.stars)} stars${change} · ${number(repo.forks)} forks`);
   }
-  lines.push('', '</details>');
+  lines.push('',
+    ...(data.techStack?.length ? [`I work with ${new Intl.ListFormat('en-GB').format(data.techStack)}.`, ''] : []),
+    ...contributionLinks(data.ecosystemOrganizations),
+    ...(data.communityRoles ?? []).flatMap(({ role, url }) => [`**Community** · [${role}](${url})`, '']),
+    `My public activity over ${metrics.windowDays} days included ${number(metrics.commits)} commits, ${number(metrics.pullRequests)} pull requests, ${number(metrics.issues)} issues and ${number(metrics.reviews)} reviews.`,
+    '',
+    '**Rankings**',
+    '',
+    `I have ${number(profile.followers)} followers on GitHub.`,
+    '',
+  );
+  for (const [label, entry] of [['World', world], ['UK', uk]]) {
+    if (entry) lines.push(`- [GitRanks · ${label} ${rank(entry.position)}](${entry.source}) with ${number(entry.stars)} indexed stars.`);
+  }
+  for (const [label, position, prior] of [
+    ['followers', ranking.followerWorld.position, previous?.followerRank],
+    ['stars on my leading project', ranking.topProjectWorld.position, previous?.topProjectRank],
+  ]) {
+    if (!position) continue;
+    const move = prior - position;
+    const change = prior && move ? `, ${move > 0 ? 'up' : 'down'} ${number(Math.abs(move))} ${Math.abs(move) === 1 ? 'place' : 'places'} in 30 days` : '';
+    lines.push(`- GitHub Search estimates a worldwide rank of ${number(position)} by ${label}${change}.`);
+  }
+  const comparisons = benchmarks.filter(b => b.entry).map(({ label, entry }) => `[${label} ${rank(entry.position)}](${entry.source})`);
+  if (comparisons.length) lines.push('', `My star total would place me at these positions on other country leaderboards. ${comparisons.join(' · ')}`);
+  lines.push('', '[How the statistics are calculated](./RANKING.md)', '', '</details>');
   return markdown.slice(0, before + start.length) + '\n\n' + lines.join('\n') + '\n\n' + markdown.slice(after);
 }
