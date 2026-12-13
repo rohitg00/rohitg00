@@ -3,11 +3,11 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7941,
+    "followers": 7940,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135165,
+    "ownedStars": 135169,
     "commits": 7547,
     "pullRequests": 2008,
     "issues": 296,
@@ -19,13 +19,13 @@
   "ranking": {
     "followerWorld": {
       "position": 527,
-      "measuredValue": 7941,
+      "measuredValue": 7940,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 222,
-      "measuredValue": 83109,
+      "measuredValue": 83110,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,7 +87,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83109,
+      "stars": 83110,
       "forks": 14975,
       "updatedAt": "2026-12-13T02:14:53Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -188,7 +188,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30899,
+      "stars": 30901,
       "forks": 2764,
       "updatedAt": "2026-12-13T01:44:29Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 600,
-      "forks": 4312,
+      "forks": 4313,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "6832fe8c24b75c893d0efcc01f08234876fc5dbd8b0d7c806110d2f2f846208a",
-  "generatedAt": "2026-12-13T03:51:13.097Z"
+  "fingerprint": "4aa4b4d5f8f4ff3da6e15ee04e934d5f3e4bb1c4841f00d8eeff3ce9011b4d41",
+  "generatedAt": "2026-12-13T04:23:51.823Z"
 }
