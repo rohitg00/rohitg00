@@ -3,13 +3,13 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7940,
+    "followers": 7941,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135155,
-    "commits": 7506,
-    "pullRequests": 1999,
+    "ownedStars": 135157,
+    "commits": 7547,
+    "pullRequests": 2007,
     "issues": 296,
     "reviews": 83,
     "windowDays": 365,
@@ -19,13 +19,13 @@
   "ranking": {
     "followerWorld": {
       "position": 527,
-      "measuredValue": 7940,
+      "measuredValue": 7941,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 222,
-      "measuredValue": 83104,
+      "measuredValue": 83105,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,9 +87,9 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83104,
+      "stars": 83105,
       "forks": 14977,
-      "updatedAt": "2026-12-13T00:47:41Z",
+      "updatedAt": "2026-12-13T01:22:29Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
@@ -188,15 +188,15 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30895,
+      "stars": 30896,
       "forks": 2763,
-      "updatedAt": "2026-12-13T00:27:44Z",
+      "updatedAt": "2026-12-13T01:22:45Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
         {
           "name": "TypeScript",
           "color": "#3178c6",
-          "percentage": 82.4
+          "percentage": 82.1
         },
         {
           "name": "JavaScript",
@@ -206,17 +206,17 @@
         {
           "name": "HTML",
           "color": "#e34c26",
-          "percentage": 5.7
+          "percentage": 6
         },
         {
           "name": "Python",
           "color": "#3572A5",
-          "percentage": 2.7
+          "percentage": 2.6
         },
         {
           "name": "CSS",
           "color": "#663399",
-          "percentage": 1.3
+          "percentage": 1.5
         },
         {
           "name": "Shell",
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 600,
-      "forks": 4305,
+      "forks": 4306,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "a60f0c688f76da95dafa386c176972e3f266c8873a43ebe6b6ad4468cac65e07",
-  "generatedAt": "2026-12-13T00:47:50.484Z"
+  "fingerprint": "fad100bec6357b2b42972f69c3869427008fbb63ca832bd4ba866653f71d05fd",
+  "generatedAt": "2026-12-13T01:25:42.781Z"
 }
