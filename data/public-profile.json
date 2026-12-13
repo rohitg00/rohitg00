@@ -3,11 +3,11 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7942,
+    "followers": 7943,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135194,
+    "ownedStars": 135196,
     "commits": 7547,
     "pullRequests": 2008,
     "issues": 296,
@@ -19,13 +19,13 @@
   "ranking": {
     "followerWorld": {
       "position": 527,
-      "measuredValue": 7942,
+      "measuredValue": 7943,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 222,
-      "measuredValue": 83127,
+      "measuredValue": 83128,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,7 +87,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83127,
+      "stars": 83128,
       "forks": 14970,
       "updatedAt": "2026-12-13T02:14:53Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -261,7 +261,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2910,
-      "forks": 1225,
+      "forks": 1226,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 600,
-      "forks": 4317,
+      "forks": 4318,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "80cdb9e5f20d8f220f5979cdb4b6b0084247bf76d8337acb4137300b5c56d148",
-  "generatedAt": "2026-12-13T07:48:14.553Z"
+  "fingerprint": "0288d274149d1f47ca6295e7cb52cc22714a00ff94a6213855a89e2f7a18c774",
+  "generatedAt": "2026-12-13T08:25:12.293Z"
 }
