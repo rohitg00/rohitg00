@@ -7,9 +7,9 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135157,
+    "ownedStars": 135159,
     "commits": 7547,
-    "pullRequests": 2007,
+    "pullRequests": 2008,
     "issues": 296,
     "reviews": 83,
     "windowDays": 365,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 222,
-      "measuredValue": 83105,
+      "measuredValue": 83106,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,20 +87,20 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83105,
+      "stars": 83106,
       "forks": 14977,
-      "updatedAt": "2026-12-13T01:22:29Z",
+      "updatedAt": "2026-12-13T01:35:55Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
           "name": "Python",
           "color": "#3572A5",
-          "percentage": 36.6
+          "percentage": 36.7
         },
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "percentage": 29
+          "percentage": 28.9
         },
         {
           "name": "TypeScript",
@@ -188,9 +188,9 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30896,
+      "stars": 30897,
       "forks": 2763,
-      "updatedAt": "2026-12-13T01:22:45Z",
+      "updatedAt": "2026-12-13T01:44:29Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
         {
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 600,
-      "forks": 4306,
+      "forks": 4307,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "fad100bec6357b2b42972f69c3869427008fbb63ca832bd4ba866653f71d05fd",
-  "generatedAt": "2026-12-13T01:25:42.781Z"
+  "fingerprint": "02f9017497b26e8b85558c012a0fed238b2d0250b034b7889af8b80d1dbad43a",
+  "generatedAt": "2026-12-13T01:50:49.645Z"
 }
