@@ -1,18 +1,25 @@
-import { execFileSync } from 'node:child_process';
-import { mkdir, writeFile } from 'node:fs/promises';
-import { resolve } from 'node:path';
+import { readFile, writeFile } from 'node:fs/promises';
 
+import { dashboard } from './dashboard.mjs';
 import { renderProfileSvg } from './profile-svg.mjs';
+import { renderReadme } from './readme.mjs';
 
-export async function writeProfileAssets(root, snapshot, history) {
-  await mkdir(resolve(root, 'assets'), { recursive: true });
+const root = new URL('../../', import.meta.url);
+
+export async function readJson(path) {
+  return JSON.parse(await readFile(new URL(path, root), 'utf8'));
+}
+
+export async function writeProfileAssets(snapshot, history, projectHistory) {
+  const data = dashboard(snapshot, history, projectHistory);
+  const readme = new URL('README.md', root);
+  const content = renderReadme(await readFile(readme, 'utf8'), data);
   for (const theme of ['light', 'dark']) {
     for (const compact of [false, true]) {
-      const svg = renderProfileSvg(snapshot, history, { compact, theme });
-      const name = `public-builder-profile${compact ? '-mobile' : ''}${theme === 'dark' ? '-dark' : ''}`;
-      const svgPath = resolve(root, 'assets', `${name}.svg`);
-      await writeFile(svgPath, `${svg}\n`);
-      execFileSync('rsvg-convert', [svgPath, '-o', resolve(root, 'assets', `${name}.png`)], { stdio: 'inherit' });
+      const svg = renderProfileSvg(data, { compact, theme });
+      const name = `profile${compact ? '-mobile' : ''}${theme === 'dark' ? '-dark' : ''}`;
+      await writeFile(new URL(`assets/${name}.svg`, root), svg + '\n');
     }
   }
+  await writeFile(readme, content);
 }

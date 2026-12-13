@@ -1,67 +1,95 @@
 import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 
-import { parseGitRanksCreator, refreshGitRanksCreator } from '../scripts/lib/gitranks.mjs';
+import { refreshGitRanks } from '../scripts/lib/gitranks.mjs';
 
-function streamedCard({ change = '↑14', stars = '103,211', description = 'Counts stars on repositories owned by the profile.' } = {}) {
-  const tree = ['$', 'div', null, { 'data-slot': 'card', children: [
-    ['Position: ', '80', ['$', 'span', null, { children: ['/', ['$', '$L8', null, { href: '/by/stars/1', children: '1.6M' }]] }]],
-    ['Top ', .01, '% of all ranked profiles'],
-    ['$', 'span', null, { children: ['This month change: ', ['$', 'span', null, { children: change }]] }],
-    ['Total ', 'star', 's: ', stars],
-    description,
-  ] }];
-  const record = `52:${JSON.stringify(tree)}\n`;
-  return `<script>self.__next_f.push(${JSON.stringify([1, record.slice(0, 100)])})</script><script>self.__next_f.push(${JSON.stringify([1, record.slice(100)])})</script>`;
+const config = JSON.parse(await readFile(new URL('../config/profile.json', import.meta.url)));
+const now = new Date('2026-12-13T00:42:00Z');
+const world = 'https://gitranks.com/by/stars/1';
+const profile = '[![avatar](https://example.org/avatar)rohitg00](https://gitranks.com/profile/rohitg00)';
+
+function board(url) {
+  const source = url.replace('https://r.jina.ai/http:', 'https:');
+  const country = decodeURIComponent(source.split('/country/')[1]?.split('/')[0] ?? '');
+  const rank = source === world ? 62 : country === 'United Kingdom' ? 2 : null;
+  const lines = [
+    `Title: ${country ? country + ' ' : ''}Stars Ranking`,
+    `URL Source: ${source.replace('https:', 'http:')}`,
+    `Final URL: ${source}`,
+    'Markdown Content:',
+    '| Rank | Login | Location | Stars |',
+    '| --- | --- | --- | --- |',
+  ];
+  for (let i = 1; i <= 100; i++) {
+    if (i === rank) lines.push(`| ${i}↑1 | ${profile} | UK | 134,630 |`);
+    else lines.push(`| ${i} | other | city | district | ${rank && i === 69 ? '' : 135200 - i} |`);
+  }
+  return lines.join('\n');
 }
 
-test('GitRanks parser reads its reported creator rank, cohort, percentile, movement and stars', () => {
-  const unrelated = streamedCard({ stars: '439,300', description: 'Counts stars on repos owned by others.' });
-  assert.deepEqual(parseGitRanksCreator(unrelated + streamedCard()), {
-    position: 80, rankedProfiles: '1.6M', topPercent: .01, monthlyChange: 14, stars: 103211,
+const run = (change = value => value, stars = 135155) =>
+  refreshGitRanks(config, stars, null, now, async url => new Response(change(board(url))));
+
+test('actual account rows and comparisons use independent sources and scores', async () => {
+  const requests = [];
+  const data = await refreshGitRanks(config, 135155, null, now, async (url, options) => {
+    requests.push([url, options.headers['X-No-Cache']]);
+    return new Response(board(url));
   });
+  assert.equal(requests.length, 5);
+  assert.equal(new Set(requests.map(([url]) => url)).size, 5);
+  assert.ok(requests.every(([url, fresh]) => url.startsWith('https://r.jina.ai/http://gitranks.com/') && fresh === 'true'));
+  assert.deepEqual(data.world, { source: world, stars: 134630, position: 62, status: 'fresh', measuredAt: now.toISOString() });
+  assert.equal(data.uk.position, 2);
+  assert.equal(data.uk.stars, 134630);
+  assert.deepEqual(Object.keys(data.comparisons).sort(), ['china', 'india', 'usa']);
+  assert.equal(data.comparisons.usa.stars, 135155);
+  assert.equal(data.comparisons.usa.position, 45);
+  assert.equal((await run(text => text.replace('135101', '136000'))).comparisons.china.position, 46);
 });
 
-test('GitRanks movements retain direction and missing movements remain unknown', () => {
-  assert.equal(parseGitRanksCreator(streamedCard({ change: '↓1,002' })).monthlyChange, -1002);
-  assert.equal(parseGitRanksCreator(streamedCard({ change: '' })).monthlyChange, null);
+test('a published rank requires the right page, table, exact account, unique row and valid score', async () => {
+  for (const change of [
+    text => text.replace('Title: Stars', 'Title: Followers'),
+    text => text.replace('Final URL: ' + world, 'Final URL: https://example.org'),
+    text => text.replace('URL Source: http:', 'URL Source: other:'),
+    text => text.replace('| Stars |', '| Followers |'),
+    text => text.replace('rohitg00]', 'other-rohitg00]'),
+    text => text.replace('/profile/rohitg00)', '/profile/other)'),
+    text => text.replace('other |', profile + ' |'),
+    text => text.replace('134,630', '134K'),
+    text => text.replace('62↑1', '61↓2'),
+  ]) assert.equal((await run(change)).world, null);
 });
 
-test('malformed creator rows do not hide a subsequent valid card', () => {
-  const record = '51:not JSON: Counts stars on repositories owned by the profile.\n';
-  const malformed = `<script>self.__next_f.push(${JSON.stringify([1, record])})</script>`;
-  assert.deepEqual(parseGitRanksCreator(malformed + streamedCard()), parseGitRanksCreator(streamedCard()));
-  assert.throws(() => parseGitRanksCreator(malformed), /could not be verified/);
+test('comparisons require 100 contiguous ranks with valid counts and a score boundary', async () => {
+  for (const change of [
+    text => text.replace('| 100 |', 'end'),
+    text => text.replace('| 31 |', '| 30 |'),
+    text => text.replace('135121', '135,12'),
+    text => text.replace('135121', ''),
+  ]) assert.equal((await run(change)).comparisons.india, null);
+  assert.equal((await run(undefined, 0)).comparisons.india, null);
+  assert.equal((await run(undefined, NaN)).comparisons.china, null);
+  assert.equal((await run(undefined, 200000)).comparisons.usa.position, 1);
 });
 
-test('incomplete or unrelated rankings cannot substitute for creator data', () => {
-  assert.throws(() => parseGitRanksCreator(streamedCard({ stars: '' })), /could not be verified/);
-  assert.throws(() => parseGitRanksCreator(streamedCard({ description: 'Follower rank' })), /could not be verified/);
-  assert.throws(() => parseGitRanksCreator('<html>Service unavailable</html>'), /could not be verified/);
-});
-
-test('failed GitRanks refresh keeps the original measurement date and reports cached or unavailable', async () => {
-  const previous = { position: 80, stars: 103211, measuredAt: '2026-09-25T13:00:00Z' };
-  const fail = async () => { throw new Error('Profile unavailable'); };
-  const cached = await refreshGitRanksCreator('rohitg00', previous, new Date(), fail);
-  assert.deepEqual(cached, { ...previous, status: 'cached' });
-  const unavailable = await refreshGitRanksCreator('rohitg00', null, new Date(), fail);
-  assert.equal(unavailable.status, 'unavailable');
-  assert.equal(unavailable.position, undefined);
-});
-
-test('failed refreshes cannot turn missing or unverified measurements into cached rankings', async () => {
-  const fail = async () => { throw new Error('Profile unavailable'); };
-  for (const previous of [
-    { status: 'unavailable', measuredAt: null },
-    { position: null, measuredAt: '2026-09-25T13:00:00Z' },
-    { position: Infinity, measuredAt: '2026-09-25T13:00:00Z' },
-    { position: 0, measuredAt: '2026-09-25T13:00:00Z' },
-    { position: 80, measuredAt: null },
-    { position: 80, measuredAt: 'invalid' },
-  ]) {
-    assert.deepEqual(await refreshGitRanksCreator('rohitg00', previous, new Date(), fail), {
-      status: 'unavailable', measuredAt: null,
-    });
-  }
+test('a failure retains only that board’s verified score and date, never another board’s data', async () => {
+  const previous = await run();
+  const later = new Date('2026-12-14T00:42:00Z');
+  const result = await refreshGitRanks(config, 140000, previous, later, async url => {
+    if (url.includes('United%20Kingdom')) throw new Error('Offline');
+    if (url.includes('India')) return new Response('', { status: 503 });
+    return new Response(board(url));
+  });
+  assert.deepEqual(result.uk, { ...previous.uk, status: 'cached' });
+  assert.deepEqual(result.comparisons.india, { ...previous.comparisons.india, status: 'cached' });
+  assert.equal(result.world.measuredAt, later.toISOString());
+  assert.equal(result.comparisons.china.stars, 140000);
+  assert.equal(previous.uk.status, 'fresh');
+  const invalid = { ...previous, uk: previous.world, world: { ...previous.world, measuredAt: 'invalid' } };
+  const unavailable = await refreshGitRanks(config, 140000, invalid, later, async () => new Response('Unavailable'));
+  assert.equal(unavailable.uk, null);
+  assert.equal(unavailable.world, null);
 });

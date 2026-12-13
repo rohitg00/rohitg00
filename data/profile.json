@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 2,
+  "profile": {
+    "login": "rohitg00",
+    "name": "Rohit Ghumare",
+    "followers": 7944,
+    "originalRepositoryCount": 104
+  },
+  "metrics": {
+    "ownedStars": 135212,
+    "ownedForks": 23822,
+    "commits": 7558,
+    "issues": 296,
+    "reviews": 83,
+    "pullRequests": 2028,
+    "windowDays": 365,
+    "windowStart": "2025-12-13",
+    "windowEnd": "2026-12-13"
+  },
+  "ranking": {
+    "followerWorld": {
+      "position": 527,
+      "measuredValue": 7944,
+      "source": "GitHub Search",
+      "method": "users with more followers plus one"
+    },
+    "topProjectWorld": {
+      "position": 221,
+      "measuredValue": 83140,
+      "repository": "rohitg00/ai-engineering-from-scratch",
+      "source": "GitHub Search",
+      "method": "repositories with more stars plus one"
+    },
+    "gitRanks": {
+      "world": {
+        "position": 62,
+        "stars": 134630,
+        "source": "https://gitranks.com/by/stars/1",
+        "measuredAt": "2026-12-13T11:55:50.121Z",
+        "status": "fresh"
+      },
+      "uk": {
+        "position": 2,
+        "stars": 134630,
+        "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
+        "measuredAt": "2026-12-13T11:55:50.121Z",
+        "status": "fresh"
+      },
+      "comparisons": {
+        "india": {
+          "position": 1,
+          "stars": 135212,
+          "source": "https://gitranks.com/country/India/stars/1",
+          "measuredAt": "2026-12-13T11:55:50.121Z",
+          "status": "fresh"
+        },
+        "usa": {
+          "position": 18,
+          "stars": 135212,
+          "source": "https://gitranks.com/country/United%20States/stars/1",
+          "measuredAt": "2026-12-13T11:55:50.121Z",
+          "status": "fresh"
+        },
+        "china": {
+          "position": 8,
+          "stars": 135212,
+          "source": "https://gitranks.com/country/China/stars/1",
+          "measuredAt": "2026-12-13T11:55:50.121Z",
+          "status": "fresh"
+        }
+      }
+    }
+  },
+  "topRepositories": [
+    {
+      "id": 1185590488,
+      "name": "ai-engineering-from-scratch",
+      "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "stars": 83140,
+      "forks": 14974,
+      "updatedAt": "2026-12-13T11:55:42Z",
+      "createdAt": "2026-03-18T18:38:02Z",
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "percentage": 36.7
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "percentage": 28.9
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "percentage": 15.9
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "percentage": 8.8
+        },
+        {
+          "name": "Rust",
+          "color": "#dea584",
+          "percentage": 2.4
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "percentage": 2.3
+        },
+        {
+          "name": "Go",
+          "color": "#00ADD8",
+          "percentage": 1.6
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "percentage": 1.5
+        },
+        {
+          "name": "Julia",
+          "color": "#a270ba",
+          "percentage": 1.1
+        },
+        {
+          "name": "Assembly",
+          "color": "#6E4C13",
+          "percentage": 0.6
+        },
+        {
+          "name": "C",
+          "color": "#555555",
+          "percentage": 0.1
+        },
+        {
+          "name": "Java",
+          "color": "#b07219",
+          "percentage": 0
+        },
+        {
+          "name": "C#",
+          "color": "#7355dd",
+          "percentage": 0
+        },
+        {
+          "name": "WebAssembly",
+          "color": "#04133b",
+          "percentage": 0
+        },
+        {
+          "name": "TeX",
+          "color": "#3D6117",
+          "percentage": 0
+        },
+        {
+          "name": "Dockerfile",
+          "color": "#384d54",
+          "percentage": 0
+        },
+        {
+          "name": "C++",
+          "color": "#f34b7d",
+          "percentage": 0
+        },
+        {
+          "name": "Lua",
+          "color": "#000080",
+          "percentage": 0
+        }
+      ]
+    },
+    {
+      "id": 1166408297,
+      "name": "agentmemory",
+      "nameWithOwner": "rohitg00/agentmemory",
+      "url": "https://github.com/rohitg00/agentmemory",
+      "stars": 30906,
+      "forks": 2766,
+      "updatedAt": "2026-12-13T11:51:34Z",
+      "createdAt": "2026-02-25T07:32:52Z",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "percentage": 82.1
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "percentage": 7.6
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "percentage": 6
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "percentage": 2.6
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "percentage": 1.5
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "percentage": 0.2
+        },
+        {
+          "name": "Dockerfile",
+          "color": "#384d54",
+          "percentage": 0
+        }
+      ]
+    },
+    {
+      "id": 1147470802,
+      "name": "pro-workflow",
+      "nameWithOwner": "rohitg00/pro-workflow",
+      "url": "https://github.com/rohitg00/pro-workflow",
+      "stars": 2986,
+      "forks": 300,
+      "updatedAt": "2026-12-12T19:21:11Z",
+      "createdAt": "2026-02-01T19:47:29Z",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "percentage": 74.7
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "percentage": 24.5
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "percentage": 0.8
+        }
+      ]
+    },
+    {
+      "id": 1150071903,
+      "name": "awesome-claude-code-toolkit",
+      "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
+      "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
+      "stars": 2910,
+      "forks": 1226,
+      "updatedAt": "2026-05-12T07:18:34Z",
+      "createdAt": "2026-02-04T21:09:33Z",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "percentage": 51.1
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "percentage": 39.4
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "percentage": 9.5
+        }
+      ]
+    },
+    {
+      "id": 495772752,
+      "name": "DevOps_Books",
+      "nameWithOwner": "rohitg00/DevOps_Books",
+      "url": "https://github.com/rohitg00/DevOps_Books",
+      "stars": 2177,
+      "forks": 1248,
+      "updatedAt": "2025-05-29T16:02:36Z",
+      "createdAt": "2022-05-24T10:22:56Z",
+      "languages": []
+    }
+  ],
+  "ecosystemOrganizations": [
+    {
+      "kind": "company",
+      "label": "Docker",
+      "repo": "docker/sbx-kits-contrib",
+      "pr": 482,
+      "url": "https://github.com/docker/sbx-kits-contrib/pull/482"
+    },
+    {
+      "kind": "company",
+      "label": "Microsoft",
+      "repo": "microsoft/mcp-for-beginners",
+      "pr": 98,
+      "url": "https://github.com/microsoft/mcp-for-beginners/pull/98"
+    },
+    {
+      "kind": "company",
+      "label": "GitHub",
+      "repo": "github/india",
+      "pr": 943,
+      "url": "https://github.com/github/india/pull/943"
+    },
+    {
+      "kind": "company",
+      "label": "Chainguard",
+      "repo": "chainguard-dev/dfc",
+      "pr": 70,
+      "url": "https://github.com/chainguard-dev/dfc/pull/70"
+    },
+    {
+      "kind": "company",
+      "label": "iii",
+      "repo": "iii-hq/spec-forge",
+      "pr": 5,
+      "url": "https://github.com/iii-hq/spec-forge/pull/5"
+    },
+    {
+      "kind": "project",
+      "label": "Kubernetes",
+      "repo": "kubernetes/website",
+      "pr": 36270,
+      "url": "https://github.com/kubernetes/website/pull/36270"
+    },
+    {
+      "kind": "project",
+      "label": "CNCF",
+      "repo": "cncf/landscape",
+      "pr": 4683,
+      "url": "https://github.com/cncf/landscape/pull/4683"
+    },
+    {
+      "kind": "project",
+      "label": "OWASP",
+      "repo": "OWASP/CheatSheetSeries",
+      "pr": 1530,
+      "url": "https://github.com/OWASP/CheatSheetSeries/pull/1530"
+    },
+    {
+      "kind": "project",
+      "label": "agentgateway",
+      "repo": "agentgateway/agentgateway",
+      "pr": 2123,
+      "url": "https://github.com/agentgateway/agentgateway/pull/2123"
+    },
+    {
+      "kind": "project",
+      "label": "npmx",
+      "repo": "npmx-dev/npmx.dev",
+      "pr": 2805,
+      "url": "https://github.com/npmx-dev/npmx.dev/pull/2805"
+    },
+    {
+      "kind": "project",
+      "label": "Hermes Agent",
+      "repo": "NousResearch/hermes-agent",
+      "pr": 165199,
+      "url": "https://github.com/NousResearch/hermes-agent/pull/165199"
+    }
+  ],
+  "communityRoles": [
+    {
+      "label": "Google",
+      "role": "Google Developer Expert",
+      "url": "https://rohitghumare.com/"
+    }
+  ],
+  "techStack": [
+    "Python",
+    "TypeScript",
+    "Rust",
+    "Kubernetes",
+    "MCP"
+  ],
+  "builderIndex": {
+    "score": 97.7,
+    "scale": 100,
+    "values": {
+      "creation": 100,
+      "shipping": 100,
+      "collaboration": 89.9,
+      "maintenance": 100,
+      "community": 97.5
+    },
+    "model": {
+      "version": "1.0.0",
+      "components": {
+        "creation": {
+          "weight": 0.35,
+          "cap": 100000
+        },
+        "shipping": {
+          "weight": 0.25,
+          "cap": 1000
+        },
+        "collaboration": {
+          "weight": 0.2,
+          "pullRequestCap": 250,
+          "reviewCap": 500
+        },
+        "maintenance": {
+          "weight": 0.1,
+          "cap": 250
+        },
+        "community": {
+          "weight": 0.1,
+          "cap": 10000
+        }
+      }
+    },
+    "classification": "Public ecosystem builder",
+    "globalRank": null,
+    "globalRankStatus": "A reproducible comparison corpus is required before this score can claim a world rank."
+  },
+  "privacy": {
+    "visibility": "public-only",
+    "privateRepositoriesIncluded": false,
+    "restrictedContributionTotalsIncluded": false,
+    "titlesAndCommitMessagesIncluded": false,
+    "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
+  },
+  "fingerprint": "8f16e8c2a974e663eca988cca9356e143c909262e97d7c2dc1cfe762571b92f6",
+  "generatedAt": "2026-12-13T11:55:50.121Z"
+}

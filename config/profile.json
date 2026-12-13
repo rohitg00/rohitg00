@@ -2,36 +2,27 @@
   "username": "rohitg00",
   "activityWindowDays": 365,
   "topRepositories": 5,
-  "contributedOrganizations": 7,
-  "mergedPullRequestSearchPages": 10,
-  "contributedOrganizationPrioritySearchPages": 2,
-  "contributedOrganizationPriority": [
-    "microsoft",
-    "cncf",
-    "docker",
-    "kubernetes",
-    "modelcontextprotocol"
-  ],
-  "featuredAffiliations": [
-    {
-      "login": "GoogleCloudPlatform",
-      "label": "Google Cloud",
-      "relationship": "Google Developer Expert (Cloud & GenAI)"
-    }
-  ],
-  "recentContributionRepositories": 5,
-  "featuredContributionRepositories": [
-    "iii-hq/workers",
-    "iii-hq/iii",
-    "iii-experimental/openwiki",
-    "modelcontextprotocol/rust-sdk",
-    "docker/mcp-registry"
-  ],
   "creatorBenchmarkCountries": [
-    { "key": "india", "label": "India", "path": "India" },
-    { "key": "usa", "label": "USA", "path": "United States" },
-    { "key": "uk", "label": "UK", "path": "United Kingdom" },
-    { "key": "china", "label": "China", "path": "China" }
+    {
+      "key": "india",
+      "label": "India",
+      "path": "India"
+    },
+    {
+      "key": "usa",
+      "label": "USA",
+      "path": "United States"
+    },
+    {
+      "key": "uk",
+      "label": "UK",
+      "path": "United Kingdom"
+    },
+    {
+      "key": "china",
+      "label": "China",
+      "path": "China"
+    }
   ],
   "techStack": [
     "Python",
@@ -39,5 +30,80 @@
     "Rust",
     "Kubernetes",
     "MCP"
+  ],
+  "communityRoles": [
+    {
+      "label": "Google",
+      "role": "Google Developer Expert",
+      "url": "https://rohitghumare.com/"
+    }
+  ],
+  "contributionHighlights": [
+    {
+      "kind": "company",
+      "label": "Docker",
+      "repo": "docker/sbx-kits-contrib",
+      "pr": 482
+    },
+    {
+      "kind": "company",
+      "label": "Microsoft",
+      "repo": "microsoft/mcp-for-beginners",
+      "pr": 98
+    },
+    {
+      "kind": "company",
+      "label": "GitHub",
+      "repo": "github/india",
+      "pr": 943
+    },
+    {
+      "kind": "company",
+      "label": "Chainguard",
+      "repo": "chainguard-dev/dfc",
+      "pr": 70
+    },
+    {
+      "kind": "company",
+      "label": "iii",
+      "repo": "iii-hq/spec-forge",
+      "pr": 5
+    },
+    {
+      "kind": "project",
+      "label": "Kubernetes",
+      "repo": "kubernetes/website",
+      "pr": 36270
+    },
+    {
+      "kind": "project",
+      "label": "CNCF",
+      "repo": "cncf/landscape",
+      "pr": 4683
+    },
+    {
+      "kind": "project",
+      "label": "OWASP",
+      "repo": "OWASP/CheatSheetSeries",
+      "pr": 1530
+    },
+    {
+      "kind": "project",
+      "label": "agentgateway",
+      "repo": "agentgateway/agentgateway",
+      "pr": 2123
+    },
+    {
+      "kind": "project",
+      "label": "npmx",
+      "repo": "npmx-dev/npmx.dev",
+      "pr": 2805
+    },
+    {
+      "kind": "project",
+      "label": "Hermes Agent",
+      "repo": "NousResearch/hermes-agent",
+      "pr": 165199
+    }
   ]
 }

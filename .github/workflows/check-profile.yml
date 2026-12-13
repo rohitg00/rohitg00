@@ -18,6 +18,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Install SVG renderer
-        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends librsvg2-bin
       - run: npm run verify
+      - name: Check the committed profile
+        run: |
+          git add --intent-to-add -- assets/profile*.svg
+          git diff --exit-code -- README.md assets/profile*.svg

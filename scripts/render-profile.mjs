@@ -1,11 +1,8 @@
-import { readFile } from 'node:fs/promises';
-import { dirname, resolve } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { readJson, writeProfileAssets } from './lib/assets.mjs';
 
-import { writeProfileAssets } from './lib/assets.mjs';
-
-const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const snapshot = JSON.parse(await readFile(resolve(root, 'data/public-profile.json'), 'utf8'));
-const history = JSON.parse(await readFile(resolve(root, 'data/public-profile-history.json'), 'utf8'));
-await writeProfileAssets(root, snapshot, history);
-console.log('Rendered light/dark desktop/mobile profile PNGs and local SVG intermediates');
+await writeProfileAssets(
+  await readJson('data/profile.json'),
+  await readJson('data/public-profile-history.json'),
+  await readJson('data/project-history.json'),
+);
+console.log('Rendered desktop and mobile dashboards in both themes.');

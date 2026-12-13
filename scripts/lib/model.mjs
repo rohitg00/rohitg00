@@ -41,13 +41,13 @@ export function calculateBuilderIndex(snapshot) {
     community: round(community),
   };
 
-  const score = Object.entries(values).reduce(
+  const score = round(Object.entries(values).reduce(
     (total, [name, value]) => total + value * components[name].weight,
     0,
-  );
+  ));
 
   return {
-    score: round(score),
+    score,
     scale: 100,
     values,
     model: BUILDER_INDEX_MODEL,
@@ -85,7 +85,7 @@ export function fingerprint(value) {
 
 export function finalizeSnapshot(rawSnapshot, previousSnapshot, now = new Date()) {
   const candidate = {
-    schemaVersion: 1,
+    schemaVersion: 2,
     ...rawSnapshot,
     builderIndex: calculateBuilderIndex(rawSnapshot),
     privacy: {
@@ -96,15 +96,44 @@ export function finalizeSnapshot(rawSnapshot, previousSnapshot, now = new Date()
       policy: 'Every contribution row must belong to a repository whose GitHub visibility is PUBLIC.',
     },
   };
-  const fingerprintCandidate = structuredClone(candidate);
-  delete fingerprintCandidate.ranking?.gitRanksCreator?.measuredAt;
-  delete fingerprintCandidate.ranking?.creatorBenchmarks?.measuredAt;
-  const contentFingerprint = fingerprint(fingerprintCandidate);
-  const unchanged = previousSnapshot?.fingerprint === contentFingerprint;
+  const comparable = structuredClone(candidate);
+  const ranks = comparable.ranking.gitRanks;
+  for (const entry of [ranks.world, ranks.uk, ...Object.values(ranks.comparisons)]) {
+    if (entry?.measuredAt) entry.measuredAt = entry.measuredAt.slice(0, 10);
+  }
+  const contentFingerprint = fingerprint({ day: now.toISOString().slice(0, 10), ...comparable });
+  if (previousSnapshot?.fingerprint === contentFingerprint) return previousSnapshot;
 
   return {
     ...candidate,
     fingerprint: contentFingerprint,
-    generatedAt: unchanged ? previousSnapshot.generatedAt : now.toISOString(),
+    generatedAt: now.toISOString(),
   };
+}
+
+function addDay(history, entry, limit) {
+  if (history.at(-1)?.date > entry.date) throw new Error('Snapshot predates the latest daily observation.');
+  return [...history.filter(row => row.date !== entry.date), entry].slice(-limit);
+}
+
+export function updateHistory(history, snapshot) {
+  const { ownedStars, ownedForks, commits, pullRequests, issues, reviews } = snapshot.metrics;
+  const date = snapshot.generatedAt.slice(0, 10);
+  const world = snapshot.ranking.gitRanks.world;
+  const entry = {
+    date,
+    builderIndex: snapshot.builderIndex.score,
+    followerRank: snapshot.ranking.followerWorld.position,
+    topProjectRank: snapshot.ranking.topProjectWorld.position,
+    gitRanksCreatorRank: world?.measuredAt?.startsWith(date) ? world.position : null,
+    followers: snapshot.profile.followers,
+    ownedStars, ownedForks, commits, pullRequests, issues, reviews,
+  };
+  return addDay(history, entry, 365);
+}
+
+export function updateProjectHistory(history, snapshot) {
+  const date = snapshot.generatedAt.slice(0, 10);
+  const projects = snapshot.topRepositories.map(({ id, name, stars }) => ({ id, name, stars }));
+  return addDay(history, { date, projects }, 91);
 }

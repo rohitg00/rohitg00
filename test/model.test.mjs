@@ -1,101 +1,150 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 
-import { calculateBuilderIndex, finalizeSnapshot, logarithmicScore } from '../scripts/lib/model.mjs';
+import { dashboard, starTrend } from '../scripts/lib/dashboard.mjs';
+import { calculateBuilderIndex, finalizeSnapshot, logarithmicScore, updateHistory, updateProjectHistory } from '../scripts/lib/model.mjs';
 
-const rawSnapshot = {
-  profile: {
-    login: 'rohitg00',
-    name: 'Rohit Ghumare',
-    followers: 6000,
-    originalRepositoryCount: 100,
-  },
-  metrics: {
-    ownedStars: 95000,
-    commits: 600,
-    pullRequests: 150,
-    issues: 80,
-    reviews: 200,
-    windowDays: 365,
-  },
+const now = new Date('2026-01-15T00:00:00Z');
+const world = { position: 20, stars: 94000, measuredAt: now.toISOString(), status: 'fresh' };
+const data = {
+  profile: { login: 'example', followers: 6000 },
+  metrics: { ownedStars: 95000, ownedForks: 50, commits: 600, pullRequests: 150, issues: 80, reviews: 200 },
   ranking: {
     followerWorld: { position: 700 },
     topProjectWorld: { position: 120 },
+    gitRanks: { world, uk: null, comparisons: { india: null } },
   },
-  topRepositories: [],
+  topRepositories: [{ id: 7, name: 'example', createdAt: '2025-04-01T12:34:56Z', stars: 23, forks: 4 }],
 };
+const snapshot = finalizeSnapshot(data, null, now);
 
-test('logarithmic scoring is bounded and monotonic', () => {
+test('the custom index caps each component and never invents a world rank', () => {
   assert.equal(logarithmicScore(0, 100), 0);
-  assert.ok(logarithmicScore(50, 100) < logarithmicScore(100, 100));
   assert.equal(logarithmicScore(1000, 100), 100);
-});
-
-test('Builder Index is transparent, bounded, and does not invent a global rank', () => {
-  const index = calculateBuilderIndex(rawSnapshot);
-
+  assert.ok(logarithmicScore(5, 100) < logarithmicScore(50, 100));
+  const index = calculateBuilderIndex(data);
   assert.ok(index.score > 0 && index.score <= 100);
   assert.equal(index.globalRank, null);
-  assert.equal(index.model.version, '1.0.0');
-  assert.deepEqual(Object.keys(index.values), [
-    'creation',
-    'shipping',
-    'collaboration',
-    'maintenance',
-    'community',
-  ]);
+  const boundary = calculateBuilderIndex({ ...data, metrics: { ...data.metrics, ownedStars: 32923 } });
+  assert.equal(boundary.score, 90);
+  assert.equal(boundary.classification, 'Public ecosystem builder');
+  assert.deepEqual(Object.keys(index.values), ['creation', 'shipping', 'collaboration', 'maintenance', 'community']);
 });
 
-test('unchanged public data preserves its generation timestamp', () => {
-  const first = finalizeSnapshot(rawSnapshot, null, new Date('2026-08-24T10:00:00Z'));
-  const second = finalizeSnapshot(rawSnapshot, first, new Date('2026-08-24T11:00:00Z'));
-
-  assert.equal(second.fingerprint, first.fingerprint);
-  assert.equal(second.generatedAt, first.generatedAt);
-});
-
-test('creator measurement timestamps are retained without changing the content fingerprint', () => {
-  const creator = {
-    position: 80, rankedProfiles: '1.6M', topPercent: .01, monthlyChange: 14,
-    stars: 103211, status: 'fresh', source: 'https://gitranks.com/profile/rohitg00/ranks',
-    measuredAt: '2026-09-25T13:00:00Z',
-  };
-  const raw = { ...rawSnapshot, ranking: { ...rawSnapshot.ranking, gitRanksCreator: creator } };
-  const first = finalizeSnapshot(raw, null, new Date('2026-09-25T13:00:00Z'));
-  const refreshedCreator = { ...creator, measuredAt: '2026-09-25T13:30:00Z' };
-  const refreshed = { ...raw, ranking: { ...raw.ranking, gitRanksCreator: refreshedCreator } };
-  const before = structuredClone(refreshed);
-  const second = finalizeSnapshot(refreshed, first, new Date('2026-09-25T13:30:00Z'));
-
-  assert.equal(second.fingerprint, first.fingerprint);
-  assert.equal(second.generatedAt, first.generatedAt);
-  assert.deepEqual(second.ranking.gitRanksCreator, refreshedCreator);
-  assert.deepEqual(refreshed, before);
-  assert.deepEqual(first.ranking.gitRanksCreator, creator);
-
-  for (const change of [
-    { position: 79 }, { rankedProfiles: '1.7M' }, { topPercent: .02 }, { monthlyChange: 15 },
-    { stars: 103212 }, { status: 'cached' }, { source: 'https://gitranks.com/new-source' },
+test('same-day rechecks are stable but changed ranks, project totals and new UTC dates refresh the snapshot', () => {
+  const sameDay = new Date('2026-01-15T23:59:59Z');
+  const nextDay = new Date('2026-01-16T00:00:00Z');
+  const rechecked = structuredClone(data);
+  rechecked.ranking.gitRanks.world.measuredAt = sameDay.toISOString();
+  assert.deepEqual(finalizeSnapshot(rechecked, snapshot, sameDay), snapshot);
+  assert.equal(rechecked.ranking.gitRanks.world.measuredAt, sameDay.toISOString());
+  for (const edit of [
+    value => value.ranking.followerWorld.position++,
+    value => value.topRepositories[0].stars++,
+    value => value.ranking.gitRanks.world.measuredAt = nextDay.toISOString(),
   ]) {
-    const changed = finalizeSnapshot({ ...raw, ranking: { ...raw.ranking, gitRanksCreator: { ...creator, ...change } } }, first);
-    assert.notEqual(changed.fingerprint, first.fingerprint);
+    const changed = structuredClone(data);
+    edit(changed);
+    const result = finalizeSnapshot(changed, snapshot, nextDay);
+    assert.notEqual(result.fingerprint, snapshot.fingerprint);
+    assert.equal(result.generatedAt, nextDay.toISOString());
   }
-  const otherMeasurement = finalizeSnapshot({ ...raw, measuredAt: creator.measuredAt }, first);
-  assert.notEqual(otherMeasurement.fingerprint, first.fingerprint);
 });
 
-test('country measurement dates do not cause content changes but ranks and cached scores do', () => {
-  const benchmark = { status: 'fresh', measuredAt: '2026-09-25T00:00:00Z', measuredValue: 95000, positions: { india: { label: 'India', position: 1 } } };
-  const raw = { ...rawSnapshot, ranking: { ...rawSnapshot.ranking, creatorBenchmarks: benchmark } };
-  const first = finalizeSnapshot(raw, null);
-  const refreshed = { ...benchmark, measuredAt: '2026-09-26T00:00:00Z' };
-  const second = finalizeSnapshot({ ...raw, ranking: { ...raw.ranking, creatorBenchmarks: refreshed } }, first);
-  assert.equal(first.fingerprint, second.fingerprint);
-  assert.equal(first.generatedAt, second.generatedAt);
-  assert.deepEqual(second.ranking.creatorBenchmarks, refreshed);
-  assert.equal(benchmark.measuredAt, '2026-09-25T00:00:00Z');
-  for (const change of [{ status: 'cached' }, { measuredValue: 98000 }, { positions: { india: { label: 'India', position: 2 } } }]) {
-    const changed = finalizeSnapshot({ ...raw, ranking: { ...raw.ranking, creatorBenchmarks: { ...benchmark, ...change } } }, first);
-    assert.notEqual(changed.fingerprint, first.fingerprint);
+test('each history keeps the newest observation per UTC day without modifying earlier samples', () => {
+  const previous = Array.from({ length: 365 }, (_, index) => ({
+    date: new Date(now.getTime() - (365 - index) * 86_400_000).toISOString().slice(0, 10),
+    ownedStars: index,
+    projects: [{ id: 7, name: 'example', stars: index }],
+  }));
+  const older = { ...snapshot, generatedAt: '2026-01-13T00:00:00Z' };
+  assert.throws(() => updateHistory(previous, older), /predates/);
+  assert.throws(() => updateProjectHistory(previous, older), /predates/);
+  const history = updateHistory(previous, snapshot);
+  const projects = updateProjectHistory(previous, snapshot);
+  assert.equal(history.length, 365);
+  assert.equal(projects.length, 91);
+  assert.deepEqual(history.slice(0, -1), previous.slice(-364));
+  assert.deepEqual(projects.slice(0, -1), previous.slice(-90));
+  const later = structuredClone(snapshot);
+  later.metrics.ownedStars++;
+  later.topRepositories[0].stars++;
+  later.ranking.gitRanks.world = null;
+  const updated = updateHistory(history, later);
+  assert.equal(updated.length, history.length);
+  assert.equal(updated.at(-1).ownedStars, 95001);
+  assert.equal(updated.at(-1).gitRanksCreatorRank, null);
+  assert.equal(history.at(-1).ownedStars, 95000);
+  assert.equal(history.at(-1).gitRanksCreatorRank, 20);
+  const nextProjects = updateProjectHistory(projects, later);
+  assert.equal(nextProjects.length, projects.length);
+  assert.deepEqual(nextProjects.at(-1), { date: '2026-01-15', projects: [{ id: 7, name: 'example', stars: 24 }] });
+  assert.equal(projects.at(-1).projects[0].stars, 23);
+});
+
+test('the 30-day interval crosses New Year and uses the snapshot once as the last observation', () => {
+  const history = [
+    { date: '2025-12-15', ownedStars: 85000, projects: [{ id: 7, stars: 5 }] },
+    { date: '2025-12-16', ownedStars: 90000, projects: [{ id: 7, stars: 20 }] },
+    { date: '2026-01-01', ownedStars: 93000, projects: [{ id: 8, stars: 100 }] },
+    { date: '2026-01-15', ownedStars: 94000, projects: [{ id: 7, stars: 22 }] },
+    { date: '2026-01-16', ownedStars: 96000, projects: [{ id: 7, stars: 25 }] },
+  ];
+  const result = dashboard(snapshot, history, history);
+  assert.equal(result.start, '2025-12-16');
+  assert.equal(result.end, '2026-01-15');
+  assert.equal(result.before.ownedStars, 90000);
+  assert.equal(result.trend.change, 5000);
+  assert.deepEqual(result.trend.rows.map(row => row.stars), [90000, 93000, 95000]);
+  assert.deepEqual(result.projects[0].trend, {
+    rows: [{ date: result.start, stars: 20 }, { date: result.end, stars: 23 }],
+    change: 3, percent: '15.0',
+  });
+});
+
+test('project growth follows IDs through renames and never combines repositories by name alone', () => {
+  const { name, createdAt } = snapshot.topRepositories[0];
+  const trend = project => dashboard(snapshot, [], [
+    { date: '2025-12-16', projects: [{ ...project, stars: 20 }] },
+  ]).projects[0].trend;
+  assert.equal(trend({ id: 7, name: 'old-name' }).change, 3);
+  assert.equal(trend({ name, createdAt }).change, 3);
+  for (const invalid of [
+    { id: 8, name, createdAt },
+    { name },
+    { name, createdAt: '2025-04-01T12:34:57Z' },
+    { name: 'other', createdAt },
+  ]) assert.equal(trend(invalid).change, null);
+});
+
+test('missing exact baselines stay unknown, zero and negative growth remain measurable', () => {
+  const start = '2024-02-29';
+  const end = '2024-03-30';
+  const history = [
+    { date: start, projects: [{ id: 1, stars: 0 }, { id: 2, stars: 10 }, { id: 3, stars: 8 }] },
+    { date: '2024-03-01', ownedStars: 400, projects: [{ id: 4, stars: 2 }] },
+  ];
+  const trend = repo => starTrend(history, start, end, 8, repo);
+  for (const repo of [{ id: 4 }, { id: 5 }, undefined]) {
+    assert.equal(trend(repo).change, null);
+    assert.equal(trend(repo).percent, null);
   }
+  assert.equal(trend({ id: 1 }).change, 8);
+  assert.equal(trend({ id: 1 }).percent, null);
+  assert.equal(trend({ id: 2 }).change, -2);
+  assert.equal(trend({ id: 2 }).percent, '-20.0');
+  assert.equal(trend({ id: 3 }).change, 0);
+  assert.equal(trend({ id: 3 }).percent, '0.0');
+});
+
+test('only same-day ranks and comparisons with the matching GitHub star total are visible', () => {
+  const input = structuredClone(snapshot);
+  const stale = { ...world, measuredAt: '2026-01-14T23:59:59Z', status: 'cached' };
+  const match = { ...world, stars: input.metrics.ownedStars };
+  input.ranking.gitRanks.uk = stale;
+  input.ranking.gitRanks.comparisons = { india: match, usa: world, china: { ...stale, stars: match.stars } };
+  const result = dashboard(input, [], []);
+  assert.deepEqual(result.world, world);
+  assert.equal(result.uk, null);
+  assert.deepEqual(result.benchmarks.filter(row => row.entry), [{ label: 'India', entry: match }]);
 });

@@ -1,179 +1,110 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 
-import { finalizeSnapshot } from '../scripts/lib/model.mjs';
-import { escapeXml, renderPublicBuilderSvg } from '../scripts/lib/svg.mjs';
-import { renderPublicWorkSvg } from '../scripts/lib/work-svg.mjs';
+import { readJson } from '../scripts/lib/assets.mjs';
+import { sparkline } from '../scripts/lib/charts.mjs';
+import { dashboard, starTrend } from '../scripts/lib/dashboard.mjs';
 import { renderProfileSvg } from '../scripts/lib/profile-svg.mjs';
+import { number } from '../scripts/lib/svg.mjs';
 import { THEMES } from '../scripts/lib/theme.mjs';
 
-const snapshot = finalizeSnapshot(
-  {
-    profile: {
-      login: 'rohitg00',
-      name: 'Rohit <Ghumare>',
-      followers: 5958,
-      originalRepositoryCount: 104,
-    },
-    metrics: {
-      ownedStars: 95016,
-      commits: 420,
-      pullRequests: 92,
-      issues: 31,
-      reviews: 118,
-      windowDays: 365,
-    },
-    ranking: {
-      followerWorld: { position: 730 },
-      topProjectWorld: { position: 110 },
-    },
-    topRepositories: [
-      {
-        name: 'ai-engineering-from-scratch',
-        stars: 48052,
-        language: 'Python',
-      },
-    ],
-    ecosystemOrganizations: [
-      { login: 'iii-hq', mergedPullRequests: 36, relationship: 'merged-public-prs' },
-    ],
-  },
-  null,
-  new Date('2026-08-24T12:00:00Z'),
-);
+const withoutImages = svg => svg.replaceAll(/<image [^>]+>/g, '');
 
-test('XML text is escaped', () => {
-  assert.equal(escapeXml('<private & hidden>'), '&lt;private &amp; hidden&gt;');
+const snapshot = await readJson('data/profile.json');
+const history = await readJson('data/public-profile-history.json');
+const projects = await readJson('data/project-history.json');
+const data = dashboard(snapshot, history, projects);
+
+test('the four dashboard variants render the same current stats and all measured series', () => {
+  const charts = [data.trend, ...data.projects.map(repo => repo.trend)].filter(t => t.change !== null);
+  for (const compact of [true, false]) {
+    const light = renderProfileSvg(data, { compact });
+    const dark = renderProfileSvg(data, { compact, theme: 'dark' });
+    const stripPalette = svg => withoutImages(svg).replaceAll(/#[a-f\d]{6}/gi, '');
+    assert.ok(stripPalette(light) === stripPalette(dark));
+    for (const color of Object.values(THEMES.dark)) assert.ok(dark.includes(color));
+    assert.ok(light.includes(compact ? 'width="540"' : 'width="1120"'));
+    assert.ok(light.includes('Top projects') && light.includes('Public activity'));
+    assert.ok(light.includes('Star rankings') && light.includes('Worldwide'));
+    assert.doesNotMatch(withoutImages(light), /FIG[_ .-]?\d|builder index|custom score|country comparisons|No language data|net 30d/i);
+    assert.ok(light.includes(number(snapshot.metrics.ownedStars)));
+    for (const repo of data.projects) {
+      assert.ok(light.includes(`aria-label="${repo.name}"`));
+      assert.ok(light.includes(`>${number(repo.stars)}${compact ? ' stars' : ''}</text>`));
+    }
+    assert.equal([...light.matchAll(/class="star-trend"/g)].length, charts.length);
+    assert.doesNotMatch(withoutImages(light), /selected contributions|sum of merged pr diffs|<script|href="https?:/i);
+    assert.ok(!/NaN|Infinity|undefined/.test(withoutImages(light)));
+  }
 });
 
-test('SVG renders public signals without invalid numeric values', () => {
-  const svg = renderPublicBuilderSvg(snapshot, [
-    { date: '2026-08-23', builderIndex: snapshot.builderIndex.score - 1 },
-    { date: '2026-08-24', builderIndex: snapshot.builderIndex.score },
-  ]);
-
-  assert.match(svg, /^<svg/);
-  assert.match(svg, /PUBLIC DATA ONLY/);
-  assert.match(svg, /ECOSYSTEM REACH/);
-  assert.match(svg, /Rohit &lt;Ghumare&gt;/);
-  assert.doesNotMatch(svg, /iii-hq\/workers|TOP PUBLIC WORK|RECENT PUBLIC ACTIVITY/);
-  assert.doesNotMatch(svg, /undefined|NaN|<private/);
+test('the stack and both contribution groups render self-contained logos with accessible names', async () => {
+  const config = await readJson('config/profile.json');
+  const sample = { ...data, communityRoles: config.communityRoles, ecosystemOrganizations: config.contributionHighlights };
+  for (const compact of [false, true]) {
+    const icons = theme => {
+      const svg = renderProfileSvg(sample, { compact, theme });
+      assert.ok(svg.includes('Companies') && svg.includes('Open-source projects'));
+      assert.doesNotMatch(withoutImages(svg), /class="caption"|Motia|Cerbos/);
+      assert.ok(svg.includes('aria-label="Google"') && svg.includes('<title>Google Developer Expert</title>'));
+      assert.ok(svg.includes('aria-label="iii"'));
+      const sources = [...svg.matchAll(/<image aria-label="([^"]+)" href="([^"]+)"/g)];
+      assert.deepEqual(sources.map(m => m[1]), [...config.techStack, ...config.communityRoles.map(item => item.label), ...config.contributionHighlights.map(item => item.label)]);
+      for (const [, name, uri] of sources) {
+        assert.match(uri, /^data:image\/(svg\+xml|png);base64,/, name);
+        if (!uri.includes('svg+xml')) continue;
+        const vector = Buffer.from(uri.split(',')[1], 'base64').toString();
+        assert.match(vector, /^<svg\b/);
+        assert.doesNotMatch(vector, /<script|<foreignObject|\bhref\s*=\s*(?!["']#)|\bon\w+=/i);
+      }
+      return Object.fromEntries(sources.map(([, label, uri]) => [label, uri]));
+    };
+    const light = icons('light');
+    const dark = icons('dark');
+    for (const name of ['Rust', 'GitHub', 'MCP']) assert.ok(light[name] !== dark[name]);
+    assert.ok(!renderProfileSvg({ ...data, ecosystemOrganizations: [], communityRoles: [] }, { compact }).includes('Companies'));
+  }
 });
 
-test('cached creator ranks show their own date and growth uses a previous day', () => {
-  const cached = {
-    ...snapshot,
-    ranking: {
-      ...snapshot.ranking,
-      gitRanksCreator: { status: 'cached', measuredAt: '2026-08-01T00:00:00Z', position: 80, stars: 103211, topPercent: .01, rankedProfiles: '1.6M', monthlyChange: 14 },
-    },
+test('charts use observation dates for horizontal spacing and handle zero and negative growth', () => {
+  const start = '2026-11-13';
+  const end = '2026-12-13';
+  const points = [{ date: start, ownedStars: 10 }, { date: '2026-11-23', ownedStars: 15 }];
+  const chart = (history, total) => sparkline(starTrend(history, start, end, total), 0, 0, 300, 60, THEMES.light);
+  assert.match(chart(points, 20), /M0.00,60.00 L100.00,30.00 L300.00,0.00/);
+  assert.match(chart(points.slice(0, 1), 10), /M0.00,30.00 L300.00,30.00/);
+  assert.match(chart(points.slice(0, 1), 5), /M0.00,0.00 L300.00,60.00/);
+  assert.equal(chart(points.slice(1), 20), '');
+});
+
+test('missing ranks and missing baselines do not produce fake figures', () => {
+  const sample = structuredClone(snapshot);
+  sample.profile.name = 'Rohit <A & B>';
+  sample.ranking.followerWorld.position = null;
+  sample.ranking.gitRanks = { world: null, uk: null, comparisons: { india: null } };
+  const svg = renderProfileSvg(dashboard(sample, [], []));
+  assert.ok(svg.includes('Rohit &lt;A &amp; B&gt;'));
+  assert.ok(svg.includes('GitRanks unavailable'));
+  assert.doesNotMatch(withoutImages(svg), /NaN|undefined|star-trend|<A & B>|indexed stars|Where my stars would rank|class="rank"|in 30 days/);
+});
+
+test('published positions and country comparisons stay distinct, including when one board fails', () => {
+  const example = {
+    ...data,
+    world: { position: 68, stars: 134000 },
+    uk: { position: 3, stars: 134000 },
+    benchmarks: [
+      { label: 'India', entry: { position: 1 } },
+      { label: 'China', entry: { position: 8 } },
+      { label: 'US', entry: { position: 18 } },
+    ],
   };
-  for (const compact of [false, true]) {
-    const svg = renderPublicBuilderSvg(cached, [
-      { date: '2026-08-23', ownedStars: 94016, followers: 5800 },
-      { date: '2026-08-24', ownedStars: 95016, followers: 5958 },
-    ], { compact });
-    assert.match(svg, /CACHED · 01 Aug 2026/);
-    assert.match(svg, /\+1,000 since 23 Aug/);
-    assert.doesNotMatch(svg, /LIVE|undefined|NaN/);
-  }
-});
-
-test('work panels handle missing language and contribution data without invalid output', () => {
-  for (const compact of [false, true]) {
-    const svg = renderPublicWorkSvg({ ...snapshot, techStack: ['Python', 'Rust'] }, { compact });
-    assert.match(svg, /TECH STACK/);
-    assert.match(svg, /No language breakdown reported/);
-    assert.match(svg, /No public merged contributions found/);
-    assert.doesNotMatch(svg, /undefined|NaN/);
-  }
-});
-
-test('contribution panels identify all-time merged counts and PR diff totals', () => {
-  for (const compact of [false, true]) {
-    const svg = renderPublicWorkSvg({
-      ...snapshot,
-      recentContributions: [{
-        nameWithOwner: 'public/repo', scope: 'all-time', mergedPullRequests: 206,
-        additions: 1234, deletions: 56, stars: 100, forks: 10,
-        lastMergedAt: '2026-09-04T00:00:00Z',
-      }],
-    }, { compact });
-    assert.match(svg, /206 MERGED PRs \/ ALL TIME/);
-    assert.match(svg, /SUM OF MERGED PR DIFFS/);
-    assert.doesNotMatch(svg, /current calendar year|undefined|NaN/);
-  }
-});
-
-test('dark panels preserve layout and content while changing the palette', () => {
-  for (const compact of [false, true]) {
-    const renderers = [
-      theme => renderPublicBuilderSvg(snapshot, [], { compact, theme }),
-      theme => renderPublicWorkSvg(snapshot, { compact, theme }),
-    ];
-    for (const render of renderers) {
-      const light = render('light');
-      const dark = render('dark');
-      for (const color of [THEMES.dark.ink, THEMES.dark.blue, THEMES.dark.paper]) {
-        assert.ok(dark.includes(color));
-      }
-      assert.deepEqual(dark.match(/<text\b[^>]*>.*?<\/text>/g), light.match(/<text\b[^>]*>.*?<\/text>/g));
-      assert.deepEqual(dark.match(/\bd="[^"]*"/g), light.match(/\bd="[^"]*"/g));
-      assert.equal(dark.match(/viewBox="[^"]*"/)[0], light.match(/viewBox="[^"]*"/)[0]);
-      assert.doesNotMatch(dark, /undefined|NaN/);
-    }
-  }
-});
-
-test('continuous profile keeps section typography isolated and has one footer', () => {
-  for (const compact of [false, true]) {
-    for (const theme of ['light', 'dark']) {
-      const svg = renderProfileSvg(snapshot, [], { compact, theme });
-      assert.match(svg, /#profile-overview \.label \{/);
-      assert.match(svg, /#profile-work \.label \{/);
-      assert.doesNotMatch(svg, /^\s*(?:text|\.label|\.note) \{/m);
-      assert.equal((svg.match(/SOURCE \/ PUBLIC GITHUB DATA/g) ?? []).length, 1);
-      assert.equal((svg.match(/REFRESHED /g) ?? []).length, 1);
-      assert.doesNotMatch(svg, /pixel-rule|undefined|NaN/);
-      assert.match(svg, /ECOSYSTEM REACH/);
-      assert.match(svg, /TECH STACK/);
-    }
-  }
-});
-
-test('extra tech-stack chips fit inside the canvas and above the following sections', () => {
-  for (const count of [5, 6, 7, 11, 16]) {
-    for (const compact of [false, true]) {
-      for (const theme of ['light', 'dark']) {
-        const techStack = Array.from({ length: count }, (_, index) => `Tech ${index + 1}`);
-        const svg = renderPublicWorkSvg({ ...snapshot, techStack }, { compact, theme });
-        const [, width, height] = svg.match(/viewBox="0 0 (\d+) (\d+)"/).map(Number);
-        const chips = [...svg.matchAll(/<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="44"/g)];
-        const ruleY = Number(svg.match(/<line[^>]*y1="([\d.]+)"[^>]*stroke-width="\.8"/)[1]);
-        const headingY = Number(svg.match(/<text[^>]*y="([\d.]+)"[^>]*>FIG_005/)[1]);
-        assert.equal(chips.length, count);
-        assert.ok(ruleY < headingY && headingY < height);
-        for (const [, x, y, chipWidth] of chips) {
-          assert.ok(Number(x) >= 0 && Number(x) + Number(chipWidth) <= width);
-          assert.ok(Number(y) >= 0 && Number(y) + 44 < ruleY);
-        }
-      }
-    }
-  }
-});
-
-test('all country comparisons show their own score and cached date in both sizes and themes', () => {
-  const positions = Object.fromEntries(['World', 'India', 'USA', 'UK', 'China'].map((label, index) => [label.toLowerCase(), { label, position: index + 1 }]));
-  const data = { ...snapshot, ranking: { ...snapshot.ranking, creatorBenchmarks: {
-    status: 'cached', measuredAt: '2026-08-01T00:00:00Z', measuredValue: 90000, positions,
-  } } };
-  for (const compact of [false, true]) for (const theme of ['light', 'dark']) {
-    const svg = renderProfileSvg(data, [], { compact, theme });
-    for (const label of ['WORLD', 'INDIA', 'USA', 'UK', 'CHINA']) assert.ok(svg.includes(`>${label}</text>`));
-    for (let position = 1; position <= 5; position++) assert.ok(svg.includes(`aria-label="#${position}"`));
-    assert.match(svg, /90,000 OWNED STARS/);
-    assert.match(svg, /CACHED · 01 Aug 2026/);
-    assert.match(svg, /Score comparisons, not residency-based ranks/);
-    assert.doesNotMatch(svg, /undefined|NaN/);
+  for (const compact of [true, false]) {
+    const svg = withoutImages(renderProfileSvg(example, { compact }));
+    assert.match(svg, /class="rank"[^>]*>#68<.*class="rank"[^>]*>#3<.*GitRanks · 134,000 stars/s);
+    assert.match(svg, /Where my stars would rank.*>#1<.*>India<.*>#8<.*>China<.*>#18<.*>US</s);
+    const partial = renderProfileSvg({ ...example, uk: null, benchmarks: [{ label: 'US', entry: null }] }, { compact });
+    assert.match(partial, />#68</);
+    assert.doesNotMatch(partial, />#3<|>#18<|Where my stars would rank/);
   }
 });

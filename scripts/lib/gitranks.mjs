@@ -1,61 +1,70 @@
-const CREATOR_DESCRIPTION = 'Counts stars on repositories owned by the profile.';
+const isCount = value => Number.isSafeInteger(value) && value >= 0;
 
-function renderedText(node) {
-  if (typeof node === 'string') return node.startsWith('$') ? '' : node;
-  if (typeof node === 'number') return String(node);
-  if (!Array.isArray(node)) return '';
-  if (node[0] === '$' && node.length === 4) return renderedText(node[3]?.children);
-  return node.map(renderedText).join(' ');
+function leaderboard(text, source, country) {
+  const lines = text.split(/\r?\n/).map(line => line.trim());
+  const title = country ? `${country} Stars Ranking` : 'Stars Ranking';
+  const header = lines.indexOf('| Rank | Login | Location | Stars |');
+  if (lines[0] !== `Title: ${title}` || !lines.includes(`URL Source: ${source.replace('https:', 'http:')}`)
+    || !lines.includes(`Final URL: ${source}`) || header < 0 || lines[header + 1] !== '| --- | --- | --- | --- |') {
+    throw new Error('Unexpected leaderboard');
+  }
+  const rows = [];
+  for (const line of lines.slice(header + 2)) {
+    if (!line.startsWith('|')) break;
+    // Locations can contain pipes, so read scores from the right.
+    const cells = line.split('|').map(cell => cell.trim());
+    const position = Number(cells[1].match(/^(\d+)(?:[↑↓]\d+)?$/)?.[1]);
+    const value = cells.at(-2);
+    const stars = cells.length >= 6 && line.endsWith('|') && /^(?:\d+|\d{1,3}(?:,\d{3})+)$/.test(value)
+      ? Number(value.replaceAll(',', '')) : NaN;
+    rows.push({ position, login: cells[2], stars });
+  }
+  return rows;
 }
 
-export function parseGitRanksCreator(html) {
-  const chunks = [...html.matchAll(/self\.__next_f\.push\((\[1,"(?:\\.|[^"\\])*"\])\)/g)]
-    .map(match => JSON.parse(match[1])[1]).join('');
-  const cards = chunks.split('\n').filter(line => line.includes(CREATOR_DESCRIPTION));
-  for (const card of cards) {
-    let tree;
+function publishedRank(rows, username) {
+  const label = `${username}](https://gitranks.com/profile/${username})`;
+  const matches = rows.filter(({ login }) => login === `[${label}` || login?.endsWith(`)${label}`));
+  if (matches.length !== 1) return null;
+  const { position, stars } = matches[0];
+  return position === rows.indexOf(matches[0]) + 1 && position <= 100 && isCount(stars)
+    ? { position, stars } : null;
+}
+
+function comparison(rows, stars) {
+  if (!isCount(stars) || rows.length !== 100 || rows.at(-1).stars > stars
+    || rows.some((row, i) => row.position !== i + 1 || !isCount(row.stars))) return null;
+  return { position: 1 + rows.filter(row => row.stars > stars).length, stars };
+}
+
+function cached(previous, source, now) {
+  if (previous?.source !== source || !['fresh', 'cached'].includes(previous.status)
+    || !isCount(previous.position) || previous.position < 1 || previous.position > 100
+    || !isCount(previous.stars) || typeof previous.measuredAt !== 'string'
+    || !(Date.parse(previous.measuredAt) <= now.getTime())) return null;
+  return { ...previous, status: 'cached' };
+}
+
+export async function refreshGitRanks(config, ownedStars, previous, now = new Date(), fetcher = fetch) {
+  const targets = [{ key: 'world' }, ...config.creatorBenchmarkCountries];
+  const entries = await Promise.all(targets.map(async ({ key, path }) => {
+    const source = path ? `https://gitranks.com/country/${encodeURIComponent(path)}/stars/1` : 'https://gitranks.com/by/stars/1';
+    const direct = key === 'world' || key === 'uk';
     try {
-      tree = JSON.parse(card.slice(card.indexOf(':') + 1));
+      const response = await fetcher(`https://r.jina.ai/${source.replace('https:', 'http:')}`, {
+        headers: { Accept: 'text/plain', 'X-No-Cache': 'true', 'User-Agent': 'rohitg00-profile-rank' },
+        signal: AbortSignal.timeout(45_000),
+      });
+      if (!response.ok) throw new Error('Unavailable');
+      const rows = leaderboard(await response.text(), source, path);
+      const rank = direct ? publishedRank(rows, config.username) : comparison(rows, ownedStars);
+      if (rank) return [key, { ...rank, source, measuredAt: now.toISOString(), status: 'fresh' }];
     } catch {
-      continue;
+      // Each board can be unavailable independently.
     }
-    const content = renderedText(tree).replace(/\s+/g, ' ');
-    const position = content.match(/Position:\s*([\d,]+)\s*\/\s*([\d.]+[MK]?)/);
-    const percentile = content.match(/Top\s*([\d.]+)\s*% of all ranked profiles/);
-    const movement = content.match(/This month change:\s*([↑↓])\s*([\d,]+)/);
-    const stars = content.match(/Total\s*star\s*s:\s*([\d,]+)/);
-    if (!position || !percentile || !stars) continue;
-    const result = {
-      position: Number(position[1].replaceAll(',', '')),
-      rankedProfiles: position[2],
-      topPercent: Number(percentile[1]),
-      monthlyChange: movement ? Number(movement[2].replaceAll(',', '')) * (movement[1] === '↓' ? -1 : 1) : null,
-      stars: Number(stars[1].replaceAll(',', '')),
-    };
-    if (result.position > 0 && result.topPercent > 0 && result.topPercent <= 100 && result.stars >= 0) return result;
-  }
-  throw new Error('GitRanks creator ranking could not be verified.');
-}
-
-export async function fetchGitRanksCreator(username, now = new Date()) {
-  const source = `https://gitranks.com/profile/${encodeURIComponent(username)}/ranks`;
-  const response = await fetch(`https://r.jina.ai/${source}`, {
-    headers: { 'X-No-Cache': 'true', 'X-Respond-With': 'html', 'User-Agent': 'rohitg00-profile-rank' },
-    signal: AbortSignal.timeout(45_000),
-  });
-  if (!response.ok) throw new Error(`GitRanks profile fetch failed with ${response.status}.`);
-  return { ...parseGitRanksCreator(await response.text()), source, measuredAt: now.toISOString(), status: 'fresh' };
-}
-
-export async function refreshGitRanksCreator(username, previous, now = new Date(), fetcher = fetchGitRanksCreator) {
-  try {
-    return await fetcher(username, now);
-  } catch (error) {
-    console.warn(`GitRanks creator refresh skipped: ${error.message}`);
-    if (Number.isFinite(previous?.position) && previous.position > 0
-      && typeof previous.measuredAt === 'string' && Number.isFinite(Date.parse(previous.measuredAt))) {
-      return { ...previous, status: 'cached' };
-    }
-    return { status: 'unavailable', measuredAt: null };
-  }
+    const prior = direct ? previous?.[key] : previous?.comparisons?.[key];
+    return [key, cached(prior, source, now)];
+  }));
+  const { world, uk, ...comparisons } = Object.fromEntries(entries);
+  return { world, uk, comparisons };
 }
