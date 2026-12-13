@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135178,
+    "ownedStars": 135179,
     "commits": 7547,
     "pullRequests": 2008,
     "issues": 296,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 222,
-      "measuredValue": 83117,
+      "measuredValue": 83118,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83117,
-      "forks": 14975,
+      "stars": 83118,
+      "forks": 14970,
       "updatedAt": "2026-12-13T02:14:53Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -189,7 +189,7 @@
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
       "stars": 30902,
-      "forks": 2764,
+      "forks": 2765,
       "updatedAt": "2026-12-13T01:44:29Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
@@ -235,7 +235,7 @@
       "nameWithOwner": "rohitg00/pro-workflow",
       "url": "https://github.com/rohitg00/pro-workflow",
       "stars": 2985,
-      "forks": 299,
+      "forks": 300,
       "updatedAt": "2026-12-12T19:21:11Z",
       "createdAt": "2026-02-01T19:47:29Z",
       "languages": [
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 600,
-      "forks": 4315,
+      "forks": 4316,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "e71cb73d26f3dc4fbdc15175dcfd9a1fb8f6c278d689194ef6537746fa34fc88",
-  "generatedAt": "2026-12-13T05:48:28.637Z"
+  "fingerprint": "b275e1bc1891660a5df382b8c6bf10f0840a5a876bb65471b54ee990a17f3352",
+  "generatedAt": "2026-12-13T06:30:04.798Z"
 }
