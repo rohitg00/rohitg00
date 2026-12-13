@@ -1622,18 +1622,12 @@
     "builderIndex": 97.7,
     "followerRank": 527,
     "topProjectRank": 221,
-    "gitRanksCreatorRank": 64,
-    "creatorBenchmarkRanks": {
-      "world": 63,
-      "india": 1,
-      "usa": 18,
-      "uk": 2,
-      "china": 9
-    },
+    "gitRanksCreatorRank": 62,
     "followers": 7944,
     "ownedStars": 135212,
-    "commits": 7558,
-    "pullRequests": 2019,
+    "ownedForks": 23823,
+    "commits": 7577,
+    "pullRequests": 2028,
     "issues": 296,
     "reviews": 83
   }
