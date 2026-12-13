@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 2,
+  "profile": {
+    "login": "rohitg00",
+    "name": "Rohit Ghumare",
+    "followers": 7940,
+    "originalRepositoryCount": 104
+  },
+  "metrics": {
+    "ownedStars": 135152,
+    "commits": 7503,
+    "pullRequests": 1997,
+    "issues": 296,
+    "reviews": 83,
+    "windowDays": 365,
+    "windowStart": "2025-12-13",
+    "windowEnd": "2026-12-13"
+  },
+  "repositories": [
+    {
+      "name": "agentmemory",
+      "stars": 30895,
+      "forks": 2762
+    },
+    {
+      "name": "ai-engineering-from-scratch",
+      "stars": 83102,
+      "forks": 14977
+    },
+    {
+      "name": "kubectl-mcp-server",
+      "stars": 976,
+      "forks": 188
+    },
+    {
+      "name": "pro-workflow",
+      "stars": 2985,
+      "forks": 299
+    },
+    {
+      "name": "skills",
+      "stars": 12,
+      "forks": 3
+    }
+  ],
+  "essays": [
+    {
+      "title": "Inside the Freehand Harness: A Shell, a Transcript File, and a Meter",
+      "url": "https://rohitghumare.com/blog/inside-the-freehand-harness/",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Gemini 4 Carbon Doubled. Caching Cannot Buy It Back.",
+      "url": "https://rohitghumare.com/blog/gemini-4-launch-discount-ends/",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Nano Banana 3 in Practice: Edit One Piece, Keep the Rest",
+      "url": "https://rohitghumare.com/blog/nano-banana-3-in-practice/",
+      "date": "2026-12-08"
+    }
+  ],
+  "fingerprint": "928f1cb65116cc61b55e5db8dcd777418219ab4043f28da9027b30dd352f1036",
+  "generatedAt": "2026-12-13T00:13:05.951Z"
+}

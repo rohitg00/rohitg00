@@ -9,10 +9,10 @@ function luminance(hex) {
   return channels[0] * .2126 + channels[1] * .7152 + channels[2] * .0722;
 }
 
-test('body, accent and diff text meet 4.5:1 contrast against each theme background', () => {
+test('text, chart and gradient descent markers meet 4.5:1 contrast against each theme background', () => {
   for (const [name, theme] of Object.entries(THEMES)) {
     const background = luminance(theme.paper);
-    for (const key of ['ink', 'blue', 'positive', 'negative']) {
+    for (const key of ['ink', 'blue', 'accent']) {
       const foreground = luminance(theme[key]);
       const contrast = (Math.max(foreground, background) + .05) / (Math.min(foreground, background) + .05);
       assert.ok(contrast >= 4.5, `${name} ${key}: ${contrast.toFixed(2)}:1`);

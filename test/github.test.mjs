@@ -2,18 +2,49 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 
-import {
-  aggregateMergedContributionOrganizations,
-  composeEcosystemOrganizations,
-  sumPublicContributions,
-  languageShares,
-  recentContributionRepositories,
-  summarizeRepositoryContributions,
-} from '../scripts/lib/github.mjs';
+import { fetchPublicGitHubProfile, sumPublicContributions } from '../scripts/lib/github.mjs';
 
 const contributionFixture = JSON.parse(
   await readFile(new URL('./fixtures/contributions.json', import.meta.url), 'utf8'),
 );
+
+const config = { username: 'rohitg00', activityWindowDays: 365 };
+const now = new Date('2026-12-13T00:05:00Z');
+const profile = { login: config.username, name: 'Rohit Ghumare', followers: 7900 };
+const contributions = {
+  commitContributionsByRepository: contributionFixture,
+  pullRequestContributionsByRepository: contributionFixture.slice(0, 1),
+  issueContributionsByRepository: contributionFixture.slice(1),
+  pullRequestReviewContributionsByRepository: [],
+};
+const graphql = { data: { user: { contributionsCollection: contributions } } };
+
+function repository(id, overrides = {}) {
+  return {
+    id, owner: { login: 'RohitG00' }, name: `repo-${id}`, stargazers_count: 10, forks_count: 5,
+    visibility: 'public', private: false, fork: false, archived: false, ...overrides,
+  };
+}
+
+function mockApi(repositories, result = graphql) {
+  return async (endpoint, token, body) => {
+    assert.equal(token, 'mock-token');
+    if (endpoint === '/users/rohitg00') return { ...profile, email: 'ignore@example.org' };
+    if (endpoint === 'graphql') {
+      assert.match(body.query, /query PublicContributions/);
+      assert.deepEqual(body.variables, { login: config.username, from: '2025-12-13T00:05:00.000Z', to: now.toISOString() });
+      return result;
+    }
+    const url = new URL(endpoint, 'https://api.github.com');
+    assert.equal(url.pathname, '/users/rohitg00/repos');
+    assert.equal(url.searchParams.get('type'), 'owner');
+    assert.equal(url.searchParams.get('sort'), 'created');
+    assert.equal(url.searchParams.get('direction'), 'asc');
+    assert.equal(url.searchParams.get('per_page'), '100');
+    const page = Number(url.searchParams.get('page'));
+    return repositories.slice((page - 1) * 100, page * 100);
+  };
+}
 
 test('contribution totals include only explicitly public repositories', () => {
   const rows = [
@@ -23,159 +54,62 @@ test('contribution totals include only explicitly public repositories', () => {
     { contributions: { totalCount: 400 } },
   ];
   assert.equal(sumPublicContributions(rows), 8);
-  assert.equal(sumPublicContributions(), 0);
+  assert.equal(sumPublicContributions([]), 0);
 });
 
-test('contributed organization marks require a merged public pull request', () => {
-  const organizations = aggregateMergedContributionOrganizations(
-    [
-      {
-        mergedAt: '2025-06-11T08:57:00Z',
-        repository: {
-          nameWithOwner: 'microsoft/mcp-for-beginners',
-          visibility: 'PUBLIC',
-          url: 'https://github.com/microsoft/mcp-for-beginners',
-          stargazerCount: 1000,
-          owner: {
-            __typename: 'Organization',
-            login: 'microsoft',
-            avatarUrl: 'https://avatars.example/microsoft',
-            url: 'https://github.com/microsoft',
-          },
-        },
-      },
-      {
-        mergedAt: '2026-08-24T10:00:00Z',
-        repository: {
-          nameWithOwner: 'modelcontextprotocol/registry',
-          visibility: 'PUBLIC',
-          url: 'https://github.com/modelcontextprotocol/registry',
-          stargazerCount: 5000,
-          owner: {
-            __typename: 'Organization',
-            login: 'modelcontextprotocol',
-            avatarUrl: 'https://avatars.example/mcp',
-            url: 'https://github.com/modelcontextprotocol',
-          },
-        },
-      },
-      {
-        mergedAt: null,
-        repository: {
-          nameWithOwner: 'anthropics/anthropic-cookbook',
-          visibility: 'PUBLIC',
-          url: 'https://github.com/anthropics/anthropic-cookbook',
-          stargazerCount: 30000,
-          owner: {
-            __typename: 'Organization',
-            login: 'anthropics',
-            avatarUrl: 'https://avatars.example/anthropic',
-            url: 'https://github.com/anthropics',
-          },
-        },
-      },
-    ],
-    'rohitg00',
-    5,
-    {
-      priorityLogins: ['microsoft', 'modelcontextprotocol'],
-    },
-  );
-
-  assert.deepEqual(organizations.map(({ login }) => login), ['microsoft', 'modelcontextprotocol']);
-  assert.equal(organizations[0].mergedPullRequests, 1);
-});
-
-test('merged PR organization aggregation rejects private and unknown visibility', () => {
-  const nodes = ['PRIVATE', 'INTERNAL', undefined].map((visibility) => ({
-    mergedAt: '2026-09-25T10:00:00Z',
-    repository: {
-      nameWithOwner: 'private-org/private-project', visibility,
-      owner: { __typename: 'Organization', login: 'private-org' },
-    },
-  }));
-  assert.deepEqual(aggregateMergedContributionOrganizations(nodes, 'rohitg00', 7), []);
-});
-
-test('ecosystem marks collapse duplicate logos and include public affiliations', () => {
-  const marks = composeEcosystemOrganizations(
-    [
-      { login: 'iii-hq', avatarUrl: 'https://avatars.example/iii-hq?v=4' },
-      { login: 'iii-experimental', avatarUrl: 'https://avatars.example/iii-experimental?v=4' },
-    ],
-    [
-      {
-        login: 'GoogleCloudPlatform',
-        avatarUrl: 'https://avatars.example/google-cloud',
-        relationship: 'Google Developer Expert (Cloud & GenAI)',
-      },
-    ],
-    7,
-  );
-
-  assert.deepEqual(marks.map(({ login }) => login), ['iii-hq', 'GoogleCloudPlatform']);
-});
-
-function mergedContribution(name, at, visibility = 'PUBLIC') {
-  return {
-    id: `${name}:${at}`, mergedAt: at, additions: 12, deletions: 3,
-    repository: {
-      nameWithOwner: name, visibility, owner: { login: name.split('/')[0] },
-      url: `https://github.com/${name}`, stargazerCount: 100, forkCount: 10,
-      primaryLanguage: { name: 'Rust', color: '#dea584' },
-    },
-  };
-}
-
-test('recent contributions span all years and reject private, own and unmerged work', () => {
-  const rows = [
-    mergedContribution('public/older', '2026-01-02T00:00:00Z'),
-    mergedContribution('public/newer', '2026-09-24T00:00:00Z'),
-    mergedContribution('public/newer', '2026-09-25T00:00:00Z'),
-    mergedContribution('rohitg00/own', '2026-09-25T01:00:00Z'),
-    mergedContribution('hidden/repo', '2026-09-25T02:00:00Z', 'PRIVATE'),
-    mergedContribution('unknown/repo', '2026-09-25T02:00:00Z', null),
-    mergedContribution('public/lastyear', '2025-12-30T00:00:00Z'),
-    mergedContribution('public/open', null),
-  ];
-  assert.deepEqual(recentContributionRepositories(rows, 'rohitg00', 5).map(repo => repo.nameWithOwner), ['public/newer', 'public/older', 'public/lastyear']);
-  assert.deepEqual(recentContributionRepositories(rows, 'rohitg00', 1).map(repo => repo.nameWithOwner), ['public/newer']);
-});
-
-test('contribution counts use the full search count while incomplete line totals remain unavailable', () => {
-  const nodes = [mergedContribution('public/repo', '2025-09-20T00:00:00Z'), mergedContribution('public/repo', '2026-09-25T00:00:00Z')];
-  const complete = summarizeRepositoryContributions(nodes[0].repository, { nodes, totalCount: 2 });
-  assert.equal(complete.scope, 'all-time');
-  assert.equal(complete.mergedPullRequests, 2);
-  assert.equal(complete.additions, 24);
-  assert.equal(complete.deletions, 6);
-  assert.equal(complete.lastMergedAt, '2026-09-25T00:00:00Z');
-  const partial = summarizeRepositoryContributions(nodes[0].repository, { nodes, totalCount: 1020 });
-  assert.equal(partial.mergedPullRequests, 1020);
-  assert.equal(partial.additions, null);
-  assert.equal(partial.deletions, null);
-  const privateNode = mergedContribution('hidden/repo', '2026-09-25T00:00:00Z', 'PRIVATE');
-  assert.equal(summarizeRepositoryContributions(privateNode.repository, { nodes: [privateNode], totalCount: 1 }), null);
-});
-
-test('duplicate PRs cannot inflate diff totals or make partial results look complete', () => {
-  const node = mergedContribution('public/repo', '2026-09-25T00:00:00Z');
-  const complete = summarizeRepositoryContributions(node.repository, { nodes: [node, node], totalCount: 1 });
-  assert.equal(complete.additions, 12);
-  assert.equal(complete.deletions, 3);
-  const partial = summarizeRepositoryContributions(node.repository, { nodes: [node, node], totalCount: 2 });
-  assert.equal(partial.mergedPullRequests, 2);
-  assert.equal(partial.additions, null);
-  assert.equal(partial.deletions, null);
-});
-
-test('language shares use repository code size, preserve colors and handle empty repositories', () => {
-  assert.deepEqual(languageShares({ totalSize: 1000, edges: [
-    { size: 600, node: { name: 'TypeScript', color: '#3178c6' } },
-    { size: 400, node: { name: 'Shell', color: null } },
-  ] }), [
-    { name: 'TypeScript', color: '#3178c6', percentage: 60 },
-    { name: 'Shell', color: '#777777', percentage: 40 },
+test('profile exposes only owned public originals, public aggregates and selected fields', async () => {
+  const api = mockApi([
+    repository(1, { name: 'zebra', description: 'omit me' }),
+    repository(2, { private: true }),
+    repository(3, { visibility: 'internal' }),
+    repository(4, { visibility: undefined }),
+    repository(5, { fork: true }),
+    repository(6, { archived: true }),
+    repository(7, { owner: { login: 'other' } }),
+    repository(8, { owner: undefined }),
+    repository(9, { name: 'Alpha', stargazers_count: 13 }),
   ]);
-  assert.deepEqual(languageShares({ totalSize: 0, edges: [] }), []);
+  assert.deepEqual(await fetchPublicGitHubProfile(config, 'mock-token', now, api), {
+    profile: { ...profile, originalRepositoryCount: 2 },
+    metrics: {
+      ownedStars: 23, commits: 8, pullRequests: 8, issues: 0, reviews: 0,
+      windowDays: 365, windowStart: '2025-12-13', windowEnd: '2026-12-13',
+    },
+    repositories: [{ name: 'Alpha', stars: 13, forks: 5 }, { name: 'zebra', stars: 10, forks: 5 }],
+  });
+});
+
+test('pagination passes 1,000 repositories and counts repeated IDs only once', async () => {
+  const rows = Array.from({ length: 1_000 }, (_, index) => repository(index));
+  rows.push(repository(999), repository(1_000));
+  const snapshot = await fetchPublicGitHubProfile(config, 'mock-token', now, mockApi(rows));
+  assert.equal(snapshot.profile.originalRepositoryCount, 1_001);
+  assert.equal(snapshot.metrics.ownedStars, 10_010);
+  assert.ok(snapshot.repositories.some(repo => repo.name === 'repo-1000'));
+});
+
+test('repeated full pages and missing public counts fail the refresh', async () => {
+  const page = Array.from({ length: 100 }, (_, index) => repository(index));
+  await assert.rejects(fetchPublicGitHubProfile(config, 'mock-token', now, mockApi([...page, ...page])), /repeated/);
+  const incomplete = [repository(1, { stargazers_count: undefined })];
+  await assert.rejects(fetchPublicGitHubProfile(config, 'mock-token', now, mockApi(incomplete)), /metadata/);
+});
+
+test('partial GraphQL responses and unknown users fail the refresh', async () => {
+  for (const result of [{ ...graphql, errors: [{ message: 'incomplete' }] }, { data: { user: null } }]) {
+    await assert.rejects(fetchPublicGitHubProfile(config, 'mock-token', now, mockApi([], result)), /contribution data/);
+  }
+});
+
+test('missing counts cannot replace a valid snapshot with false zeros or NaN', async () => {
+  for (const count of [undefined, null, -1, 1.5, '3']) {
+    assert.throws(() => sumPublicContributions([
+      { repository: { visibility: 'PUBLIC' }, contributions: { totalCount: count } },
+    ]), /contribution count/);
+  }
+  const partial = { data: { user: { contributionsCollection: {} } } };
+  await assert.rejects(fetchPublicGitHubProfile(config, 'mock-token', now, mockApi([], partial)), /contribution data/);
+  const api = mockApi([]);
+  const noFollowers = (path, ...args) => path === '/users/rohitg00' ? {} : api(path, ...args);
+  await assert.rejects(fetchPublicGitHubProfile(config, 'mock-token', now, noFollowers), /follower count/);
 });

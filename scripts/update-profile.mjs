@@ -1,113 +1,35 @@
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
-import { dirname, resolve } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { readFile, writeFile } from 'node:fs/promises';
 
-import { fetchPublicGitHubProfile, resolveGitHubToken } from './lib/github.mjs';
-import { refreshGitRanksCreator } from './lib/gitranks.mjs';
-import { refreshCreatorBenchmarks } from './lib/creator-benchmarks.mjs';
-import { finalizeSnapshot } from './lib/model.mjs';
 import { writeProfileAssets } from './lib/assets.mjs';
+import { refreshEssays } from './lib/essays.mjs';
+import { fetchPublicGitHubProfile, resolveGitHubToken } from './lib/github.mjs';
+import { finalizeSnapshot, updateHistory } from './lib/model.mjs';
 
-const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const configPath = resolve(root, 'config/profile.json');
-const snapshotPath = resolve(root, 'data/public-profile.json');
-const historyPath = resolve(root, 'data/public-profile-history.json');
+const configPath = new URL('../config/profile.json', import.meta.url);
+const snapshotPath = new URL('../data/profile.json', import.meta.url);
+const historyPath = new URL('../data/public-profile-history.json', import.meta.url);
 
-async function readJson(path, fallback = null) {
-  try {
-    return JSON.parse(await readFile(path, 'utf8'));
-  } catch (error) {
-    if (error.code === 'ENOENT') return fallback;
-    throw error;
-  }
-}
-
-function historyEntry(snapshot) {
-  return {
-    date: snapshot.generatedAt.slice(0, 10),
-    builderIndex: snapshot.builderIndex.score,
-    followerRank: snapshot.ranking.followerWorld.position,
-    topProjectRank: snapshot.ranking.topProjectWorld.position,
-    gitRanksCreatorRank: snapshot.ranking.gitRanksCreator?.position ?? null,
-    creatorBenchmarkRanks: Object.fromEntries(
-      Object.entries(snapshot.ranking.creatorBenchmarks?.positions ?? {}).map(([key, value]) => [key, value.position]),
-    ),
-    followers: snapshot.profile.followers,
-    ownedStars: snapshot.metrics.ownedStars,
-    commits: snapshot.metrics.commits,
-    pullRequests: snapshot.metrics.pullRequests,
-    issues: snapshot.metrics.issues,
-    reviews: snapshot.metrics.reviews,
-  };
-}
-
-export function updateHistory(history, snapshot, changed, limit = 365) {
-  if (!changed && history.length) {
-    return history;
-  }
-
-  const entry = historyEntry(snapshot);
-  const next = [...history];
-  const last = next.at(-1);
-  if (last?.date === entry.date) {
-    next[next.length - 1] = entry;
-  } else {
-    next.push(entry);
-  }
-  return next.slice(-limit);
-}
-
-async function main() {
-  const [config, previousSnapshot, previousHistory] = await Promise.all([
-    readJson(configPath),
-    readJson(snapshotPath),
-    readJson(historyPath, []),
-  ]);
-  const token = resolveGitHubToken();
+async function refresh() {
+  const config = JSON.parse(await readFile(configPath, 'utf8'));
+  const previous = JSON.parse(await readFile(snapshotPath, 'utf8'));
+  const history = JSON.parse(await readFile(historyPath, 'utf8'));
   const now = new Date();
-  const publicProfile = await fetchPublicGitHubProfile(config, token, now);
-  [publicProfile.ranking.gitRanksCreator, publicProfile.ranking.creatorBenchmarks] = await Promise.all([
-    refreshGitRanksCreator(config.username, previousSnapshot?.ranking.gitRanksCreator, now),
-    refreshCreatorBenchmarks(
-      publicProfile.metrics.ownedStars,
-      config.creatorBenchmarkCountries,
-      previousSnapshot?.ranking.creatorBenchmarks,
-      now,
-    ),
-  ]);
-  const snapshot = finalizeSnapshot(publicProfile, previousSnapshot, now);
-  const changed = snapshot.fingerprint !== previousSnapshot?.fingerprint;
-  const history = updateHistory(previousHistory, snapshot, changed);
-
-  await mkdir(dirname(snapshotPath), { recursive: true });
-  await writeProfileAssets(root, snapshot, history);
-  await Promise.all([
-    writeFile(snapshotPath, `${JSON.stringify(snapshot, null, 2)}\n`),
-    writeFile(historyPath, `${JSON.stringify(history, null, 2)}\n`),
+  const [profile, essays] = await Promise.all([
+    fetchPublicGitHubProfile(config, resolveGitHubToken(), now),
+    refreshEssays(previous.essays),
   ]);
 
-  console.log(
-    JSON.stringify({
-      changed,
-      generatedAt: snapshot.generatedAt,
-      builderIndex: snapshot.builderIndex.score,
-      followerRank: snapshot.ranking.followerWorld.position,
-      topProjectRank: snapshot.ranking.topProjectWorld.position,
-      gitRanksCreator: snapshot.ranking.gitRanksCreator,
-      creatorBenchmarks: snapshot.ranking.creatorBenchmarks,
-      publicSignals: {
-        commits: snapshot.metrics.commits,
-        pullRequests: snapshot.metrics.pullRequests,
-        issues: snapshot.metrics.issues,
-        reviews: snapshot.metrics.reviews,
-      },
-    }),
-  );
+  const featured = new Set(config.projects.map(project => project.repo));
+  const repositories = profile.repositories.filter(repo => featured.has(repo.name));
+  const snapshot = finalizeSnapshot({ ...profile, repositories, essays }, previous, now);
+  const updatedHistory = updateHistory(history, snapshot);
+  await writeProfileAssets(config, snapshot, updatedHistory);
+  await writeFile(snapshotPath, JSON.stringify(snapshot, null, 2) + '\n');
+  await writeFile(historyPath, JSON.stringify(updatedHistory, null, 2) + '\n');
+  console.log('Profile updated', snapshot.generatedAt, snapshot.metrics);
 }
 
-if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  main().catch((error) => {
-    console.error(error.message);
-    process.exitCode = 1;
-  });
-}
+refresh().catch(error => {
+  console.error(error.message);
+  process.exitCode = 1;
+});
