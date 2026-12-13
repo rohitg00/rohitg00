@@ -7,14 +7,14 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135152,
-    "commits": 7491,
+    "ownedStars": 135155,
+    "commits": 7506,
     "pullRequests": 1999,
     "issues": 296,
     "reviews": 83,
     "windowDays": 365,
-    "windowStart": "2025-12-12",
-    "windowEnd": "2026-12-12"
+    "windowStart": "2025-12-13",
+    "windowEnd": "2026-12-13"
   },
   "ranking": {
     "followerWorld": {
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 222,
-      "measuredValue": 83102,
+      "measuredValue": 83104,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,9 +87,9 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83102,
+      "stars": 83104,
       "forks": 14977,
-      "updatedAt": "2026-12-12T19:56:01Z",
+      "updatedAt": "2026-12-13T00:47:41Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
@@ -189,8 +189,8 @@
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
       "stars": 30895,
-      "forks": 2762,
-      "updatedAt": "2026-12-12T23:36:04Z",
+      "forks": 2763,
+      "updatedAt": "2026-12-13T00:27:44Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
         {
@@ -261,7 +261,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2908,
-      "forks": 1224,
+      "forks": 1225,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -382,12 +382,12 @@
       "url": "https://github.com/modelcontextprotocol",
       "avatarUrl": "https://avatars.githubusercontent.com/u/182288589?v=4",
       "mergedPullRequests": 1,
-      "ecosystemStars": 4221,
+      "ecosystemStars": 4222,
       "repositoryCount": 1,
       "repositories": [
         {
           "nameWithOwner": "modelcontextprotocol/rust-sdk",
-          "stars": 4221,
+          "stars": 4222,
           "url": "https://github.com/modelcontextprotocol/rust-sdk"
         }
       ],
@@ -479,7 +479,7 @@
     {
       "nameWithOwner": "modelcontextprotocol/rust-sdk",
       "url": "https://github.com/modelcontextprotocol/rust-sdk",
-      "stars": 4221,
+      "stars": 4222,
       "forks": 772,
       "language": {
         "name": "Rust",
@@ -495,7 +495,7 @@
       "nameWithOwner": "docker/mcp-registry",
       "url": "https://github.com/docker/mcp-registry",
       "stars": 600,
-      "forks": 4304,
+      "forks": 4305,
       "language": {
         "name": "Go",
         "color": "#00ADD8"
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "eea429f9455d7a632ca937936c498f615e6c7bef21720987c405d1f8e7c91844",
-  "generatedAt": "2026-12-12T23:48:27.631Z"
+  "fingerprint": "a60f0c688f76da95dafa386c176972e3f266c8873a43ebe6b6ad4468cac65e07",
+  "generatedAt": "2026-12-13T00:47:50.484Z"
 }
