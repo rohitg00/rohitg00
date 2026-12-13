@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135196,
+    "ownedStars": 135199,
     "commits": 7547,
     "pullRequests": 2008,
     "issues": 296,
@@ -25,7 +25,7 @@
     },
     "topProjectWorld": {
       "position": 222,
-      "measuredValue": 83128,
+      "measuredValue": 83130,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -87,8 +87,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83128,
-      "forks": 14970,
+      "stars": 83130,
+      "forks": 14971,
       "updatedAt": "2026-12-13T02:14:53Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -234,7 +234,7 @@
       "name": "pro-workflow",
       "nameWithOwner": "rohitg00/pro-workflow",
       "url": "https://github.com/rohitg00/pro-workflow",
-      "stars": 2985,
+      "stars": 2986,
       "forks": 300,
       "updatedAt": "2026-12-12T19:21:11Z",
       "createdAt": "2026-02-01T19:47:29Z",
@@ -561,6 +561,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "0288d274149d1f47ca6295e7cb52cc22714a00ff94a6213855a89e2f7a18c774",
-  "generatedAt": "2026-12-13T08:25:12.293Z"
+  "fingerprint": "e1b03762d715402eab3a1b189dffeeb6905e7a828aa12e1a7d62fab5d4d4443a",
+  "generatedAt": "2026-12-13T08:48:46.629Z"
 }
