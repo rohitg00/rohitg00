@@ -7,8 +7,8 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135271,
-    "ownedForks": 23842,
+    "ownedStars": 135272,
+    "ownedForks": 23843,
     "commits": 7616,
     "issues": 296,
     "reviews": 83,
@@ -26,7 +26,7 @@
     },
     "topProjectWorld": {
       "position": 221,
-      "measuredValue": 83189,
+      "measuredValue": 83190,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -37,14 +37,14 @@
         "stars": 134630,
         "source": "https://gitranks.com/by/stars/1",
         "measuredAt": "2026-12-14T02:28:29.564Z",
-        "status": "fresh"
+        "status": "cached"
       },
       "uk": {
         "position": 2,
         "stars": 134630,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
         "measuredAt": "2026-12-14T02:28:29.564Z",
-        "status": "fresh"
+        "status": "cached"
       },
       "comparisons": {
         "india": {
@@ -52,21 +52,21 @@
           "stars": 135271,
           "source": "https://gitranks.com/country/India/stars/1",
           "measuredAt": "2026-12-14T02:28:29.564Z",
-          "status": "fresh"
+          "status": "cached"
         },
         "usa": {
           "position": 18,
           "stars": 135271,
           "source": "https://gitranks.com/country/United%20States/stars/1",
           "measuredAt": "2026-12-14T02:28:29.564Z",
-          "status": "fresh"
+          "status": "cached"
         },
         "china": {
           "position": 8,
           "stars": 135271,
           "source": "https://gitranks.com/country/China/stars/1",
           "measuredAt": "2026-12-14T02:28:29.564Z",
-          "status": "fresh"
+          "status": "cached"
         }
       }
     }
@@ -77,7 +77,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83189,
+      "stars": 83190,
       "forks": 14987,
       "updatedAt": "2026-12-14T00:34:54Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -254,7 +254,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2911,
-      "forks": 1230,
+      "forks": 1231,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -427,6 +427,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "2f626e5d75929df350002ab61900b6312f7672ddf039e7ebac7cf0d882e6c4c0",
-  "generatedAt": "2026-12-14T02:28:29.564Z"
+  "fingerprint": "cc09276903b9fb8ba85c112731dd53456af4ba50544c31cdb3fad6ba5c6354f7",
+  "generatedAt": "2026-12-14T02:51:08.316Z"
 }
