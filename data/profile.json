@@ -3,12 +3,12 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7950,
+    "followers": 7952,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135314,
-    "ownedForks": 23854,
+    "ownedStars": 135318,
+    "ownedForks": 23855,
     "commits": 7620,
     "issues": 296,
     "reviews": 83,
@@ -20,13 +20,13 @@
   "ranking": {
     "followerWorld": {
       "position": 523,
-      "measuredValue": 7950,
+      "measuredValue": 7952,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 221,
-      "measuredValue": 83217,
+      "measuredValue": 83219,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -36,36 +36,36 @@
         "position": 62,
         "stars": 134630,
         "source": "https://gitranks.com/by/stars/1",
-        "measuredAt": "2026-12-14T11:22:22.503Z",
+        "measuredAt": "2026-12-14T11:48:29.728Z",
         "status": "fresh"
       },
       "uk": {
         "position": 2,
         "stars": 134630,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
-        "measuredAt": "2026-12-14T11:22:22.503Z",
+        "measuredAt": "2026-12-14T11:48:29.728Z",
         "status": "fresh"
       },
       "comparisons": {
         "india": {
           "position": 1,
-          "stars": 135314,
+          "stars": 135318,
           "source": "https://gitranks.com/country/India/stars/1",
-          "measuredAt": "2026-12-14T11:22:22.503Z",
+          "measuredAt": "2026-12-14T11:48:29.728Z",
           "status": "fresh"
         },
         "usa": {
           "position": 18,
-          "stars": 135314,
+          "stars": 135318,
           "source": "https://gitranks.com/country/United%20States/stars/1",
-          "measuredAt": "2026-12-14T11:22:22.503Z",
+          "measuredAt": "2026-12-14T11:48:29.728Z",
           "status": "fresh"
         },
         "china": {
           "position": 8,
-          "stars": 135314,
+          "stars": 135318,
           "source": "https://gitranks.com/country/China/stars/1",
-          "measuredAt": "2026-12-14T11:22:22.503Z",
+          "measuredAt": "2026-12-14T11:48:29.728Z",
           "status": "fresh"
         }
       }
@@ -77,7 +77,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83217,
+      "stars": 83219,
       "forks": 14997,
       "updatedAt": "2026-12-14T10:49:28Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -95,7 +95,7 @@
         {
           "name": "TypeScript",
           "color": "#3178c6",
-          "percentage": 15.4
+          "percentage": 15.3
         },
         {
           "name": "HTML",
@@ -179,7 +179,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30921,
+      "stars": 30922,
       "forks": 2765,
       "updatedAt": "2026-12-14T11:16:09Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -254,7 +254,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2911,
-      "forks": 1232,
+      "forks": 1233,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -280,7 +280,7 @@
       "name": "DevOps_Books",
       "nameWithOwner": "rohitg00/DevOps_Books",
       "url": "https://github.com/rohitg00/DevOps_Books",
-      "stars": 2179,
+      "stars": 2180,
       "forks": 1248,
       "updatedAt": "2025-05-29T16:02:36Z",
       "createdAt": "2022-05-24T10:22:56Z",
@@ -427,6 +427,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "cbd9d17f9d8c455d89ddf0fbd4e5976fade83f71449332c5679b330954d32659",
-  "generatedAt": "2026-12-14T11:22:22.503Z"
+  "fingerprint": "94bba4e2e18b664a154edfc3a4677d190738eab06978f47867cf0d89b71deeb3",
+  "generatedAt": "2026-12-14T11:48:29.728Z"
 }
