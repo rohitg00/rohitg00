@@ -20,13 +20,13 @@
 
 **Project growth from 14 Nov 2026 to 14 Dec 2026**
 
-My 104 public repositories have **135,334 stars** and 23,859 forks. These totals exclude archived repositories and forks of other projects.
+My 104 public repositories have **135,336 stars** and 23,859 forks. These totals exclude archived repositories and forks of other projects.
 
-The 30-day change across all of them was +5,115 stars.
+The 30-day change across all of them was +5,117 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,232 stars (+4,286) · 15,000 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,233 stars (+4,287) · 14,999 forks
 - [agentmemory](https://github.com/rohitg00/agentmemory) · 30,924 stars (+562) · 2,765 forks
-- [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,988 stars (+31) · 300 forks
+- [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,989 stars (+32) · 300 forks
 - [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,911 stars (+71) · 1,232 forks
 - [DevOps_Books](https://github.com/rohitg00/DevOps_Books) · 2,179 stars (+27) · 1,248 forks
 
@@ -38,13 +38,13 @@ I work with Python, TypeScript, Rust, Kubernetes and MCP.
 
 **Community** · [Google Developer Expert](https://rohitghumare.com/)
 
-My public activity over 365 days included 7,633 commits, 2,049 pull requests, 296 issues and 83 reviews.
+My public activity over 365 days included 7,633 commits, 2,050 pull requests, 296 issues and 83 reviews.
 
 **Rankings**
 
 I have 7,952 followers on GitHub.
 
-- [GitRanks · World #62](https://gitranks.com/by/stars/1) with 134,630 indexed stars.
+- [GitRanks · World #62](https://gitranks.com/by/stars/1) with 135,194 indexed stars.
 - [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 134,630 indexed stars.
 - GitHub Search estimates a worldwide rank of 523 by followers, up 20 places in 30 days.
 - GitHub Search estimates a worldwide rank of 221 by stars on my leading project, up 15 places in 30 days.
