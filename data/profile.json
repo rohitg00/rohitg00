@@ -3,12 +3,12 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7953,
+    "followers": 7952,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135374,
-    "ownedForks": 23876,
+    "ownedStars": 135375,
+    "ownedForks": 23878,
     "commits": 7640,
     "issues": 296,
     "reviews": 83,
@@ -20,7 +20,7 @@
   "ranking": {
     "followerWorld": {
       "position": 523,
-      "measuredValue": 7953,
+      "measuredValue": 7952,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
@@ -37,14 +37,14 @@
         "stars": 135194,
         "source": "https://gitranks.com/by/stars/1",
         "measuredAt": "2026-12-15T01:51:33.569Z",
-        "status": "fresh"
+        "status": "cached"
       },
       "uk": {
         "position": 2,
         "stars": 135194,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
         "measuredAt": "2026-12-15T01:51:33.569Z",
-        "status": "fresh"
+        "status": "cached"
       },
       "comparisons": {
         "india": {
@@ -52,21 +52,21 @@
           "stars": 135374,
           "source": "https://gitranks.com/country/India/stars/1",
           "measuredAt": "2026-12-15T01:51:33.569Z",
-          "status": "fresh"
+          "status": "cached"
         },
         "usa": {
           "position": 18,
           "stars": 135374,
           "source": "https://gitranks.com/country/United%20States/stars/1",
           "measuredAt": "2026-12-15T01:51:33.569Z",
-          "status": "fresh"
+          "status": "cached"
         },
         "china": {
           "position": 8,
           "stars": 135374,
           "source": "https://gitranks.com/country/China/stars/1",
           "measuredAt": "2026-12-15T01:51:33.569Z",
-          "status": "fresh"
+          "status": "cached"
         }
       }
     }
@@ -254,7 +254,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2911,
-      "forks": 1236,
+      "forks": 1237,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -280,7 +280,7 @@
       "name": "DevOps_Books",
       "nameWithOwner": "rohitg00/DevOps_Books",
       "url": "https://github.com/rohitg00/DevOps_Books",
-      "stars": 2185,
+      "stars": 2186,
       "forks": 1250,
       "updatedAt": "2025-05-29T16:02:36Z",
       "createdAt": "2022-05-24T10:22:56Z",
@@ -427,6 +427,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "06d55685c0c346a9d272beaa74efb74fc97c541a6791f56b389702d2e3d4f0c9",
-  "generatedAt": "2026-12-15T01:51:33.569Z"
+  "fingerprint": "7a47a7cde097707d233002aeb255100c44bc41ee0027c8abd82fb46a82b0b77a",
+  "generatedAt": "2026-12-15T02:27:40.088Z"
 }
