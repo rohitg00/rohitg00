@@ -24,8 +24,8 @@ My 104 public repositories have **135,391 stars** and 23,886 forks. These totals
 
 The 30-day change across all of them was +5,034 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,267 stars (+4,216) · 15,008 forks
-- [agentmemory](https://github.com/rohitg00/agentmemory) · 30,933 stars (+548) · 2,766 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,268 stars (+4,217) · 15,008 forks
+- [agentmemory](https://github.com/rohitg00/agentmemory) · 30,932 stars (+547) · 2,765 forks
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,989 stars (+31) · 301 forks
 - [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,911 stars (+68) · 1,238 forks
 - [DevOps_Books](https://github.com/rohitg00/DevOps_Books) · 2,187 stars (+35) · 1,253 forks
