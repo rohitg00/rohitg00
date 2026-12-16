@@ -20,7 +20,7 @@
 
 **Project growth from 16 Nov 2026 to 16 Dec 2026**
 
-My 104 public repositories have **135,571 stars** and 23,942 forks. These totals exclude archived repositories and forks of other projects.
+My 104 public repositories have **135,571 stars** and 23,943 forks. These totals exclude archived repositories and forks of other projects.
 
 The 30-day change across all of them was +5,074 stars.
 
@@ -38,11 +38,11 @@ I work with Python, TypeScript, Rust, Kubernetes and MCP.
 
 **Community** · [Google Developer Expert](https://rohitghumare.com/)
 
-My public activity over 365 days included 7,667 commits, 2,052 pull requests, 296 issues and 83 reviews.
+My public activity over 365 days included 7,667 commits, 2,053 pull requests, 296 issues and 83 reviews.
 
 **Rankings**
 
-I have 7,963 followers on GitHub.
+I have 7,962 followers on GitHub.
 
 - [GitRanks · World #61](https://gitranks.com/by/stars/1) with 135,194 indexed stars.
 - [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 135,194 indexed stars.
