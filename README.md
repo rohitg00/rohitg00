@@ -20,12 +20,12 @@
 
 **Project growth from 16 Nov 2026 to 16 Dec 2026**
 
-My 104 public repositories have **135,575 stars** and 23,947 forks. These totals exclude archived repositories and forks of other projects.
+My 104 public repositories have **135,577 stars** and 23,947 forks. These totals exclude archived repositories and forks of other projects.
 
-The 30-day change across all of them was +5,078 stars.
+The 30-day change across all of them was +5,080 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,403 stars (+4,245) · 15,046 forks
-- [agentmemory](https://github.com/rohitg00/agentmemory) · 30,957 stars (+549) · 2,771 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,404 stars (+4,246) · 15,046 forks
+- [agentmemory](https://github.com/rohitg00/agentmemory) · 30,958 stars (+550) · 2,771 forks
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,993 stars (+33) · 301 forks
 - [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,912 stars (+65) · 1,247 forks
 - [DevOps_Books](https://github.com/rohitg00/DevOps_Books) · 2,193 stars (+41) · 1,254 forks
@@ -42,14 +42,12 @@ My public activity over 365 days included 7,667 commits, 2,054 pull requests, 29
 
 **Rankings**
 
-I have 7,962 followers on GitHub.
+I have 7,963 followers on GitHub.
 
 - [GitRanks · World #61](https://gitranks.com/by/stars/1) with 135,194 indexed stars.
 - [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 135,194 indexed stars.
 - GitHub Search estimates a worldwide rank of 522 by followers, up 20 places in 30 days.
-- GitHub Search estimates a worldwide rank of 222 by stars on my leading project, up 13 places in 30 days.
-
-My star total would place me at these positions on other country leaderboards. [India #1](https://gitranks.com/country/India/stars/1) · [China #8](https://gitranks.com/country/China/stars/1) · [US #18](https://gitranks.com/country/United%20States/stars/1)
+- GitHub Search estimates a worldwide rank of 221 by stars on my leading project, up 14 places in 30 days.
 
 [How the statistics are calculated](./RANKING.md)
 

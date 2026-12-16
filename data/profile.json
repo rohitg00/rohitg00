@@ -3,11 +3,11 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7962,
+    "followers": 7963,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135575,
+    "ownedStars": 135577,
     "ownedForks": 23947,
     "commits": 7667,
     "issues": 296,
@@ -20,13 +20,13 @@
   "ranking": {
     "followerWorld": {
       "position": 522,
-      "measuredValue": 7962,
+      "measuredValue": 7963,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
-      "position": 222,
-      "measuredValue": 83403,
+      "position": 221,
+      "measuredValue": 83404,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -37,14 +37,14 @@
         "stars": 135194,
         "source": "https://gitranks.com/by/stars/1",
         "measuredAt": "2026-12-16T20:48:12.864Z",
-        "status": "fresh"
+        "status": "cached"
       },
       "uk": {
         "position": 2,
         "stars": 135194,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
         "measuredAt": "2026-12-16T20:48:12.864Z",
-        "status": "fresh"
+        "status": "cached"
       },
       "comparisons": {
         "india": {
@@ -52,21 +52,21 @@
           "stars": 135575,
           "source": "https://gitranks.com/country/India/stars/1",
           "measuredAt": "2026-12-16T20:48:12.864Z",
-          "status": "fresh"
+          "status": "cached"
         },
         "usa": {
           "position": 18,
           "stars": 135575,
           "source": "https://gitranks.com/country/United%20States/stars/1",
           "measuredAt": "2026-12-16T20:48:12.864Z",
-          "status": "fresh"
+          "status": "cached"
         },
         "china": {
           "position": 8,
           "stars": 135575,
           "source": "https://gitranks.com/country/China/stars/1",
           "measuredAt": "2026-12-16T20:48:12.864Z",
-          "status": "fresh"
+          "status": "cached"
         }
       }
     }
@@ -77,7 +77,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83403,
+      "stars": 83404,
       "forks": 15046,
       "updatedAt": "2026-12-16T12:45:01Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -179,7 +179,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30957,
+      "stars": 30958,
       "forks": 2771,
       "updatedAt": "2026-12-16T20:34:20Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -427,6 +427,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "6caf1dc5007553e132cd56634b145c382cb382c00b08832585dff2bdf92f0764",
-  "generatedAt": "2026-12-16T20:48:12.864Z"
+  "fingerprint": "0d7f3d009795659b2dc7f66af09b54e82d38d0e684cc61856eca26df4cbe24ea",
+  "generatedAt": "2026-12-16T21:18:23.926Z"
 }
