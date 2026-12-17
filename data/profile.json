@@ -7,8 +7,8 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135673,
-    "ownedForks": 23959,
+    "ownedStars": 135675,
+    "ownedForks": 23960,
     "commits": 7682,
     "issues": 295,
     "reviews": 82,
@@ -26,7 +26,7 @@
     },
     "topProjectWorld": {
       "position": 221,
-      "measuredValue": 83476,
+      "measuredValue": 83477,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -37,14 +37,14 @@
         "stars": 135194,
         "source": "https://gitranks.com/by/stars/1",
         "measuredAt": "2026-12-17T17:17:44.850Z",
-        "status": "fresh"
+        "status": "cached"
       },
       "uk": {
         "position": 2,
         "stars": 135194,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
         "measuredAt": "2026-12-17T17:17:44.850Z",
-        "status": "fresh"
+        "status": "cached"
       },
       "comparisons": {
         "india": {
@@ -52,21 +52,21 @@
           "stars": 135673,
           "source": "https://gitranks.com/country/India/stars/1",
           "measuredAt": "2026-12-17T17:17:44.850Z",
-          "status": "fresh"
+          "status": "cached"
         },
         "usa": {
           "position": 18,
           "stars": 135673,
           "source": "https://gitranks.com/country/United%20States/stars/1",
           "measuredAt": "2026-12-17T17:17:44.850Z",
-          "status": "fresh"
+          "status": "cached"
         },
         "china": {
           "position": 8,
           "stars": 135673,
           "source": "https://gitranks.com/country/China/stars/1",
           "measuredAt": "2026-12-17T17:17:44.850Z",
-          "status": "fresh"
+          "status": "cached"
         }
       }
     }
@@ -77,7 +77,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83476,
+      "stars": 83477,
       "forks": 15048,
       "updatedAt": "2026-12-16T12:45:01Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -179,7 +179,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30973,
+      "stars": 30974,
       "forks": 2771,
       "updatedAt": "2026-12-17T13:05:15Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -427,6 +427,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "47fea10ceb47c763b6dbd85f18e3d1b5e9d0a63294f4c375950bda0b6da20aa4",
-  "generatedAt": "2026-12-17T17:17:44.850Z"
+  "fingerprint": "24076c35477ee84d87605faa8604017232515214001cf67f19f3b70e69045485",
+  "generatedAt": "2026-12-17T17:47:57.668Z"
 }
