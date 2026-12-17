@@ -20,11 +20,11 @@
 
 **Project growth from 17 Nov 2026 to 17 Dec 2026**
 
-My 104 public repositories have **135,651 stars** and 23,959 forks. These totals exclude archived repositories and forks of other projects.
+My 104 public repositories have **135,657 stars** and 23,959 forks. These totals exclude archived repositories and forks of other projects.
 
-The 30-day change across all of them was +4,964 stars.
+The 30-day change across all of them was +4,970 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,457 stars (+4,151) · 15,049 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,463 stars (+4,157) · 15,049 forks
 - [agentmemory](https://github.com/rohitg00/agentmemory) · 30,971 stars (+543) · 2,771 forks
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,994 stars (+32) · 301 forks
 - [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,913 stars (+65) · 1,251 forks
