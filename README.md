@@ -20,14 +20,14 @@
 
 **Project growth from 17 Nov 2026 to 17 Dec 2026**
 
-My 104 public repositories have **135,581 stars** and 23,944 forks. These totals exclude archived repositories and forks of other projects.
+My 104 public repositories have **135,587 stars** and 23,943 forks. These totals exclude archived repositories and forks of other projects.
 
-The 30-day change across all of them was +4,894 stars.
+The 30-day change across all of them was +4,900 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,409 stars (+4,103) · 15,041 forks
-- [agentmemory](https://github.com/rohitg00/agentmemory) · 30,957 stars (+529) · 2,771 forks
-- [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,993 stars (+31) · 301 forks
-- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,912 stars (+64) · 1,247 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,411 stars (+4,105) · 15,040 forks
+- [agentmemory](https://github.com/rohitg00/agentmemory) · 30,959 stars (+531) · 2,771 forks
+- [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,994 stars (+32) · 301 forks
+- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,913 stars (+65) · 1,247 forks
 - [DevOps_Books](https://github.com/rohitg00/DevOps_Books) · 2,193 stars (+36) · 1,254 forks
 
 I work with Python, TypeScript, Rust, Kubernetes and MCP.
@@ -48,6 +48,8 @@ I have 7,964 followers on GitHub.
 - [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 135,194 indexed stars.
 - GitHub Search estimates a worldwide rank of 522 by followers, up 20 places in 30 days.
 - GitHub Search estimates a worldwide rank of 221 by stars on my leading project, up 13 places in 30 days.
+
+My star total would place me at these positions on other country leaderboards. [India #1](https://gitranks.com/country/India/stars/1) · [China #8](https://gitranks.com/country/China/stars/1) · [US #18](https://gitranks.com/country/United%20States/stars/1)
 
 [How the statistics are calculated](./RANKING.md)
 
