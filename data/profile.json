@@ -8,7 +8,7 @@
   },
   "metrics": {
     "ownedStars": 135693,
-    "ownedForks": 23967,
+    "ownedForks": 23969,
     "commits": 7683,
     "issues": 295,
     "reviews": 82,
@@ -78,7 +78,7 @@
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 83491,
-      "forks": 15052,
+      "forks": 15053,
       "updatedAt": "2026-12-16T12:45:01Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -179,7 +179,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30976,
+      "stars": 30975,
       "forks": 2770,
       "updatedAt": "2026-12-17T13:05:15Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -253,8 +253,8 @@
       "name": "awesome-claude-code-toolkit",
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
-      "stars": 2913,
-      "forks": 1255,
+      "stars": 2914,
+      "forks": 1256,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -427,6 +427,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "df9f3f9b8774cf9da5db0c051eaf544beeda258d3e3af6c7c59fb04e5d9a9429",
-  "generatedAt": "2026-12-17T22:47:33.019Z"
+  "fingerprint": "1095395dbfc90947bb95ff6b447021e5d9bd7f534a3fb5f1ff7f1ea125f8c7b8",
+  "generatedAt": "2026-12-17T23:18:02.878Z"
 }
