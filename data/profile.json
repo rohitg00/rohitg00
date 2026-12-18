@@ -12,10 +12,10 @@
     "commits": 7683,
     "issues": 295,
     "reviews": 82,
-    "pullRequests": 2055,
+    "pullRequests": 2054,
     "windowDays": 365,
-    "windowStart": "2025-12-17",
-    "windowEnd": "2026-12-17"
+    "windowStart": "2025-12-18",
+    "windowEnd": "2026-12-18"
   },
   "ranking": {
     "followerWorld": {
@@ -36,14 +36,14 @@
         "position": 61,
         "stars": 135194,
         "source": "https://gitranks.com/by/stars/1",
-        "measuredAt": "2026-12-17T23:47:27.528Z",
+        "measuredAt": "2026-12-18T00:33:37.093Z",
         "status": "fresh"
       },
       "uk": {
         "position": 2,
         "stars": 135194,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
-        "measuredAt": "2026-12-17T23:47:27.528Z",
+        "measuredAt": "2026-12-18T00:33:37.093Z",
         "status": "fresh"
       },
       "comparisons": {
@@ -51,21 +51,21 @@
           "position": 1,
           "stars": 135694,
           "source": "https://gitranks.com/country/India/stars/1",
-          "measuredAt": "2026-12-17T23:47:27.528Z",
+          "measuredAt": "2026-12-18T00:33:37.093Z",
           "status": "fresh"
         },
         "usa": {
           "position": 18,
           "stars": 135694,
           "source": "https://gitranks.com/country/United%20States/stars/1",
-          "measuredAt": "2026-12-17T23:47:27.528Z",
+          "measuredAt": "2026-12-18T00:33:37.093Z",
           "status": "fresh"
         },
         "china": {
           "position": 8,
           "stars": 135694,
           "source": "https://gitranks.com/country/China/stars/1",
-          "measuredAt": "2026-12-17T23:47:27.528Z",
+          "measuredAt": "2026-12-18T00:33:37.093Z",
           "status": "fresh"
         }
       }
@@ -427,6 +427,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "b899aa1baf670807c3943c829520b645edce2ef28c69b9283da02ebda16589c7",
-  "generatedAt": "2026-12-17T23:47:27.528Z"
+  "fingerprint": "7a73e3cc33ce90a580bc7c6af049ef8c9e01ab355ff6eaa30e122d92947d7649",
+  "generatedAt": "2026-12-18T00:33:37.093Z"
 }
