@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135871,
+    "ownedStars": 135872,
     "ownedForks": 24041,
     "commits": 7735,
     "issues": 295,
@@ -37,14 +37,14 @@
         "stars": 135555,
         "source": "https://gitranks.com/by/stars/1",
         "measuredAt": "2026-12-19T10:17:32.325Z",
-        "status": "fresh"
+        "status": "cached"
       },
       "uk": {
         "position": 2,
         "stars": 135555,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
         "measuredAt": "2026-12-19T10:17:32.325Z",
-        "status": "fresh"
+        "status": "cached"
       },
       "comparisons": {
         "india": {
@@ -52,21 +52,21 @@
           "stars": 135871,
           "source": "https://gitranks.com/country/India/stars/1",
           "measuredAt": "2026-12-19T10:17:32.325Z",
-          "status": "fresh"
+          "status": "cached"
         },
         "usa": {
           "position": 19,
           "stars": 135871,
           "source": "https://gitranks.com/country/United%20States/stars/1",
           "measuredAt": "2026-12-19T10:17:32.325Z",
-          "status": "fresh"
+          "status": "cached"
         },
         "china": {
           "position": 8,
           "stars": 135871,
           "source": "https://gitranks.com/country/China/stars/1",
           "measuredAt": "2026-12-19T10:17:32.325Z",
-          "status": "fresh"
+          "status": "cached"
         }
       }
     }
@@ -179,7 +179,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 31002,
+      "stars": 31003,
       "forks": 2772,
       "updatedAt": "2026-12-19T00:08:59Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -432,6 +432,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "cb41dc47f6e848a882056ac6a951f09e8aeda7f38c4db85979a65dcff4321393",
-  "generatedAt": "2026-12-19T10:17:32.325Z"
+  "fingerprint": "8b69e4c20483b222008f94abf6961d5de2b4a34d666014966a0e161e87e70b44",
+  "generatedAt": "2026-12-19T10:47:44.848Z"
 }
