@@ -20,14 +20,14 @@
 
 **Project growth from 19 Nov 2026 to 19 Dec 2026**
 
-My 104 public repositories have **135,849 stars** and 24,038 forks. These totals exclude archived repositories and forks of other projects.
+My 104 public repositories have **135,851 stars** and 24,037 forks. These totals exclude archived repositories and forks of other projects.
 
-The 30-day change across all of them was +4,808 stars.
+The 30-day change across all of them was +4,810 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,613 stars (+4,006) · 15,094 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,615 stars (+4,008) · 15,094 forks
 - [agentmemory](https://github.com/rohitg00/agentmemory) · 31,000 stars (+526) · 2,772 forks
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,994 stars (+30) · 302 forks
-- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,914 stars (+63) · 1,266 forks
+- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,914 stars (+63) · 1,265 forks
 - [DevOps_Books](https://github.com/rohitg00/DevOps_Books) · 2,197 stars (+42) · 1,255 forks
 
 I work with Python, TypeScript, Rust, Kubernetes and MCP.
