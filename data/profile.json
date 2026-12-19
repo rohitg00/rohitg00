@@ -3,30 +3,30 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 7987,
+    "followers": 7988,
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135837,
+    "ownedStars": 135839,
     "ownedForks": 24035,
-    "commits": 7739,
+    "commits": 7735,
     "issues": 295,
     "reviews": 82,
-    "pullRequests": 2076,
+    "pullRequests": 2075,
     "windowDays": 365,
-    "windowStart": "2025-12-18",
-    "windowEnd": "2026-12-18"
+    "windowStart": "2025-12-19",
+    "windowEnd": "2026-12-19"
   },
   "ranking": {
     "followerWorld": {
       "position": 520,
-      "measuredValue": 7987,
+      "measuredValue": 7988,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 221,
-      "measuredValue": 83603,
+      "measuredValue": 83604,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -36,36 +36,36 @@
         "position": 61,
         "stars": 135555,
         "source": "https://gitranks.com/by/stars/1",
-        "measuredAt": "2026-12-18T23:48:01.994Z",
+        "measuredAt": "2026-12-19T00:32:36.725Z",
         "status": "fresh"
       },
       "uk": {
         "position": 2,
         "stars": 135555,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
-        "measuredAt": "2026-12-18T23:48:01.994Z",
+        "measuredAt": "2026-12-19T00:32:36.725Z",
         "status": "fresh"
       },
       "comparisons": {
         "india": {
           "position": 1,
-          "stars": 135837,
+          "stars": 135839,
           "source": "https://gitranks.com/country/India/stars/1",
-          "measuredAt": "2026-12-18T23:48:01.994Z",
+          "measuredAt": "2026-12-19T00:32:36.725Z",
           "status": "fresh"
         },
         "usa": {
           "position": 18,
-          "stars": 135837,
+          "stars": 135839,
           "source": "https://gitranks.com/country/United%20States/stars/1",
-          "measuredAt": "2026-12-18T23:48:01.994Z",
+          "measuredAt": "2026-12-19T00:32:36.725Z",
           "status": "fresh"
         },
         "china": {
           "position": 8,
-          "stars": 135837,
+          "stars": 135839,
           "source": "https://gitranks.com/country/China/stars/1",
-          "measuredAt": "2026-12-18T23:48:01.994Z",
+          "measuredAt": "2026-12-19T00:32:36.725Z",
           "status": "fresh"
         }
       }
@@ -77,9 +77,9 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83603,
+      "stars": 83604,
       "forks": 15092,
-      "updatedAt": "2026-12-18T23:31:33Z",
+      "updatedAt": "2026-12-18T23:52:44Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
         {
@@ -179,20 +179,20 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30997,
-      "forks": 2774,
-      "updatedAt": "2026-12-18T23:27:23Z",
+      "stars": 30998,
+      "forks": 2773,
+      "updatedAt": "2026-12-19T00:08:59Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
         {
           "name": "TypeScript",
           "color": "#3178c6",
-          "percentage": 81.9
+          "percentage": 81.8
         },
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "percentage": 7.4
+          "percentage": 7.6
         },
         {
           "name": "HTML",
@@ -259,7 +259,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2914,
-      "forks": 1264,
+      "forks": 1265,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -432,6 +432,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "ae099c5d6b96b026ce7d126faa7ce54495649befbba0ef7c65acd54c1fef89d7",
-  "generatedAt": "2026-12-18T23:48:01.994Z"
+  "fingerprint": "ef0318f04d54d88e98a671d28c0e0deafc7ad0b9fe5d64237eb655f77cfb5432",
+  "generatedAt": "2026-12-19T00:32:36.725Z"
 }
