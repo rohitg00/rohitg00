@@ -24,8 +24,8 @@ My 104 public repositories have **135,898 stars** and 24,056 forks. These totals
 
 The 30-day change across all of them was +4,857 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,652 stars (+4,045) · 15,107 forks
-- [agentmemory](https://github.com/rohitg00/agentmemory) · 31,009 stars (+535) · 2,775 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,653 stars (+4,046) · 15,107 forks
+- [agentmemory](https://github.com/rohitg00/agentmemory) · 31,008 stars (+534) · 2,775 forks
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,994 stars (+30) · 302 forks
 - [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,914 stars (+63) · 1,266 forks
 - [DevOps_Books](https://github.com/rohitg00/DevOps_Books) · 2,197 stars (+42) · 1,255 forks
@@ -38,7 +38,7 @@ I work with Python, TypeScript, Rust, Kubernetes and MCP.
 
 **Community** · [Google Developer Expert](https://rohitghumare.com/)
 
-My public activity over 365 days included 7,753 commits, 2,080 pull requests, 295 issues and 82 reviews.
+My public activity over 365 days included 7,757 commits, 2,080 pull requests, 295 issues and 82 reviews.
 
 **Rankings**
 
