@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135839,
+    "ownedStars": 135838,
     "ownedForks": 24034,
     "commits": 7735,
     "issues": 295,
@@ -36,36 +36,36 @@
         "position": 61,
         "stars": 135555,
         "source": "https://gitranks.com/by/stars/1",
-        "measuredAt": "2026-12-19T00:49:53.141Z",
+        "measuredAt": "2026-12-19T01:18:53.666Z",
         "status": "fresh"
       },
       "uk": {
         "position": 2,
         "stars": 135555,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
-        "measuredAt": "2026-12-19T00:49:53.141Z",
+        "measuredAt": "2026-12-19T01:18:53.666Z",
         "status": "fresh"
       },
       "comparisons": {
         "india": {
           "position": 1,
-          "stars": 135839,
+          "stars": 135838,
           "source": "https://gitranks.com/country/India/stars/1",
-          "measuredAt": "2026-12-19T00:49:53.141Z",
+          "measuredAt": "2026-12-19T01:18:53.666Z",
           "status": "fresh"
         },
         "usa": {
           "position": 18,
-          "stars": 135839,
+          "stars": 135838,
           "source": "https://gitranks.com/country/United%20States/stars/1",
-          "measuredAt": "2026-12-19T00:49:53.141Z",
+          "measuredAt": "2026-12-19T01:18:53.666Z",
           "status": "fresh"
         },
         "china": {
           "position": 8,
-          "stars": 135839,
+          "stars": 135838,
           "source": "https://gitranks.com/country/China/stars/1",
-          "measuredAt": "2026-12-19T00:49:53.141Z",
+          "measuredAt": "2026-12-19T01:18:53.666Z",
           "status": "fresh"
         }
       }
@@ -179,7 +179,7 @@
       "name": "agentmemory",
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30998,
+      "stars": 30997,
       "forks": 2773,
       "updatedAt": "2026-12-19T00:08:59Z",
       "createdAt": "2026-02-25T07:32:52Z",
@@ -432,6 +432,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "4eb88092bb8cdd9027ff93e46475c65bbca7527eede9a518e87499662f81e15c",
-  "generatedAt": "2026-12-19T00:49:53.141Z"
+  "fingerprint": "fa12a85545c7205347bef1908eba0c7d8f32e2d7af96f1b620155eb6376edfd5",
+  "generatedAt": "2026-12-19T01:18:53.666Z"
 }
