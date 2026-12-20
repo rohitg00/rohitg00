@@ -7,8 +7,8 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135932,
-    "ownedForks": 24064,
+    "ownedStars": 135933,
+    "ownedForks": 24065,
     "commits": 7799,
     "issues": 295,
     "reviews": 82,
@@ -78,7 +78,7 @@
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 83677,
-      "forks": 15112,
+      "forks": 15113,
       "updatedAt": "2026-12-19T14:07:05Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -187,7 +187,7 @@
         {
           "name": "TypeScript",
           "color": "#3178c6",
-          "percentage": 81.6
+          "percentage": 81.7
         },
         {
           "name": "JavaScript",
@@ -258,7 +258,7 @@
       "name": "awesome-claude-code-toolkit",
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
-      "stars": 2915,
+      "stars": 2916,
       "forks": 1267,
       "updatedAt": "2026-05-12T07:18:34Z",
       "createdAt": "2026-02-04T21:09:33Z",
@@ -432,6 +432,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "b44609971d058841cbc521d80fd2c310c91f47a385a2eb3bc6421457219de9b0",
-  "generatedAt": "2026-12-20T01:48:01.044Z"
+  "fingerprint": "8c1e280e1bc18a6291345ff9abe5a5f2fc26be1518cb20299db78706cd2cf397",
+  "generatedAt": "2026-12-20T02:20:32.244Z"
 }
