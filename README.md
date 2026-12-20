@@ -20,15 +20,15 @@
 
 **Project growth from 20 Nov 2026 to 20 Dec 2026**
 
-My 104 public repositories have **135,983 stars** and 24,081 forks. These totals exclude archived repositories and forks of other projects.
+My 104 public repositories have **135,987 stars** and 24,081 forks. These totals exclude archived repositories and forks of other projects.
 
-The 30-day change across all of them was +4,814 stars.
+The 30-day change across all of them was +4,818 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,715 stars (+4,025) · 15,122 forks
-- [agentmemory](https://github.com/rohitg00/agentmemory) · 31,021 stars (+519) · 2,777 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,717 stars (+4,027) · 15,122 forks
+- [agentmemory](https://github.com/rohitg00/agentmemory) · 31,022 stars (+520) · 2,777 forks
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,995 stars (+29) · 301 forks
 - [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,917 stars (+63) · 1,270 forks
-- [DevOps_Books](https://github.com/rohitg00/DevOps_Books) · 2,198 stars (+40) · 1,255 forks
+- [DevOps_Books](https://github.com/rohitg00/DevOps_Books) · 2,199 stars (+41) · 1,255 forks
 
 I work with Python, TypeScript, Rust, Kubernetes and MCP.
 
@@ -38,11 +38,11 @@ I work with Python, TypeScript, Rust, Kubernetes and MCP.
 
 **Community** · [Google Developer Expert](https://rohitghumare.com/)
 
-My public activity over 365 days included 7,799 commits, 2,082 pull requests, 295 issues and 82 reviews.
+My public activity over 365 days included 7,846 commits, 2,082 pull requests, 295 issues and 82 reviews.
 
 **Rankings**
 
-I have 7,992 followers on GitHub.
+I have 7,993 followers on GitHub.
 
 - [GitRanks · World #62](https://gitranks.com/by/stars/1) with 135,555 indexed stars.
 - [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 135,555 indexed stars.
