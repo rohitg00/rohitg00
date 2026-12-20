@@ -8,7 +8,7 @@
   },
   "metrics": {
     "ownedStars": 135973,
-    "ownedForks": 24079,
+    "ownedForks": 24078,
     "commits": 7799,
     "issues": 295,
     "reviews": 82,
@@ -36,37 +36,37 @@
         "position": 62,
         "stars": 135555,
         "source": "https://gitranks.com/by/stars/1",
-        "measuredAt": "2026-12-20T09:47:37.061Z",
-        "status": "cached"
+        "measuredAt": "2026-12-20T10:47:38.014Z",
+        "status": "fresh"
       },
       "uk": {
         "position": 2,
         "stars": 135555,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
-        "measuredAt": "2026-12-20T09:47:37.061Z",
-        "status": "cached"
+        "measuredAt": "2026-12-20T10:47:38.014Z",
+        "status": "fresh"
       },
       "comparisons": {
         "india": {
           "position": 1,
-          "stars": 135971,
+          "stars": 135973,
           "source": "https://gitranks.com/country/India/stars/1",
-          "measuredAt": "2026-12-20T09:47:37.061Z",
-          "status": "cached"
+          "measuredAt": "2026-12-20T10:47:38.014Z",
+          "status": "fresh"
         },
         "usa": {
           "position": 19,
-          "stars": 135971,
+          "stars": 135973,
           "source": "https://gitranks.com/country/United%20States/stars/1",
-          "measuredAt": "2026-12-20T09:47:37.061Z",
-          "status": "cached"
+          "measuredAt": "2026-12-20T10:47:38.014Z",
+          "status": "fresh"
         },
         "china": {
           "position": 8,
-          "stars": 135971,
+          "stars": 135973,
           "source": "https://gitranks.com/country/China/stars/1",
-          "measuredAt": "2026-12-20T09:47:37.061Z",
-          "status": "cached"
+          "measuredAt": "2026-12-20T10:47:38.014Z",
+          "status": "fresh"
         }
       }
     }
@@ -432,6 +432,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "e8ded6d54da3c5656cae8e48e148adb3cec949119ba3bbc4383c4ee3ffcdf8e7",
-  "generatedAt": "2026-12-20T10:18:04.790Z"
+  "fingerprint": "800086585fcc32d03bad657e31f0b540fe5d6dc4f50c88c87c89f42ab7fc1924",
+  "generatedAt": "2026-12-20T10:47:38.014Z"
 }

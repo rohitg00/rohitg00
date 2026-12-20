@@ -20,7 +20,7 @@
 
 **Project growth from 20 Nov 2026 to 20 Dec 2026**
 
-My 104 public repositories have **135,973 stars** and 24,079 forks. These totals exclude archived repositories and forks of other projects.
+My 104 public repositories have **135,973 stars** and 24,078 forks. These totals exclude archived repositories and forks of other projects.
 
 The 30-day change across all of them was +4,804 stars.
 
@@ -48,6 +48,8 @@ I have 7,991 followers on GitHub.
 - [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 135,555 indexed stars.
 - GitHub Search estimates a worldwide rank of 520 by followers, up 18 places in 30 days.
 - GitHub Search estimates a worldwide rank of 220 by stars on my leading project, up 15 places in 30 days.
+
+My star total would place me at these positions on other country leaderboards. [India #1](https://gitranks.com/country/India/stars/1) · [China #8](https://gitranks.com/country/China/stars/1) · [US #19](https://gitranks.com/country/United%20States/stars/1)
 
 [How the statistics are calculated](./RANKING.md)
 
