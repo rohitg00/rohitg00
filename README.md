@@ -20,7 +20,7 @@
 
 **Project growth from 20 Nov 2026 to 20 Dec 2026**
 
-My 104 public repositories have **135,966 stars** and 24,073 forks. These totals exclude archived repositories and forks of other projects.
+My 104 public repositories have **135,966 stars** and 24,075 forks. These totals exclude archived repositories and forks of other projects.
 
 The 30-day change across all of them was +4,797 stars.
 
