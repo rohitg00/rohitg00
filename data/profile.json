@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 135975,
+    "ownedStars": 135978,
     "ownedForks": 24078,
     "commits": 7799,
     "issues": 295,
@@ -26,7 +26,7 @@
     },
     "topProjectWorld": {
       "position": 220,
-      "measuredValue": 83710,
+      "measuredValue": 83713,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -37,14 +37,14 @@
         "stars": 135555,
         "source": "https://gitranks.com/by/stars/1",
         "measuredAt": "2026-12-20T11:17:57.301Z",
-        "status": "fresh"
+        "status": "cached"
       },
       "uk": {
         "position": 2,
         "stars": 135555,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
         "measuredAt": "2026-12-20T11:17:57.301Z",
-        "status": "fresh"
+        "status": "cached"
       },
       "comparisons": {
         "india": {
@@ -52,21 +52,21 @@
           "stars": 135975,
           "source": "https://gitranks.com/country/India/stars/1",
           "measuredAt": "2026-12-20T11:17:57.301Z",
-          "status": "fresh"
+          "status": "cached"
         },
         "usa": {
           "position": 19,
           "stars": 135975,
           "source": "https://gitranks.com/country/United%20States/stars/1",
           "measuredAt": "2026-12-20T11:17:57.301Z",
-          "status": "fresh"
+          "status": "cached"
         },
         "china": {
           "position": 8,
           "stars": 135975,
           "source": "https://gitranks.com/country/China/stars/1",
           "measuredAt": "2026-12-20T11:17:57.301Z",
-          "status": "fresh"
+          "status": "cached"
         }
       }
     }
@@ -77,7 +77,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 83710,
+      "stars": 83713,
       "forks": 15120,
       "updatedAt": "2026-12-19T14:07:05Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -432,6 +432,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "c7c1744b8dbb092766686d15f7d50f652c31d00a86c9e5511ed84949de747471",
-  "generatedAt": "2026-12-20T11:17:57.301Z"
+  "fingerprint": "dc427ef5eb18c9eeada320761da6de4ae12c9eec31f4b735ef0ca1ec1f26cd38",
+  "generatedAt": "2026-12-20T11:48:00.856Z"
 }
