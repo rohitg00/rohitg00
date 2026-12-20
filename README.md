@@ -20,14 +20,14 @@
 
 **Project growth from 20 Nov 2026 to 20 Dec 2026**
 
-My 104 public repositories have **135,942 stars** and 24,068 forks. These totals exclude archived repositories and forks of other projects.
+My 104 public repositories have **135,945 stars** and 24,069 forks. These totals exclude archived repositories and forks of other projects.
 
-The 30-day change across all of them was +4,773 stars.
+The 30-day change across all of them was +4,776 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,685 stars (+3,995) · 15,115 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,688 stars (+3,998) · 15,115 forks
 - [agentmemory](https://github.com/rohitg00/agentmemory) · 31,015 stars (+513) · 2,776 forks
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,994 stars (+28) · 301 forks
-- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,916 stars (+62) · 1,267 forks
+- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,916 stars (+62) · 1,268 forks
 - [DevOps_Books](https://github.com/rohitg00/DevOps_Books) · 2,197 stars (+39) · 1,255 forks
 
 I work with Python, TypeScript, Rust, Kubernetes and MCP.
@@ -42,14 +42,12 @@ My public activity over 365 days included 7,799 commits, 2,082 pull requests, 29
 
 **Rankings**
 
-I have 7,989 followers on GitHub.
+I have 7,990 followers on GitHub.
 
 - [GitRanks · World #62](https://gitranks.com/by/stars/1) with 135,555 indexed stars.
 - [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 135,555 indexed stars.
 - GitHub Search estimates a worldwide rank of 520 by followers, up 18 places in 30 days.
 - GitHub Search estimates a worldwide rank of 221 by stars on my leading project, up 14 places in 30 days.
-
-My star total would place me at these positions on other country leaderboards. [India #1](https://gitranks.com/country/India/stars/1) · [China #8](https://gitranks.com/country/China/stars/1) · [US #19](https://gitranks.com/country/United%20States/stars/1)
 
 [How the statistics are calculated](./RANKING.md)
 
