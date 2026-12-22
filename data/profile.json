@@ -7,8 +7,8 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 136152,
-    "ownedForks": 24206,
+    "ownedStars": 136153,
+    "ownedForks": 24207,
     "commits": 7973,
     "issues": 299,
     "reviews": 83,
@@ -36,36 +36,36 @@
         "position": 62,
         "stars": 135555,
         "source": "https://gitranks.com/by/stars/1",
-        "measuredAt": "2026-12-22T00:34:07.578Z",
+        "measuredAt": "2026-12-22T00:52:06.886Z",
         "status": "fresh"
       },
       "uk": {
         "position": 2,
         "stars": 135555,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
-        "measuredAt": "2026-12-22T00:34:07.578Z",
+        "measuredAt": "2026-12-22T00:52:06.886Z",
         "status": "fresh"
       },
       "comparisons": {
         "india": {
           "position": 1,
-          "stars": 136152,
+          "stars": 136153,
           "source": "https://gitranks.com/country/India/stars/1",
-          "measuredAt": "2026-12-22T00:34:07.578Z",
+          "measuredAt": "2026-12-22T00:52:06.886Z",
           "status": "fresh"
         },
         "usa": {
           "position": 19,
-          "stars": 136152,
+          "stars": 136153,
           "source": "https://gitranks.com/country/United%20States/stars/1",
-          "measuredAt": "2026-12-22T00:34:07.578Z",
+          "measuredAt": "2026-12-22T00:52:06.886Z",
           "status": "fresh"
         },
         "china": {
           "position": 8,
-          "stars": 136152,
+          "stars": 136153,
           "source": "https://gitranks.com/country/China/stars/1",
-          "measuredAt": "2026-12-22T00:34:07.578Z",
+          "measuredAt": "2026-12-22T00:52:06.886Z",
           "status": "fresh"
         }
       }
@@ -258,8 +258,8 @@
       "name": "awesome-claude-code-toolkit",
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
-      "stars": 2925,
-      "forks": 1353,
+      "stars": 2926,
+      "forks": 1354,
       "updatedAt": "2026-12-21T22:47:38Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -432,6 +432,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "75f1d4d8b6adba5bd3559de02e58ec6dd604cbf26be9abb543e8e9ed1e795974",
-  "generatedAt": "2026-12-22T00:34:07.578Z"
+  "fingerprint": "ba819f290ff2b47dcb0373100a07ffbe8d423ad114356ec1e973546a8b80a826",
+  "generatedAt": "2026-12-22T00:52:06.886Z"
 }
