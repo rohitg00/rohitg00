@@ -8,7 +8,7 @@
   },
   "metrics": {
     "ownedStars": 136183,
-    "ownedForks": 24237,
+    "ownedForks": 24238,
     "commits": 7973,
     "issues": 299,
     "reviews": 83,
@@ -36,14 +36,14 @@
         "position": 62,
         "stars": 135555,
         "source": "https://gitranks.com/by/stars/1",
-        "measuredAt": "2026-12-22T09:48:13.150Z",
+        "measuredAt": "2026-12-22T10:18:18.290Z",
         "status": "fresh"
       },
       "uk": {
         "position": 2,
         "stars": 135555,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
-        "measuredAt": "2026-12-22T09:48:13.150Z",
+        "measuredAt": "2026-12-22T10:18:18.290Z",
         "status": "fresh"
       },
       "comparisons": {
@@ -51,21 +51,21 @@
           "position": 1,
           "stars": 136183,
           "source": "https://gitranks.com/country/India/stars/1",
-          "measuredAt": "2026-12-22T09:48:13.150Z",
+          "measuredAt": "2026-12-22T10:18:18.290Z",
           "status": "fresh"
         },
         "usa": {
           "position": 19,
           "stars": 136183,
           "source": "https://gitranks.com/country/United%20States/stars/1",
-          "measuredAt": "2026-12-22T09:48:13.150Z",
+          "measuredAt": "2026-12-22T10:18:18.290Z",
           "status": "fresh"
         },
         "china": {
           "position": 8,
           "stars": 136183,
           "source": "https://gitranks.com/country/China/stars/1",
-          "measuredAt": "2026-12-22T09:48:13.150Z",
+          "measuredAt": "2026-12-22T10:18:18.290Z",
           "status": "fresh"
         }
       }
@@ -259,7 +259,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2927,
-      "forks": 1370,
+      "forks": 1371,
       "updatedAt": "2026-12-21T22:47:38Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -432,6 +432,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "4d7361603ede9a854b12ee6f2aaf80dacbcfe067287c8ae1d72d9673445c2697",
-  "generatedAt": "2026-12-22T09:48:13.150Z"
+  "fingerprint": "f3ab04e1d1c98fe5b4cd8848d6ffe124bee620965d1633fdd3d1e21f7b825d63",
+  "generatedAt": "2026-12-22T10:18:18.290Z"
 }
