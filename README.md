@@ -20,14 +20,14 @@
 
 **Project growth from 22 Nov 2026 to 22 Dec 2026**
 
-My 104 public repositories have **136,188 stars** and 24,242 forks. These totals exclude archived repositories and forks of other projects.
+My 104 public repositories have **136,193 stars** and 24,243 forks. These totals exclude archived repositories and forks of other projects.
 
-The 30-day change across all of them was +4,813 stars.
+The 30-day change across all of them was +4,818 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,868 stars (+4,016) · 15,162 forks
-- [agentmemory](https://github.com/rohitg00/agentmemory) · 31,054 stars (+517) · 2,783 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,869 stars (+4,017) · 15,162 forks
+- [agentmemory](https://github.com/rohitg00/agentmemory) · 31,057 stars (+520) · 2,783 forks
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,995 stars (+27) · 301 forks
-- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,927 stars (+68) · 1,375 forks
+- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,928 stars (+69) · 1,375 forks
 - [DevOps_Books](https://github.com/rohitg00/DevOps_Books) · 2,201 stars (+41) · 1,259 forks
 
 I work with Python, TypeScript, Rust, Kubernetes and MCP.
@@ -38,11 +38,11 @@ I work with Python, TypeScript, Rust, Kubernetes and MCP.
 
 **Community** · [Google Developer Expert](https://rohitghumare.com/)
 
-My public activity over 365 days included 7,973 commits, 2,111 pull requests, 299 issues and 83 reviews.
+My public activity over 365 days included 7,973 commits, 2,115 pull requests, 299 issues and 83 reviews.
 
 **Rankings**
 
-I have 8,009 followers on GitHub.
+I have 8,011 followers on GitHub.
 
 - [GitRanks · World #62](https://gitranks.com/by/stars/1) with 135,555 indexed stars.
 - [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 135,555 indexed stars.
