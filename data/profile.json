@@ -36,14 +36,14 @@
         "position": 62,
         "stars": 135555,
         "source": "https://gitranks.com/by/stars/1",
-        "measuredAt": "2026-12-22T20:17:55.314Z",
+        "measuredAt": "2026-12-22T20:47:34.166Z",
         "status": "fresh"
       },
       "uk": {
         "position": 2,
         "stars": 135555,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
-        "measuredAt": "2026-12-22T20:17:55.314Z",
+        "measuredAt": "2026-12-22T20:47:34.166Z",
         "status": "fresh"
       },
       "comparisons": {
@@ -51,21 +51,21 @@
           "position": 1,
           "stars": 136230,
           "source": "https://gitranks.com/country/India/stars/1",
-          "measuredAt": "2026-12-22T20:17:55.314Z",
+          "measuredAt": "2026-12-22T20:47:34.166Z",
           "status": "fresh"
         },
         "usa": {
           "position": 19,
           "stars": 136230,
           "source": "https://gitranks.com/country/United%20States/stars/1",
-          "measuredAt": "2026-12-22T20:17:55.314Z",
+          "measuredAt": "2026-12-22T20:47:34.166Z",
           "status": "fresh"
         },
         "china": {
           "position": 8,
           "stars": 136230,
           "source": "https://gitranks.com/country/China/stars/1",
-          "measuredAt": "2026-12-22T20:17:55.314Z",
+          "measuredAt": "2026-12-22T20:47:34.166Z",
           "status": "fresh"
         }
       }
@@ -181,7 +181,7 @@
       "url": "https://github.com/rohitg00/agentmemory",
       "stars": 31059,
       "forks": 2783,
-      "updatedAt": "2026-12-22T20:07:04Z",
+      "updatedAt": "2026-12-22T20:39:24Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
         {
@@ -432,6 +432,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "d1d81055e58dc5b400a83877176fc1fe4cae67807da081338cb4fb6e3722fa01",
-  "generatedAt": "2026-12-22T20:17:55.314Z"
+  "fingerprint": "371169b537d4afdb98b7331bb091910453b9f91e4d163133cd3fa03e8dd483ba",
+  "generatedAt": "2026-12-22T20:47:34.166Z"
 }
