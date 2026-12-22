@@ -20,12 +20,12 @@
 
 **Project growth from 22 Nov 2026 to 22 Dec 2026**
 
-My 104 public repositories have **136,212 stars** and 24,266 forks. These totals exclude archived repositories and forks of other projects.
+My 104 public repositories have **136,215 stars** and 24,268 forks. These totals exclude archived repositories and forks of other projects.
 
-The 30-day change across all of them was +4,837 stars.
+The 30-day change across all of them was +4,840 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,891 stars (+4,039) · 15,171 forks
-- [agentmemory](https://github.com/rohitg00/agentmemory) · 31,055 stars (+518) · 2,782 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,893 stars (+4,041) · 15,172 forks
+- [agentmemory](https://github.com/rohitg00/agentmemory) · 31,056 stars (+519) · 2,783 forks
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,994 stars (+26) · 301 forks
 - [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,928 stars (+69) · 1,391 forks
 - [DevOps_Books](https://github.com/rohitg00/DevOps_Books) · 2,201 stars (+41) · 1,259 forks
@@ -38,11 +38,11 @@ I work with Python, TypeScript, Rust, Kubernetes and MCP.
 
 **Community** · [Google Developer Expert](https://rohitghumare.com/)
 
-My public activity over 365 days included 7,988 commits, 2,115 pull requests, 299 issues and 83 reviews.
+My public activity over 365 days included 7,988 commits, 2,116 pull requests, 299 issues and 83 reviews.
 
 **Rankings**
 
-I have 8,013 followers on GitHub.
+I have 8,014 followers on GitHub.
 
 - [GitRanks · World #62](https://gitranks.com/by/stars/1) with 135,555 indexed stars.
 - [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 135,555 indexed stars.
