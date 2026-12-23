@@ -20,14 +20,14 @@
 
 **Project growth from 23 Nov 2026 to 23 Dec 2026**
 
-My 104 public repositories have **136,250 stars** and 24,291 forks. These totals exclude archived repositories and forks of other projects.
+My 104 public repositories have **136,251 stars** and 24,294 forks. These totals exclude archived repositories and forks of other projects.
 
-The 30-day change across all of them was +4,760 stars.
+The 30-day change across all of them was +4,761 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,921 stars (+3,973) · 15,171 forks
-- [agentmemory](https://github.com/rohitg00/agentmemory) · 31,060 stars (+509) · 2,784 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 83,923 stars (+3,975) · 15,171 forks
+- [agentmemory](https://github.com/rohitg00/agentmemory) · 31,059 stars (+508) · 2,784 forks
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,994 stars (+26) · 301 forks
-- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,928 stars (+67) · 1,410 forks
+- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,928 stars (+67) · 1,412 forks
 - [DevOps_Books](https://github.com/rohitg00/DevOps_Books) · 2,201 stars (+40) · 1,260 forks
 
 I work with Python, TypeScript, Rust, Kubernetes and MCP.
@@ -44,8 +44,8 @@ My public activity over 365 days included 8,054 commits, 2,122 pull requests, 29
 
 I have 8,019 followers on GitHub.
 
-- [GitRanks · World #62](https://gitranks.com/by/stars/1) with 135,555 indexed stars.
-- [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 135,555 indexed stars.
+- [GitRanks · World #62](https://gitranks.com/by/stars/1) with 135,862 indexed stars.
+- [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 135,862 indexed stars.
 - GitHub Search estimates a worldwide rank of 518 by followers, up 17 places in 30 days.
 - GitHub Search estimates a worldwide rank of 221 by stars on my leading project, up 12 places in 30 days.
 
