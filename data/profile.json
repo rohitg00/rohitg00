@@ -8,7 +8,7 @@
   },
   "metrics": {
     "ownedStars": 136435,
-    "ownedForks": 24418,
+    "ownedForks": 24420,
     "commits": 8242,
     "issues": 299,
     "reviews": 82,
@@ -36,14 +36,14 @@
         "position": 61,
         "stars": 135862,
         "source": "https://gitranks.com/by/stars/1",
-        "measuredAt": "2026-12-24T17:47:36.631Z",
+        "measuredAt": "2026-12-24T18:19:14.222Z",
         "status": "fresh"
       },
       "uk": {
         "position": 2,
         "stars": 135862,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
-        "measuredAt": "2026-12-24T17:47:36.631Z",
+        "measuredAt": "2026-12-24T18:19:14.222Z",
         "status": "fresh"
       },
       "comparisons": {
@@ -51,21 +51,21 @@
           "position": 1,
           "stars": 136435,
           "source": "https://gitranks.com/country/India/stars/1",
-          "measuredAt": "2026-12-24T17:47:36.631Z",
+          "measuredAt": "2026-12-24T18:19:14.222Z",
           "status": "fresh"
         },
         "usa": {
           "position": 19,
           "stars": 136435,
           "source": "https://gitranks.com/country/United%20States/stars/1",
-          "measuredAt": "2026-12-24T17:47:36.631Z",
+          "measuredAt": "2026-12-24T18:19:14.222Z",
           "status": "fresh"
         },
         "china": {
           "position": 8,
           "stars": 136435,
           "source": "https://gitranks.com/country/China/stars/1",
-          "measuredAt": "2026-12-24T17:47:36.631Z",
+          "measuredAt": "2026-12-24T18:19:14.222Z",
           "status": "fresh"
         }
       }
@@ -78,7 +78,7 @@
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 84059,
-      "forks": 15200,
+      "forks": 15201,
       "updatedAt": "2026-12-23T13:10:48Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -259,7 +259,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2935,
-      "forks": 1493,
+      "forks": 1494,
       "updatedAt": "2026-12-24T10:54:35Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -432,6 +432,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "ab2c8948246442226c07cb9b86acc4e79a4f5610fcee0381a3acebe6f8c2d020",
-  "generatedAt": "2026-12-24T17:47:36.631Z"
+  "fingerprint": "1683545badefe5991e49c14e468ca853af7cb2331a5a1d8d7c8e40f11fe573d3",
+  "generatedAt": "2026-12-24T18:19:14.222Z"
 }
