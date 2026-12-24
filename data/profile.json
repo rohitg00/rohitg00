@@ -8,7 +8,7 @@
   },
   "metrics": {
     "ownedStars": 136450,
-    "ownedForks": 24443,
+    "ownedForks": 24444,
     "commits": 8243,
     "issues": 299,
     "reviews": 82,
@@ -36,14 +36,14 @@
         "position": 61,
         "stars": 135862,
         "source": "https://gitranks.com/by/stars/1",
-        "measuredAt": "2026-12-24T23:17:52.004Z",
+        "measuredAt": "2026-12-24T23:47:50.578Z",
         "status": "fresh"
       },
       "uk": {
         "position": 2,
         "stars": 135862,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
-        "measuredAt": "2026-12-24T23:17:52.004Z",
+        "measuredAt": "2026-12-24T23:47:50.578Z",
         "status": "fresh"
       },
       "comparisons": {
@@ -51,21 +51,21 @@
           "position": 1,
           "stars": 136450,
           "source": "https://gitranks.com/country/India/stars/1",
-          "measuredAt": "2026-12-24T23:17:52.004Z",
+          "measuredAt": "2026-12-24T23:47:50.578Z",
           "status": "fresh"
         },
         "usa": {
           "position": 19,
           "stars": 136450,
           "source": "https://gitranks.com/country/United%20States/stars/1",
-          "measuredAt": "2026-12-24T23:17:52.004Z",
+          "measuredAt": "2026-12-24T23:47:50.578Z",
           "status": "fresh"
         },
         "china": {
           "position": 8,
           "stars": 136450,
           "source": "https://gitranks.com/country/China/stars/1",
-          "measuredAt": "2026-12-24T23:17:52.004Z",
+          "measuredAt": "2026-12-24T23:47:50.578Z",
           "status": "fresh"
         }
       }
@@ -286,7 +286,7 @@
       "nameWithOwner": "rohitg00/DevOps_Books",
       "url": "https://github.com/rohitg00/DevOps_Books",
       "stars": 2202,
-      "forks": 1262,
+      "forks": 1263,
       "updatedAt": "2025-05-29T16:02:36Z",
       "createdAt": "2022-05-24T10:22:56Z",
       "languages": []
@@ -432,6 +432,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "dfe64128d357b653d2b534ecc56038e4a6814b3b1a03184c5bba0a7fd3ffb7a4",
-  "generatedAt": "2026-12-24T23:17:52.004Z"
+  "fingerprint": "0c4928c07d73537fbce6cf2b5fa49dc8acacfb8213438bc5058c4b40f014adbe",
+  "generatedAt": "2026-12-24T23:47:50.578Z"
 }
