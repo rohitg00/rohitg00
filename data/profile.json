@@ -8,7 +8,7 @@
   },
   "metrics": {
     "ownedStars": 136435,
-    "ownedForks": 24416,
+    "ownedForks": 24418,
     "commits": 8242,
     "issues": 299,
     "reviews": 82,
@@ -36,14 +36,14 @@
         "position": 61,
         "stars": 135862,
         "source": "https://gitranks.com/by/stars/1",
-        "measuredAt": "2026-12-24T17:17:49.220Z",
+        "measuredAt": "2026-12-24T17:47:36.631Z",
         "status": "fresh"
       },
       "uk": {
         "position": 2,
         "stars": 135862,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
-        "measuredAt": "2026-12-24T17:17:49.220Z",
+        "measuredAt": "2026-12-24T17:47:36.631Z",
         "status": "fresh"
       },
       "comparisons": {
@@ -51,21 +51,21 @@
           "position": 1,
           "stars": 136435,
           "source": "https://gitranks.com/country/India/stars/1",
-          "measuredAt": "2026-12-24T17:17:49.220Z",
+          "measuredAt": "2026-12-24T17:47:36.631Z",
           "status": "fresh"
         },
         "usa": {
           "position": 19,
           "stars": 136435,
           "source": "https://gitranks.com/country/United%20States/stars/1",
-          "measuredAt": "2026-12-24T17:17:49.220Z",
+          "measuredAt": "2026-12-24T17:47:36.631Z",
           "status": "fresh"
         },
         "china": {
           "position": 8,
           "stars": 136435,
           "source": "https://gitranks.com/country/China/stars/1",
-          "measuredAt": "2026-12-24T17:17:49.220Z",
+          "measuredAt": "2026-12-24T17:47:36.631Z",
           "status": "fresh"
         }
       }
@@ -78,7 +78,7 @@
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 84059,
-      "forks": 15198,
+      "forks": 15200,
       "updatedAt": "2026-12-23T13:10:48Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -432,6 +432,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "a7fe3ebbeb3658cb246bce1eec041f62e5c8eb74db1a40b54b47e4c6e9d5997c",
-  "generatedAt": "2026-12-24T17:17:49.220Z"
+  "fingerprint": "ab2c8948246442226c07cb9b86acc4e79a4f5610fcee0381a3acebe6f8c2d020",
+  "generatedAt": "2026-12-24T17:47:36.631Z"
 }
