@@ -7,7 +7,7 @@
     "originalRepositoryCount": 104
   },
   "metrics": {
-    "ownedStars": 136624,
+    "ownedStars": 136626,
     "ownedForks": 24528,
     "commits": 8252,
     "issues": 299,
@@ -26,7 +26,7 @@
     },
     "topProjectWorld": {
       "position": 221,
-      "measuredValue": 84218,
+      "measuredValue": 84220,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -36,36 +36,36 @@
         "position": 61,
         "stars": 135862,
         "source": "https://gitranks.com/by/stars/1",
-        "measuredAt": "2026-12-25T23:17:34.910Z",
+        "measuredAt": "2026-12-25T23:47:48.039Z",
         "status": "fresh"
       },
       "uk": {
         "position": 2,
         "stars": 135862,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
-        "measuredAt": "2026-12-25T23:17:34.910Z",
+        "measuredAt": "2026-12-25T23:47:48.039Z",
         "status": "fresh"
       },
       "comparisons": {
         "india": {
           "position": 1,
-          "stars": 136624,
+          "stars": 136626,
           "source": "https://gitranks.com/country/India/stars/1",
-          "measuredAt": "2026-12-25T23:17:34.910Z",
+          "measuredAt": "2026-12-25T23:47:48.039Z",
           "status": "fresh"
         },
         "usa": {
           "position": 19,
-          "stars": 136624,
+          "stars": 136626,
           "source": "https://gitranks.com/country/United%20States/stars/1",
-          "measuredAt": "2026-12-25T23:17:34.910Z",
+          "measuredAt": "2026-12-25T23:47:48.039Z",
           "status": "fresh"
         },
         "china": {
           "position": 8,
-          "stars": 136624,
+          "stars": 136626,
           "source": "https://gitranks.com/country/China/stars/1",
-          "measuredAt": "2026-12-25T23:17:34.910Z",
+          "measuredAt": "2026-12-25T23:47:48.039Z",
           "status": "fresh"
         }
       }
@@ -77,7 +77,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 84218,
+      "stars": 84220,
       "forks": 15226,
       "updatedAt": "2026-12-25T20:40:03Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -432,6 +432,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "716655e0ba8e517e0e349706ee5f03d63dc03f4c19392f66b2a20195dffd0ea3",
-  "generatedAt": "2026-12-25T23:17:34.910Z"
+  "fingerprint": "37658ae6e2a5e36b6c9ea52bb98450faa32ef3ae93185d2950f8d7fac5efe2e2",
+  "generatedAt": "2026-12-25T23:47:48.039Z"
 }
