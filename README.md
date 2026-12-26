@@ -20,12 +20,12 @@
 
 **Project growth from 26 Nov 2026 to 26 Dec 2026**
 
-My 104 public repositories have **136,737 stars** and 24,599 forks. These totals exclude archived repositories and forks of other projects.
+My 104 public repositories have **136,738 stars** and 24,600 forks. These totals exclude archived repositories and forks of other projects.
 
-The 30-day change across all of them was +4,507 stars.
+The 30-day change across all of them was +4,508 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,312 stars (+3,709) · 15,252 forks
-- [agentmemory](https://github.com/rohitg00/agentmemory) · 31,130 stars (+520) · 2,795 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,314 stars (+3,711) · 15,253 forks
+- [agentmemory](https://github.com/rohitg00/agentmemory) · 31,129 stars (+519) · 2,795 forks
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,994 stars (+23) · 301 forks
 - [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,941 stars (+71) · 1,605 forks
 - [DevOps_Books](https://github.com/rohitg00/DevOps_Books) · 2,203 stars (+40) · 1,264 forks
@@ -42,12 +42,14 @@ My public activity over 365 days included 8,272 commits, 2,155 pull requests, 29
 
 **Rankings**
 
-I have 8,043 followers on GitHub.
+I have 8,044 followers on GitHub.
 
 - [GitRanks · World #61](https://gitranks.com/by/stars/1) with 135,862 indexed stars.
 - [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 135,862 indexed stars.
 - GitHub Search estimates a worldwide rank of 513 by followers, up 20 places in 30 days.
 - GitHub Search estimates a worldwide rank of 221 by stars on my leading project, up 8 places in 30 days.
+
+My star total would place me at these positions on other country leaderboards. [India #1](https://gitranks.com/country/India/stars/1) · [China #8](https://gitranks.com/country/China/stars/1) · [US #19](https://gitranks.com/country/United%20States/stars/1)
 
 [How the statistics are calculated](./RANKING.md)
 
