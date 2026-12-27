@@ -3,24 +3,24 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 8044,
+    "followers": 8045,
     "originalRepositoryCount": 104
   },
   "metrics": {
     "ownedStars": 136755,
-    "ownedForks": 24609,
+    "ownedForks": 24613,
     "commits": 8273,
     "issues": 299,
     "reviews": 83,
-    "pullRequests": 2156,
+    "pullRequests": 2157,
     "windowDays": 365,
-    "windowStart": "2025-12-26",
-    "windowEnd": "2026-12-26"
+    "windowStart": "2025-12-27",
+    "windowEnd": "2026-12-27"
   },
   "ranking": {
     "followerWorld": {
       "position": 513,
-      "measuredValue": 8044,
+      "measuredValue": 8045,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
@@ -36,14 +36,14 @@
         "position": 61,
         "stars": 135862,
         "source": "https://gitranks.com/by/stars/1",
-        "measuredAt": "2026-12-26T23:47:25.775Z",
+        "measuredAt": "2026-12-27T00:36:46.469Z",
         "status": "fresh"
       },
       "uk": {
         "position": 2,
         "stars": 135862,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
-        "measuredAt": "2026-12-26T23:47:25.775Z",
+        "measuredAt": "2026-12-27T00:36:46.469Z",
         "status": "fresh"
       },
       "comparisons": {
@@ -51,21 +51,21 @@
           "position": 1,
           "stars": 136755,
           "source": "https://gitranks.com/country/India/stars/1",
-          "measuredAt": "2026-12-26T23:47:25.775Z",
+          "measuredAt": "2026-12-27T00:36:46.469Z",
           "status": "fresh"
         },
         "usa": {
           "position": 19,
           "stars": 136755,
           "source": "https://gitranks.com/country/United%20States/stars/1",
-          "measuredAt": "2026-12-26T23:47:25.775Z",
+          "measuredAt": "2026-12-27T00:36:46.469Z",
           "status": "fresh"
         },
         "china": {
           "position": 8,
           "stars": 136755,
           "source": "https://gitranks.com/country/China/stars/1",
-          "measuredAt": "2026-12-26T23:47:25.775Z",
+          "measuredAt": "2026-12-27T00:36:46.469Z",
           "status": "fresh"
         }
       }
@@ -233,7 +233,7 @@
       "url": "https://github.com/rohitg00/pro-workflow",
       "stars": 2994,
       "forks": 301,
-      "updatedAt": "2026-12-26T23:41:54Z",
+      "updatedAt": "2026-12-27T00:22:23Z",
       "createdAt": "2026-02-01T19:47:29Z",
       "languages": [
         {
@@ -259,7 +259,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2941,
-      "forks": 1608,
+      "forks": 1612,
       "updatedAt": "2026-12-24T10:54:35Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -432,6 +432,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "c9e95877575e386704b7e568e7f790a522d185e67a9af9408c0fb605c4601d91",
-  "generatedAt": "2026-12-26T23:47:25.775Z"
+  "fingerprint": "8df100c4b4010887d3077a0bd357a163bafdce042d346f2011382bdb16afddd4",
+  "generatedAt": "2026-12-27T00:36:46.469Z"
 }
