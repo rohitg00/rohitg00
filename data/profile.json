@@ -3,12 +3,12 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 8047,
+    "followers": 8046,
     "originalRepositoryCount": 104
   },
   "metrics": {
     "ownedStars": 136844,
-    "ownedForks": 24670,
+    "ownedForks": 24673,
     "commits": 8361,
     "issues": 299,
     "reviews": 83,
@@ -20,7 +20,7 @@
   "ranking": {
     "followerWorld": {
       "position": 513,
-      "measuredValue": 8047,
+      "measuredValue": 8046,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
@@ -36,14 +36,14 @@
         "position": 61,
         "stars": 136750,
         "source": "https://gitranks.com/by/stars/1",
-        "measuredAt": "2026-12-27T21:55:57.117Z",
+        "measuredAt": "2026-12-27T22:17:41.552Z",
         "status": "fresh"
       },
       "uk": {
         "position": 2,
         "stars": 136750,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
-        "measuredAt": "2026-12-27T21:55:57.117Z",
+        "measuredAt": "2026-12-27T22:17:41.552Z",
         "status": "fresh"
       },
       "comparisons": {
@@ -51,21 +51,21 @@
           "position": 1,
           "stars": 136844,
           "source": "https://gitranks.com/country/India/stars/1",
-          "measuredAt": "2026-12-27T21:55:57.117Z",
+          "measuredAt": "2026-12-27T22:17:41.552Z",
           "status": "fresh"
         },
         "usa": {
           "position": 19,
           "stars": 136844,
           "source": "https://gitranks.com/country/United%20States/stars/1",
-          "measuredAt": "2026-12-27T21:55:57.117Z",
+          "measuredAt": "2026-12-27T22:17:41.552Z",
           "status": "fresh"
         },
         "china": {
           "position": 8,
           "stars": 136844,
           "source": "https://gitranks.com/country/China/stars/1",
-          "measuredAt": "2026-12-27T21:55:57.117Z",
+          "measuredAt": "2026-12-27T22:17:41.552Z",
           "status": "fresh"
         }
       }
@@ -78,7 +78,7 @@
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 84397,
-      "forks": 15267,
+      "forks": 15268,
       "updatedAt": "2026-12-26T14:36:32Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -259,7 +259,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2942,
-      "forks": 1654,
+      "forks": 1656,
       "updatedAt": "2026-12-24T10:54:35Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -432,6 +432,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "b706601b02cb87ee3aacd271374587f558eeb207902ca5e5305de634fc677e84",
-  "generatedAt": "2026-12-27T21:55:57.117Z"
+  "fingerprint": "444c09dbda4b4b0c094b5c613725d5dda48e0d557e82da2b002692cad82bd0b5",
+  "generatedAt": "2026-12-27T22:17:41.552Z"
 }
