@@ -20,14 +20,14 @@
 
 **Project growth from 28 Nov 2026 to 28 Dec 2026**
 
-My 104 public repositories have **136,971 stars** and 24,746 forks. These totals exclude archived repositories and forks of other projects.
+My 104 public repositories have **136,980 stars** and 24,745 forks. These totals exclude archived repositories and forks of other projects.
 
-The 30-day change across all of them was +4,251 stars.
+The 30-day change across all of them was +4,260 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,495 stars (+3,463) · 15,286 forks
-- [agentmemory](https://github.com/rohitg00/agentmemory) · 31,165 stars (+509) · 2,808 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,502 stars (+3,470) · 15,286 forks
+- [agentmemory](https://github.com/rohitg00/agentmemory) · 31,166 stars (+510) · 2,808 forks
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,994 stars (+22) · 300 forks
-- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,945 stars (+68) · 1,697 forks
+- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,946 stars (+69) · 1,697 forks
 - [DevOps_Books](https://github.com/rohitg00/DevOps_Books) · 2,203 stars (+40) · 1,264 forks
 
 I work with Python, TypeScript, Rust, Kubernetes and MCP.
@@ -38,7 +38,7 @@ I work with Python, TypeScript, Rust, Kubernetes and MCP.
 
 **Community** · [Google Developer Expert](https://rohitghumare.com/)
 
-My public activity over 365 days included 8,485 commits, 2,189 pull requests, 299 issues and 83 reviews.
+My public activity over 365 days included 8,485 commits, 2,190 pull requests, 299 issues and 83 reviews.
 
 **Rankings**
 
@@ -47,7 +47,7 @@ I have 8,051 followers on GitHub.
 - [GitRanks · World #60](https://gitranks.com/by/stars/1) with 136,750 indexed stars.
 - [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 136,750 indexed stars.
 - GitHub Search estimates a worldwide rank of 513 by followers, up 20 places in 30 days.
-- GitHub Search estimates a worldwide rank of 221 by stars on my leading project, up 6 places in 30 days.
+- GitHub Search estimates a worldwide rank of 220 by stars on my leading project, up 7 places in 30 days.
 
 My star total would place me at these positions on other country leaderboards. [India #1](https://gitranks.com/country/India/stars/1) · [China #8](https://gitranks.com/country/China/stars/1) · [US #19](https://gitranks.com/country/United%20States/stars/1)
 
