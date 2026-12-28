@@ -20,13 +20,13 @@
 
 **Project growth from 28 Nov 2026 to 28 Dec 2026**
 
-My 104 public repositories have **136,988 stars** and 24,753 forks. These totals exclude archived repositories and forks of other projects.
+My 104 public repositories have **136,989 stars** and 24,753 forks. These totals exclude archived repositories and forks of other projects.
 
-The 30-day change across all of them was +4,268 stars.
+The 30-day change across all of them was +4,269 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,509 stars (+3,477) · 15,287 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,510 stars (+3,478) · 15,287 forks
 - [agentmemory](https://github.com/rohitg00/agentmemory) · 31,167 stars (+511) · 2,808 forks
-- [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,994 stars (+22) · 300 forks
+- [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,995 stars (+23) · 300 forks
 - [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,946 stars (+69) · 1,703 forks
 - [DevOps_Books](https://github.com/rohitg00/DevOps_Books) · 2,203 stars (+40) · 1,264 forks
 
@@ -42,7 +42,7 @@ My public activity over 365 days included 8,485 commits, 2,190 pull requests, 29
 
 **Rankings**
 
-I have 8,052 followers on GitHub.
+I have 8,053 followers on GitHub.
 
 - [GitRanks · World #60](https://gitranks.com/by/stars/1) with 136,750 indexed stars.
 - [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 136,750 indexed stars.
