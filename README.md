@@ -20,14 +20,14 @@
 
 **Project growth from 28 Nov 2026 to 28 Dec 2026**
 
-My 104 public repositories have **136,867 stars** and 24,687 forks. These totals exclude archived repositories and forks of other projects.
+My 104 public repositories have **136,869 stars** and 24,690 forks. These totals exclude archived repositories and forks of other projects.
 
-The 30-day change across all of them was +4,147 stars.
+The 30-day change across all of them was +4,149 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,408 stars (+3,376) · 15,269 forks
-- [agentmemory](https://github.com/rohitg00/agentmemory) · 31,155 stars (+499) · 2,802 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,410 stars (+3,378) · 15,269 forks
+- [agentmemory](https://github.com/rohitg00/agentmemory) · 31,155 stars (+499) · 2,803 forks
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,994 stars (+22) · 300 forks
-- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,943 stars (+66) · 1,667 forks
+- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,943 stars (+66) · 1,669 forks
 - [DevOps_Books](https://github.com/rohitg00/DevOps_Books) · 2,203 stars (+40) · 1,264 forks
 
 I work with Python, TypeScript, Rust, Kubernetes and MCP.
@@ -48,6 +48,8 @@ I have 8,046 followers on GitHub.
 - [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 136,750 indexed stars.
 - GitHub Search estimates a worldwide rank of 513 by followers, up 20 places in 30 days.
 - GitHub Search estimates a worldwide rank of 221 by stars on my leading project, up 6 places in 30 days.
+
+My star total would place me at these positions on other country leaderboards. [India #1](https://gitranks.com/country/India/stars/1) · [China #8](https://gitranks.com/country/China/stars/1) · [US #19](https://gitranks.com/country/United%20States/stars/1)
 
 [How the statistics are calculated](./RANKING.md)
 
