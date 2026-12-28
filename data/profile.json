@@ -36,14 +36,14 @@
         "position": 60,
         "stars": 136750,
         "source": "https://gitranks.com/by/stars/1",
-        "measuredAt": "2026-12-28T06:58:18.998Z",
+        "measuredAt": "2026-12-28T07:21:10.897Z",
         "status": "fresh"
       },
       "uk": {
         "position": 2,
         "stars": 136750,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
-        "measuredAt": "2026-12-28T06:58:18.998Z",
+        "measuredAt": "2026-12-28T07:21:10.897Z",
         "status": "fresh"
       },
       "comparisons": {
@@ -51,21 +51,21 @@
           "position": 1,
           "stars": 136880,
           "source": "https://gitranks.com/country/India/stars/1",
-          "measuredAt": "2026-12-28T06:58:18.998Z",
+          "measuredAt": "2026-12-28T07:21:10.897Z",
           "status": "fresh"
         },
         "usa": {
           "position": 19,
           "stars": 136880,
           "source": "https://gitranks.com/country/United%20States/stars/1",
-          "measuredAt": "2026-12-28T06:58:18.998Z",
+          "measuredAt": "2026-12-28T07:21:10.897Z",
           "status": "fresh"
         },
         "china": {
           "position": 8,
           "stars": 136880,
           "source": "https://gitranks.com/country/China/stars/1",
-          "measuredAt": "2026-12-28T06:58:18.998Z",
+          "measuredAt": "2026-12-28T07:21:10.897Z",
           "status": "fresh"
         }
       }
@@ -78,7 +78,7 @@
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "stars": 84419,
-      "forks": 15270,
+      "forks": 15271,
       "updatedAt": "2026-12-26T14:36:32Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -259,7 +259,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2944,
-      "forks": 1676,
+      "forks": 1675,
       "updatedAt": "2026-12-24T10:54:35Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -432,6 +432,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "92ab6adb366aa9ecfd3e8f5c7a6d889a1d2e64a87dc4bced1dcf0a481c82c8bf",
-  "generatedAt": "2026-12-28T06:58:18.998Z"
+  "fingerprint": "b512cc792e135b40fd0631dd538998f135f1666904c6ac9b8de2e999aa8a74c6",
+  "generatedAt": "2026-12-28T07:21:10.897Z"
 }
