@@ -7,12 +7,12 @@
     "originalRepositoryCount": 105
   },
   "metrics": {
-    "ownedStars": 137123,
-    "ownedForks": 24805,
+    "ownedStars": 137125,
+    "ownedForks": 24811,
     "commits": 8497,
     "issues": 299,
     "reviews": 83,
-    "pullRequests": 2195,
+    "pullRequests": 2199,
     "windowDays": 365,
     "windowStart": "2025-12-29",
     "windowEnd": "2026-12-29"
@@ -26,7 +26,7 @@
     },
     "topProjectWorld": {
       "position": 221,
-      "measuredValue": 84619,
+      "measuredValue": 84620,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -36,36 +36,36 @@
         "position": 60,
         "stars": 136750,
         "source": "https://gitranks.com/by/stars/1",
-        "measuredAt": "2026-12-29T17:17:42.624Z",
+        "measuredAt": "2026-12-29T17:47:58.853Z",
         "status": "fresh"
       },
       "uk": {
         "position": 2,
         "stars": 136750,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
-        "measuredAt": "2026-12-29T17:17:42.624Z",
+        "measuredAt": "2026-12-29T17:47:58.853Z",
         "status": "fresh"
       },
       "comparisons": {
         "india": {
           "position": 2,
-          "stars": 137123,
+          "stars": 137125,
           "source": "https://gitranks.com/country/India/stars/1",
-          "measuredAt": "2026-12-29T17:17:42.624Z",
+          "measuredAt": "2026-12-29T17:47:58.853Z",
           "status": "fresh"
         },
         "usa": {
           "position": 19,
-          "stars": 137123,
+          "stars": 137125,
           "source": "https://gitranks.com/country/United%20States/stars/1",
-          "measuredAt": "2026-12-29T17:17:42.624Z",
+          "measuredAt": "2026-12-29T17:47:58.853Z",
           "status": "fresh"
         },
         "china": {
           "position": 8,
-          "stars": 137123,
+          "stars": 137125,
           "source": "https://gitranks.com/country/China/stars/1",
-          "measuredAt": "2026-12-29T17:17:42.624Z",
+          "measuredAt": "2026-12-29T17:47:58.853Z",
           "status": "fresh"
         }
       }
@@ -77,8 +77,8 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 84619,
-      "forks": 15306,
+      "stars": 84620,
+      "forks": 15308,
       "updatedAt": "2026-12-28T16:10:39Z",
       "createdAt": "2026-03-18T18:38:02Z",
       "languages": [
@@ -180,8 +180,8 @@
       "nameWithOwner": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
       "stars": 31181,
-      "forks": 2807,
-      "updatedAt": "2026-12-29T17:10:22Z",
+      "forks": 2808,
+      "updatedAt": "2026-12-29T17:43:59Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
         {
@@ -192,27 +192,27 @@
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "percentage": 7
+          "percentage": 6.9
         },
         {
           "name": "HTML",
           "color": "#e34c26",
-          "percentage": 4.9
+          "percentage": 4.7
         },
         {
           "name": "Python",
           "color": "#3572A5",
-          "percentage": 2.1
+          "percentage": 2.3
         },
         {
           "name": "CSS",
           "color": "#663399",
-          "percentage": 1.6
+          "percentage": 1.7
         },
         {
           "name": "Lua",
           "color": "#000080",
-          "percentage": 0.3
+          "percentage": 0.2
         },
         {
           "name": "Shell",
@@ -259,7 +259,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2950,
-      "forks": 1734,
+      "forks": 1737,
       "updatedAt": "2026-12-24T10:54:35Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -432,6 +432,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "abe72108558f73e9eb1210864862595683aea05d3305e0649159a982e56ff730",
-  "generatedAt": "2026-12-29T17:17:42.624Z"
+  "fingerprint": "35088664e0ecb7c04b97db3b3ee8888d0b70d2a5c8d932e924d69b8fd6ef4d97",
+  "generatedAt": "2026-12-29T17:47:58.853Z"
 }
