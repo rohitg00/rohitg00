@@ -20,11 +20,11 @@
 
 **Project growth from 30 Nov 2026 to 30 Dec 2026**
 
-My 105 public repositories have **137,249 stars** and 24,883 forks. These totals exclude archived repositories and forks of other projects.
+My 105 public repositories have **137,251 stars** and 24,884 forks. These totals exclude archived repositories and forks of other projects.
 
-The 30-day change across all of them was +4,247 stars.
+The 30-day change across all of them was +4,249 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,711 stars (+3,446) · 15,329 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,713 stars (+3,448) · 15,329 forks
 - [agentmemory](https://github.com/rohitg00/agentmemory) · 31,202 stars (+507) · 2,809 forks
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,997 stars (+26) · 300 forks
 - [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,955 stars (+78) · 1,780 forks
@@ -38,7 +38,7 @@ I work with Python, TypeScript, Rust, Kubernetes and MCP.
 
 **Community** · [Google Developer Expert](https://rohitghumare.com/)
 
-My public activity over 365 days included 8,832 commits, 2,228 pull requests, 299 issues and 82 reviews.
+My public activity over 365 days included 8,833 commits, 2,229 pull requests, 299 issues and 82 reviews.
 
 **Rankings**
 
@@ -48,6 +48,8 @@ I have 8,078 followers on GitHub.
 - [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 136,750 indexed stars.
 - GitHub Search estimates a worldwide rank of 510 by followers, up 21 places in 30 days.
 - GitHub Search estimates a worldwide rank of 222 by stars on my leading project, up 5 places in 30 days.
+
+My star total would place me at these positions on other country leaderboards. [India #2](https://gitranks.com/country/India/stars/1) · [China #8](https://gitranks.com/country/China/stars/1) · [US #19](https://gitranks.com/country/United%20States/stars/1)
 
 [How the statistics are calculated](./RANKING.md)
 
