@@ -7,7 +7,7 @@
     "originalRepositoryCount": 105
   },
   "metrics": {
-    "ownedStars": 137262,
+    "ownedStars": 137263,
     "ownedForks": 24888,
     "commits": 8842,
     "issues": 299,
@@ -36,36 +36,36 @@
         "position": 61,
         "stars": 136750,
         "source": "https://gitranks.com/by/stars/1",
-        "measuredAt": "2026-12-30T22:47:44.857Z",
+        "measuredAt": "2026-12-30T23:17:55.013Z",
         "status": "fresh"
       },
       "uk": {
         "position": 2,
         "stars": 136750,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
-        "measuredAt": "2026-12-30T22:47:44.857Z",
+        "measuredAt": "2026-12-30T23:17:55.013Z",
         "status": "fresh"
       },
       "comparisons": {
         "india": {
           "position": 2,
-          "stars": 137262,
+          "stars": 137263,
           "source": "https://gitranks.com/country/India/stars/1",
-          "measuredAt": "2026-12-30T22:47:44.857Z",
+          "measuredAt": "2026-12-30T23:17:55.013Z",
           "status": "fresh"
         },
         "usa": {
           "position": 19,
-          "stars": 137262,
+          "stars": 137263,
           "source": "https://gitranks.com/country/United%20States/stars/1",
-          "measuredAt": "2026-12-30T22:47:44.857Z",
+          "measuredAt": "2026-12-30T23:17:55.013Z",
           "status": "fresh"
         },
         "china": {
           "position": 8,
-          "stars": 137262,
+          "stars": 137263,
           "source": "https://gitranks.com/country/China/stars/1",
-          "measuredAt": "2026-12-30T22:47:44.857Z",
+          "measuredAt": "2026-12-30T23:17:55.013Z",
           "status": "fresh"
         }
       }
@@ -207,7 +207,7 @@
         {
           "name": "CSS",
           "color": "#663399",
-          "percentage": 1.6
+          "percentage": 1.7
         },
         {
           "name": "Lua",
@@ -432,6 +432,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "642178009b9156ec6300d5fbf36a0d39a379386f1819e6394046ebe6833922ff",
-  "generatedAt": "2026-12-30T22:47:44.857Z"
+  "fingerprint": "75a146b80497a4345cff4e655a70d7b76d1b01526a9def5af31a98ccdd04a5a5",
+  "generatedAt": "2026-12-30T23:17:55.013Z"
 }
