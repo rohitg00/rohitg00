@@ -8,7 +8,7 @@
   },
   "metrics": {
     "ownedStars": 137263,
-    "ownedForks": 24888,
+    "ownedForks": 24890,
     "commits": 8842,
     "issues": 299,
     "reviews": 82,
@@ -37,14 +37,14 @@
         "stars": 136750,
         "source": "https://gitranks.com/by/stars/1",
         "measuredAt": "2026-12-30T23:17:55.013Z",
-        "status": "fresh"
+        "status": "cached"
       },
       "uk": {
         "position": 2,
         "stars": 136750,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
         "measuredAt": "2026-12-30T23:17:55.013Z",
-        "status": "fresh"
+        "status": "cached"
       },
       "comparisons": {
         "india": {
@@ -52,21 +52,21 @@
           "stars": 137263,
           "source": "https://gitranks.com/country/India/stars/1",
           "measuredAt": "2026-12-30T23:17:55.013Z",
-          "status": "fresh"
+          "status": "cached"
         },
         "usa": {
           "position": 19,
           "stars": 137263,
           "source": "https://gitranks.com/country/United%20States/stars/1",
           "measuredAt": "2026-12-30T23:17:55.013Z",
-          "status": "fresh"
+          "status": "cached"
         },
         "china": {
           "position": 8,
           "stars": 137263,
           "source": "https://gitranks.com/country/China/stars/1",
           "measuredAt": "2026-12-30T23:17:55.013Z",
-          "status": "fresh"
+          "status": "cached"
         }
       }
     }
@@ -259,7 +259,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2956,
-      "forks": 1783,
+      "forks": 1785,
       "updatedAt": "2026-12-30T12:38:16Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -432,6 +432,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "75a146b80497a4345cff4e655a70d7b76d1b01526a9def5af31a98ccdd04a5a5",
-  "generatedAt": "2026-12-30T23:17:55.013Z"
+  "fingerprint": "eb07b827072ea387f68c481198a4c64b66b01ebcf88190a84a903e843b51211c",
+  "generatedAt": "2026-12-30T23:47:54.964Z"
 }
