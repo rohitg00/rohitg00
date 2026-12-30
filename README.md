@@ -20,14 +20,14 @@
 
 **Project growth from 30 Nov 2026 to 30 Dec 2026**
 
-My 105 public repositories have **137,196 stars** and 24,859 forks. These totals exclude archived repositories and forks of other projects.
+My 105 public repositories have **137,199 stars** and 24,860 forks. These totals exclude archived repositories and forks of other projects.
 
-The 30-day change across all of them was +4,194 stars.
+The 30-day change across all of them was +4,197 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,671 stars (+3,406) · 15,323 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,674 stars (+3,409) · 15,323 forks
 - [agentmemory](https://github.com/rohitg00/agentmemory) · 31,194 stars (+499) · 2,808 forks
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,996 stars (+25) · 300 forks
-- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,955 stars (+78) · 1,764 forks
+- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,955 stars (+78) · 1,765 forks
 - [DevOps_Books](https://github.com/rohitg00/DevOps_Books) · 2,206 stars (+39) · 1,266 forks
 
 I work with Python, TypeScript, Rust, Kubernetes and MCP.
@@ -38,7 +38,7 @@ I work with Python, TypeScript, Rust, Kubernetes and MCP.
 
 **Community** · [Google Developer Expert](https://rohitghumare.com/)
 
-My public activity over 365 days included 8,499 commits, 2,209 pull requests, 299 issues and 82 reviews.
+My public activity over 365 days included 8,500 commits, 2,209 pull requests, 299 issues and 82 reviews.
 
 **Rankings**
 
@@ -48,8 +48,6 @@ I have 8,071 followers on GitHub.
 - [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 136,750 indexed stars.
 - GitHub Search estimates a worldwide rank of 511 by followers, up 20 places in 30 days.
 - GitHub Search estimates a worldwide rank of 222 by stars on my leading project, up 5 places in 30 days.
-
-My star total would place me at these positions on other country leaderboards. [India #2](https://gitranks.com/country/India/stars/1) · [China #8](https://gitranks.com/country/China/stars/1) · [US #19](https://gitranks.com/country/United%20States/stars/1)
 
 [How the statistics are calculated](./RANKING.md)
 
