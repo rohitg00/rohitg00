@@ -20,14 +20,14 @@
 
 **Project growth from 1 Dec 2026 to 31 Dec 2026**
 
-My 105 public repositories have **137,318 stars** and 24,926 forks. These totals exclude archived repositories and forks of other projects.
+My 105 public repositories have **137,322 stars** and 24,928 forks. These totals exclude archived repositories and forks of other projects.
 
-The 30-day change across all of them was +4,181 stars.
+The 30-day change across all of them was +4,185 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,765 stars (+3,403) · 15,338 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,768 stars (+3,406) · 15,337 forks
 - [agentmemory](https://github.com/rohitg00/agentmemory) · 31,211 stars (+492) · 2,809 forks
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,997 stars (+25) · 300 forks
-- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,958 stars (+76) · 1,807 forks
+- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,958 stars (+76) · 1,810 forks
 - [DevOps_Books](https://github.com/rohitg00/DevOps_Books) · 2,206 stars (+37) · 1,266 forks
 
 I work with Python, TypeScript, Rust, Kubernetes and MCP.
@@ -38,14 +38,14 @@ I work with Python, TypeScript, Rust, Kubernetes and MCP.
 
 **Community** · [Google Developer Expert](https://rohitghumare.com/)
 
-My public activity over 365 days included 8,838 commits, 2,241 pull requests, 300 issues and 81 reviews.
+My public activity over 365 days included 8,844 commits, 2,239 pull requests, 300 issues and 81 reviews.
 
 **Rankings**
 
 I have 8,086 followers on GitHub.
 
-- [GitRanks · World #61](https://gitranks.com/by/stars/1) with 136,750 indexed stars.
-- [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 136,750 indexed stars.
+- [GitRanks · World #61](https://gitranks.com/by/stars/1) with 137,156 indexed stars.
+- [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 137,156 indexed stars.
 - GitHub Search estimates a worldwide rank of 510 by followers, up 22 places in 30 days.
 - GitHub Search estimates a worldwide rank of 222 by stars on my leading project, up 4 places in 30 days.
 
