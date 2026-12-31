@@ -7,12 +7,12 @@
     "originalRepositoryCount": 105
   },
   "metrics": {
-    "ownedStars": 137349,
-    "ownedForks": 24949,
-    "commits": 8856,
+    "ownedStars": 137350,
+    "ownedForks": 24951,
+    "commits": 8857,
     "issues": 300,
     "reviews": 81,
-    "pullRequests": 2248,
+    "pullRequests": 2252,
     "windowDays": 365,
     "windowStart": "2025-12-31",
     "windowEnd": "2026-12-31"
@@ -26,7 +26,7 @@
     },
     "topProjectWorld": {
       "position": 223,
-      "measuredValue": 84785,
+      "measuredValue": 84786,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -36,36 +36,36 @@
         "position": 61,
         "stars": 137156,
         "source": "https://gitranks.com/by/stars/1",
-        "measuredAt": "2026-12-31T18:19:11.468Z",
+        "measuredAt": "2026-12-31T18:47:47.213Z",
         "status": "fresh"
       },
       "uk": {
         "position": 2,
         "stars": 137156,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
-        "measuredAt": "2026-12-31T18:19:11.468Z",
+        "measuredAt": "2026-12-31T18:47:47.213Z",
         "status": "fresh"
       },
       "comparisons": {
         "india": {
           "position": 2,
-          "stars": 137349,
+          "stars": 137350,
           "source": "https://gitranks.com/country/India/stars/1",
-          "measuredAt": "2026-12-31T18:19:11.468Z",
+          "measuredAt": "2026-12-31T18:47:47.213Z",
           "status": "fresh"
         },
         "usa": {
           "position": 19,
-          "stars": 137349,
+          "stars": 137350,
           "source": "https://gitranks.com/country/United%20States/stars/1",
-          "measuredAt": "2026-12-31T18:19:11.468Z",
+          "measuredAt": "2026-12-31T18:47:47.213Z",
           "status": "fresh"
         },
         "china": {
           "position": 8,
-          "stars": 137349,
+          "stars": 137350,
           "source": "https://gitranks.com/country/China/stars/1",
-          "measuredAt": "2026-12-31T18:19:11.468Z",
+          "measuredAt": "2026-12-31T18:47:47.213Z",
           "status": "fresh"
         }
       }
@@ -77,7 +77,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 84785,
+      "stars": 84786,
       "forks": 15340,
       "updatedAt": "2026-12-31T15:00:32Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -181,18 +181,18 @@
       "url": "https://github.com/rohitg00/agentmemory",
       "stars": 31218,
       "forks": 2811,
-      "updatedAt": "2026-12-31T17:44:41Z",
+      "updatedAt": "2026-12-31T18:34:38Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
         {
           "name": "TypeScript",
           "color": "#3178c6",
-          "percentage": 84.9
+          "percentage": 84.8
         },
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "percentage": 6.3
+          "percentage": 6.4
         },
         {
           "name": "HTML",
@@ -202,7 +202,7 @@
         {
           "name": "Python",
           "color": "#3572A5",
-          "percentage": 2.3
+          "percentage": 2.2
         },
         {
           "name": "CSS",
@@ -259,7 +259,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2960,
-      "forks": 1827,
+      "forks": 1829,
       "updatedAt": "2026-12-31T12:30:09Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -432,6 +432,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "44b02396c853f3e7e7c162b2767d11362c9bdc3399084320229934b310a1dc98",
-  "generatedAt": "2026-12-31T18:19:11.468Z"
+  "fingerprint": "50d96f7b2c64e653c85b5db7a9a46e7abf6195febbbb6e6e4244652f618bce41",
+  "generatedAt": "2026-12-31T18:47:47.213Z"
 }
