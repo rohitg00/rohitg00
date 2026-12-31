@@ -24,10 +24,10 @@ My 105 public repositories have **137,362 stars** and 24,956 forks. These totals
 
 The 30-day change across all of them was +4,225 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,795 stars (+3,433) · 15,340 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,794 stars (+3,432) · 15,340 forks
 - [agentmemory](https://github.com/rohitg00/agentmemory) · 31,219 stars (+500) · 2,810 forks
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,998 stars (+26) · 300 forks
-- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,961 stars (+79) · 1,835 forks
+- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,962 stars (+80) · 1,835 forks
 - [DevOps_Books](https://github.com/rohitg00/DevOps_Books) · 2,206 stars (+37) · 1,266 forks
 
 I work with Python, TypeScript, Rust, Kubernetes and MCP.
