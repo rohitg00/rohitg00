@@ -20,14 +20,14 @@
 
 **Project growth from 1 Dec 2026 to 31 Dec 2026**
 
-My 105 public repositories have **137,313 stars** and 24,917 forks. These totals exclude archived repositories and forks of other projects.
+My 105 public repositories have **137,316 stars** and 24,920 forks. These totals exclude archived repositories and forks of other projects.
 
-The 30-day change across all of them was +4,176 stars.
+The 30-day change across all of them was +4,179 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,763 stars (+3,401) · 15,334 forks
-- [agentmemory](https://github.com/rohitg00/agentmemory) · 31,209 stars (+490) · 2,808 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,764 stars (+3,402) · 15,336 forks
+- [agentmemory](https://github.com/rohitg00/agentmemory) · 31,210 stars (+491) · 2,808 forks
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,997 stars (+25) · 300 forks
-- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,958 stars (+76) · 1,804 forks
+- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,958 stars (+76) · 1,805 forks
 - [DevOps_Books](https://github.com/rohitg00/DevOps_Books) · 2,206 stars (+37) · 1,266 forks
 
 I work with Python, TypeScript, Rust, Kubernetes and MCP.
@@ -38,7 +38,7 @@ I work with Python, TypeScript, Rust, Kubernetes and MCP.
 
 **Community** · [Google Developer Expert](https://rohitghumare.com/)
 
-My public activity over 365 days included 8,838 commits, 2,240 pull requests, 300 issues and 81 reviews.
+My public activity over 365 days included 8,838 commits, 2,241 pull requests, 300 issues and 81 reviews.
 
 **Rankings**
 
@@ -48,8 +48,6 @@ I have 8,086 followers on GitHub.
 - [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 136,750 indexed stars.
 - GitHub Search estimates a worldwide rank of 510 by followers, up 22 places in 30 days.
 - GitHub Search estimates a worldwide rank of 222 by stars on my leading project, up 4 places in 30 days.
-
-My star total would place me at these positions on other country leaderboards. [India #2](https://gitranks.com/country/India/stars/1) · [China #8](https://gitranks.com/country/China/stars/1) · [US #19](https://gitranks.com/country/United%20States/stars/1)
 
 [How the statistics are calculated](./RANKING.md)
 
