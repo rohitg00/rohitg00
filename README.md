@@ -20,14 +20,14 @@
 
 **Project growth from 2 Dec 2026 to 1 Jan 2027**
 
-My 105 public repositories have **137,388 stars** and 24,970 forks. These totals exclude archived repositories and forks of other projects.
+My 105 public repositories have **137,387 stars** and 24,971 forks. These totals exclude archived repositories and forks of other projects.
 
-The 30-day change across all of them was +4,120 stars.
+The 30-day change across all of them was +4,119 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,806 stars (+3,353) · 15,345 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,805 stars (+3,352) · 15,345 forks
 - [agentmemory](https://github.com/rohitg00/agentmemory) · 31,227 stars (+485) · 2,809 forks
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,998 stars (+24) · 300 forks
-- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,968 stars (+81) · 1,842 forks
+- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,968 stars (+81) · 1,843 forks
 - [DevOps_Books](https://github.com/rohitg00/DevOps_Books) · 2,206 stars (+36) · 1,266 forks
 
 I work with Python, TypeScript, Rust, Kubernetes and MCP.
@@ -42,12 +42,14 @@ My public activity over 365 days included 8,858 commits, 2,252 pull requests, 29
 
 **Rankings**
 
-I have 8,093 followers on GitHub.
+I have 8,094 followers on GitHub.
 
 - [GitRanks · World #61](https://gitranks.com/by/stars/1) with 137,156 indexed stars.
 - [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 137,156 indexed stars.
-- GitHub Search estimates a worldwide rank of 509 by followers, up 23 places in 30 days.
+- GitHub Search estimates a worldwide rank of 508 by followers, up 24 places in 30 days.
 - GitHub Search estimates a worldwide rank of 223 by stars on my leading project, up 5 places in 30 days.
+
+My star total would place me at these positions on other country leaderboards. [India #2](https://gitranks.com/country/India/stars/1) · [China #8](https://gitranks.com/country/China/stars/1) · [US #19](https://gitranks.com/country/United%20States/stars/1)
 
 [How the statistics are calculated](./RANKING.md)
 
