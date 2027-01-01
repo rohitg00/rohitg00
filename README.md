@@ -20,14 +20,14 @@
 
 **Project growth from 2 Dec 2026 to 1 Jan 2027**
 
-My 105 public repositories have **137,419 stars** and 25,009 forks. These totals exclude archived repositories and forks of other projects.
+My 105 public repositories have **137,420 stars** and 25,010 forks. These totals exclude archived repositories and forks of other projects.
 
-The 30-day change across all of them was +4,151 stars.
+The 30-day change across all of them was +4,152 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,831 stars (+3,378) · 15,356 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,832 stars (+3,379) · 15,356 forks
 - [agentmemory](https://github.com/rohitg00/agentmemory) · 31,234 stars (+492) · 2,811 forks
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,998 stars (+24) · 300 forks
-- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,967 stars (+80) · 1,864 forks
+- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,967 stars (+80) · 1,865 forks
 - [DevOps_Books](https://github.com/rohitg00/DevOps_Books) · 2,206 stars (+36) · 1,267 forks
 
 I work with Python, TypeScript, Rust, Kubernetes and MCP.
@@ -48,6 +48,8 @@ I have 8,098 followers on GitHub.
 - [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 137,156 indexed stars.
 - GitHub Search estimates a worldwide rank of 507 by followers, up 25 places in 30 days.
 - GitHub Search estimates a worldwide rank of 223 by stars on my leading project, up 5 places in 30 days.
+
+My star total would place me at these positions on other country leaderboards. [India #2](https://gitranks.com/country/India/stars/1) · [China #8](https://gitranks.com/country/China/stars/1) · [US #19](https://gitranks.com/country/United%20States/stars/1)
 
 [How the statistics are calculated](./RANKING.md)
 
