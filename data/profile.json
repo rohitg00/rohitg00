@@ -7,7 +7,7 @@
     "originalRepositoryCount": 105
   },
   "metrics": {
-    "ownedStars": 137439,
+    "ownedStars": 137438,
     "ownedForks": 25025,
     "commits": 8964,
     "issues": 301,
@@ -36,36 +36,36 @@
         "position": 62,
         "stars": 137273,
         "source": "https://gitranks.com/by/stars/1",
-        "measuredAt": "2027-01-02T03:18:31.949Z",
+        "measuredAt": "2027-01-02T03:47:43.527Z",
         "status": "fresh"
       },
       "uk": {
         "position": 2,
         "stars": 137273,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
-        "measuredAt": "2027-01-02T03:18:31.949Z",
+        "measuredAt": "2027-01-02T03:47:43.527Z",
         "status": "fresh"
       },
       "comparisons": {
         "india": {
           "position": 2,
-          "stars": 137439,
+          "stars": 137438,
           "source": "https://gitranks.com/country/India/stars/1",
-          "measuredAt": "2027-01-02T03:18:31.949Z",
+          "measuredAt": "2027-01-02T03:47:43.527Z",
           "status": "fresh"
         },
         "usa": {
           "position": 20,
-          "stars": 137439,
+          "stars": 137438,
           "source": "https://gitranks.com/country/United%20States/stars/1",
-          "measuredAt": "2027-01-02T03:18:31.949Z",
+          "measuredAt": "2027-01-02T03:47:43.527Z",
           "status": "fresh"
         },
         "china": {
           "position": 8,
-          "stars": 137439,
+          "stars": 137438,
           "source": "https://gitranks.com/country/China/stars/1",
-          "measuredAt": "2027-01-02T03:18:31.949Z",
+          "measuredAt": "2027-01-02T03:47:43.527Z",
           "status": "fresh"
         }
       }
@@ -268,7 +268,7 @@
       "name": "awesome-claude-code-toolkit",
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
-      "stars": 2968,
+      "stars": 2967,
       "forks": 1875,
       "updatedAt": "2027-01-01T22:18:09Z",
       "createdAt": "2026-02-04T21:09:33Z",
@@ -442,6 +442,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "2c9daa472af7fe428f43610ae0940110860d14ee5449eb722499cff86546aca1",
-  "generatedAt": "2027-01-02T03:18:31.949Z"
+  "fingerprint": "bf653dcd591e2a76a1305db1af3d4d4e05333e044a97357555bebb9343eb826a",
+  "generatedAt": "2027-01-02T03:47:43.527Z"
 }
