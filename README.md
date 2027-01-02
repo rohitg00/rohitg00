@@ -45,11 +45,11 @@ My public activity over 365 days included 8,964 commits, 2,261 pull requests, 30
 I have 8,099 followers on GitHub.
 
 - [GitRanks · World #62](https://gitranks.com/by/stars/1) with 137,273 indexed stars.
-- [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 137,156 indexed stars.
+- [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 137,273 indexed stars.
 - GitHub Search estimates a worldwide rank of 507 by followers, up 25 places in 30 days.
 - GitHub Search estimates a worldwide rank of 223 by stars on my leading project, up 5 places in 30 days.
 
-My star total would place me at these positions on other country leaderboards. [India #2](https://gitranks.com/country/India/stars/1) · [China #8](https://gitranks.com/country/China/stars/1) · [US #19](https://gitranks.com/country/United%20States/stars/1)
+My star total would place me at these positions on other country leaderboards. [India #2](https://gitranks.com/country/India/stars/1) · [China #8](https://gitranks.com/country/China/stars/1) · [US #20](https://gitranks.com/country/United%20States/stars/1)
 
 [How the statistics are calculated](./RANKING.md)
 
