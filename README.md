@@ -20,14 +20,14 @@
 
 **Project growth from 3 Dec 2026 to 2 Jan 2027**
 
-My 105 public repositories have **137,560 stars** and 25,094 forks. These totals exclude archived repositories and forks of other projects.
+My 105 public repositories have **137,570 stars** and 25,101 forks. These totals exclude archived repositories and forks of other projects.
 
-The 30-day change across all of them was +4,210 stars.
+The 30-day change across all of them was +4,220 stars.
 
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,935 stars (+3,416) · 15,393 forks
-- [agentmemory](https://github.com/rohitg00/agentmemory) · 31,262 stars (+507) · 2,815 forks
-- [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,999 stars (+25) · 300 forks
-- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,969 stars (+81) · 1,899 forks
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) · 84,941 stars (+3,422) · 15,395 forks
+- [agentmemory](https://github.com/rohitg00/agentmemory) · 31,264 stars (+509) · 2,816 forks
+- [pro-workflow](https://github.com/rohitg00/pro-workflow) · 2,999 stars (+25) · 301 forks
+- [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · 2,969 stars (+81) · 1,901 forks
 - [DevOps_Books](https://github.com/rohitg00/DevOps_Books) · 2,206 stars (+35) · 1,268 forks
 
 I work with Python, TypeScript, Rust, Kubernetes and MCP.
@@ -42,14 +42,12 @@ My public activity over 365 days included 9,000 commits, 2,277 pull requests, 30
 
 **Rankings**
 
-I have 8,113 followers on GitHub.
+I have 8,115 followers on GitHub.
 
 - [GitRanks · World #62](https://gitranks.com/by/stars/1) with 137,273 indexed stars.
 - [GitRanks · UK #2](https://gitranks.com/country/United%20Kingdom/stars/1) with 137,273 indexed stars.
 - GitHub Search estimates a worldwide rank of 506 by followers, up 26 places in 30 days.
 - GitHub Search estimates a worldwide rank of 223 by stars on my leading project, up 5 places in 30 days.
-
-My star total would place me at these positions on other country leaderboards. [India #2](https://gitranks.com/country/India/stars/1) · [China #8](https://gitranks.com/country/China/stars/1) · [US #20](https://gitranks.com/country/United%20States/stars/1)
 
 [How the statistics are calculated](./RANKING.md)
 
