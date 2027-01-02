@@ -3,16 +3,16 @@
   "profile": {
     "login": "rohitg00",
     "name": "Rohit Ghumare",
-    "followers": 8108,
+    "followers": 8109,
     "originalRepositoryCount": 105
   },
   "metrics": {
-    "ownedStars": 137468,
-    "ownedForks": 25052,
-    "commits": 8972,
+    "ownedStars": 137471,
+    "ownedForks": 25054,
+    "commits": 8975,
     "issues": 301,
     "reviews": 81,
-    "pullRequests": 2268,
+    "pullRequests": 2269,
     "windowDays": 365,
     "windowStart": "2026-01-02",
     "windowEnd": "2027-01-02"
@@ -20,13 +20,13 @@
   "ranking": {
     "followerWorld": {
       "position": 507,
-      "measuredValue": 8108,
+      "measuredValue": 8109,
       "source": "GitHub Search",
       "method": "users with more followers plus one"
     },
     "topProjectWorld": {
       "position": 223,
-      "measuredValue": 84864,
+      "measuredValue": 84867,
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source": "GitHub Search",
       "method": "repositories with more stars plus one"
@@ -36,36 +36,36 @@
         "position": 62,
         "stars": 137273,
         "source": "https://gitranks.com/by/stars/1",
-        "measuredAt": "2027-01-02T12:19:43.247Z",
+        "measuredAt": "2027-01-02T12:47:44.346Z",
         "status": "fresh"
       },
       "uk": {
         "position": 2,
         "stars": 137273,
         "source": "https://gitranks.com/country/United%20Kingdom/stars/1",
-        "measuredAt": "2027-01-02T12:19:43.247Z",
+        "measuredAt": "2027-01-02T12:47:44.346Z",
         "status": "fresh"
       },
       "comparisons": {
         "india": {
           "position": 2,
-          "stars": 137468,
+          "stars": 137471,
           "source": "https://gitranks.com/country/India/stars/1",
-          "measuredAt": "2027-01-02T12:19:43.247Z",
+          "measuredAt": "2027-01-02T12:47:44.346Z",
           "status": "fresh"
         },
         "usa": {
           "position": 20,
-          "stars": 137468,
+          "stars": 137471,
           "source": "https://gitranks.com/country/United%20States/stars/1",
-          "measuredAt": "2027-01-02T12:19:43.247Z",
+          "measuredAt": "2027-01-02T12:47:44.346Z",
           "status": "fresh"
         },
         "china": {
           "position": 8,
-          "stars": 137468,
+          "stars": 137471,
           "source": "https://gitranks.com/country/China/stars/1",
-          "measuredAt": "2027-01-02T12:19:43.247Z",
+          "measuredAt": "2027-01-02T12:47:44.346Z",
           "status": "fresh"
         }
       }
@@ -77,7 +77,7 @@
       "name": "ai-engineering-from-scratch",
       "nameWithOwner": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 84864,
+      "stars": 84867,
       "forks": 15369,
       "updatedAt": "2026-12-31T15:00:32Z",
       "createdAt": "2026-03-18T18:38:02Z",
@@ -181,23 +181,28 @@
       "url": "https://github.com/rohitg00/agentmemory",
       "stars": 31245,
       "forks": 2810,
-      "updatedAt": "2027-01-02T12:14:59Z",
+      "updatedAt": "2027-01-02T12:47:42Z",
       "createdAt": "2026-02-25T07:32:52Z",
       "languages": [
         {
           "name": "TypeScript",
           "color": "#3178c6",
-          "percentage": 84.8
+          "percentage": 79.6
         },
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "percentage": 6.5
+          "percentage": 8.1
         },
         {
           "name": "HTML",
           "color": "#e34c26",
-          "percentage": 4.5
+          "percentage": 4.2
+        },
+        {
+          "name": "Rust",
+          "color": "#dea584",
+          "percentage": 4.1
         },
         {
           "name": "Python",
@@ -207,7 +212,7 @@
         {
           "name": "CSS",
           "color": "#663399",
-          "percentage": 1.6
+          "percentage": 1.5
         },
         {
           "name": "Lua",
@@ -227,11 +232,6 @@
         {
           "name": "Dockerfile",
           "color": "#384d54",
-          "percentage": 0
-        },
-        {
-          "name": "Rust",
-          "color": "#dea584",
           "percentage": 0
         }
       ]
@@ -269,7 +269,7 @@
       "nameWithOwner": "rohitg00/awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": 2969,
-      "forks": 1890,
+      "forks": 1892,
       "updatedAt": "2027-01-01T22:18:09Z",
       "createdAt": "2026-02-04T21:09:33Z",
       "languages": [
@@ -442,6 +442,6 @@
     "titlesAndCommitMessagesIncluded": false,
     "policy": "Every contribution row must belong to a repository whose GitHub visibility is PUBLIC."
   },
-  "fingerprint": "3211c33d4aae82108d58c0264bb885b80609759411dfd4c3e41760a8130ccc1d",
-  "generatedAt": "2027-01-02T12:19:43.247Z"
+  "fingerprint": "53bbb0d3e46875178dbe7a40fa521d3ee52b6495f167e131796fa49ce1b68ed0",
+  "generatedAt": "2027-01-02T12:47:44.346Z"
 }
