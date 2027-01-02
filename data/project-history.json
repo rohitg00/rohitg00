@@ -1528,5 +1528,35 @@
         "stars": 2206
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "projects": [
+      {
+        "id": 1185590488,
+        "name": "ai-engineering-from-scratch",
+        "stars": 84842
+      },
+      {
+        "id": 1166408297,
+        "name": "agentmemory",
+        "stars": 31237
+      },
+      {
+        "id": 1147470802,
+        "name": "pro-workflow",
+        "stars": 2998
+      },
+      {
+        "id": 1150071903,
+        "name": "awesome-claude-code-toolkit",
+        "stars": 2968
+      },
+      {
+        "id": 495772752,
+        "name": "DevOps_Books",
+        "stars": 2206
+      }
+    ]
   }
 ]
